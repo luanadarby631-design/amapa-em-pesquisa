@@ -1,0 +1,74 @@
+base_id,nome,descricao,regiao,tipos,link
+1,Plataforma Sacaca,"Produção científica do Amapá reunida: Unifap, Ueap, Ifap, Iepa, Embrapa e Seed",Amapá,"art; tes; dad",https://plataforma.sacaca.ap.gov.br/
+2,Repositório da Unifap,"TCCs, dissertações e teses da Universidade Federal do Amapá",Amapá,tes,https://repositorio.unifap.br/
+3,Periódicos da Unifap,Revistas da Universidade Federal do Amapá,Amapá,art,https://periodicos.unifap.br/
+4,UEAP – Universidade do Estado do Amapá,Produção da Ueap no Google Acadêmico,Amapá,"art; tes",https://scholar.google.com/scholar?q=%22Universidade+do+Estado+do+Amap%C3%A1%22
+5,UEAP no Oasisbr,Trabalhos da Ueap indexados pelo Ibict,Amapá,"tes; art",https://oasisbr.ibict.br/vufind/Search/Results?lookfor=%22Universidade+do+Estado+do+Amap%C3%A1%22
+6,Repositório do IFAP (RIIFAP),"TCCs, dissertações e produtos do Instituto Federal do Amapá",Amapá,"tes; art",https://repositorio.ifap.edu.br/
+7,IFAP no Oasisbr,Busca só na produção do IFAP indexada pelo Ibict,Amapá,"tes; art",https://oasisbr.ibict.br/vufind/Search/Results?lookfor=%22Instituto+Federal+do+Amap%C3%A1%22
+8,Embrapa Amapá – Repositório Alice,Publicações da Embrapa Amapá,Amapá,"art; liv",https://www.alice.cnptia.embrapa.br/
+9,IEPA – Instituto de Pesquisas do Amapá,Produção do Iepa no Google Acadêmico,Amapá,"art; liv; dad",https://scholar.google.com/scholar?q=%22Instituto+de+Pesquisas+Cient%C3%ADficas+e+Tecnol%C3%B3gicas+do+Estado+do+Amap%C3%A1%22
+10,Faculdades particulares do Amapá,"Estácio Amapá, Centro Universitário Meta, Madre Tereza, Fama e Ceap no Google Acadêmico",Amapá,"art; tes",https://scholar.google.com/scholar?q=(%22Faculdade+Est%C3%A1cio+do+Amap%C3%A1%22+OR+%22Centro+Universit%C3%A1rio+Meta%22+OR+%22Faculdade+Madre+Tereza%22+OR+%22Faculdade+de+Macap%C3%A1%22+OR+%22Centro+de+Ensino+Superior+do+Amap%C3%A1%22)
+11,Revista Arquivos Científicos – IMMES,Revista do Instituto Macapaense de Ensino Superior,Amapá,art,https://arqcientificosimmes.emnuvens.com.br/
+12,BDTD – Ibict,Teses e dissertações de todo o Brasil,Brasil,tes,https://bdtd.ibict.br/
+13,Oasisbr – Ibict,"Portal brasileiro de acesso aberto: artigos, teses, livros",Brasil,"art; tes; liv",https://oasisbr.ibict.br/
+14,Catálogo de Teses e Dissertações – Capes,Todas as teses e dissertações defendidas no país,Brasil,tes,https://catalogodeteses.capes.gov.br/
+15,Portal de Periódicos Capes,Bases científicas nacionais e internacionais,Brasil,art,https://www.periodicos.capes.gov.br/
+16,eduCapes,"Dissertações, produtos educacionais e materiais",Brasil,"tes; art",https://educapes.capes.gov.br/
+17,Plataforma Lattes – CNPq,Encontre pesquisadores e grupos que estudam o Amapá,Brasil,dad,https://buscatextual.cnpq.br/
+18,Embrapa – Repositório Alice,"Pesquisa agropecuária, inclusive da Embrapa Amapá",Brasil,"art; liv",https://www.alice.cnptia.embrapa.br/
+19,Biblioteca Digital do Senado,"Livros oficiais, legislação e obras sobre o Amapá",Brasil,"ofi; liv",https://www2.senado.leg.br/
+20,Biblioteca Digital da Câmara,Publicações e documentos legislativos,Brasil,ofi,https://bd.camara.leg.br/
+21,Biblioteca do IBGE,"Censos, atlas e estudos geográficos",Brasil,"ofi; map; dad",https://biblioteca.ibge.gov.br/
+22,Repositório do Ipea,Estudos econômicos e sociais,Brasil,"ofi; art",https://repositorio.ipea.gov.br/
+23,Arquivo Nacional – SIAN,Documentos históricos do Estado brasileiro,Brasil,ofi,https://sian.an.gov.br/
+24,Biblioteca da Funag – Itamaraty,Obras do Barão do Rio Branco e história diplomática,Brasil,"liv; ofi",https://funag.gov.br/
+25,Hemeroteca Digital Brasileira,Jornais e revistas históricos digitalizados,Brasil,jor,https://bndigital.bn.gov.br/
+26,Biblioteca Nacional Digital,"Cartografia, manuscritos e iconografia",Brasil,"map; ofi",https://bndigital.bn.gov.br/
+27,Brasiliana Guita e José Mindlin – USP,Livros raros sobre o Brasil,Brasil,liv,https://digital.bbm.usp.br/
+28,Domínio Público,Obras em domínio público do MEC,Brasil,liv,http://www.dominiopublico.gov.br/
+29,Acervo do Instituto Socioambiental,Notícias e documentos sobre povos indígenas e ambiente,Brasil,"jor; ofi",https://acervo.socioambiental.org/
+30,speciesLink,Registros de espécies de coleções biológicas,Brasil,dad,https://specieslink.net/
+31,Google Notícias,Reportagens recentes de jornais e portais,Mundo,jor,https://news.google.com/
+32,SciELO,Revistas científicas de acesso aberto da América Latina,América Latina,art,https://search.scielo.org/
+33,Redalyc,Revistas científicas ibero-americanas,América Latina,art,https://www.redalyc.org/
+34,LA Referencia,Teses e artigos de repositórios latino-americanos,América Latina,"tes; art",https://www.lareferencia.info/
+35,BVS – Lilacs,Literatura em saúde da América Latina e Caribe,América Latina,art,https://pesquisa.bvsalud.org/
+36,Biblioteca Clacso,Ciências sociais latino-americanas,América Latina,"art; liv",https://biblioteca-repositorio.clacso.edu.ar/
+37,Latindex,Diretório de revistas científicas ibero-americanas,América Latina,art,https://latindex.org/
+38,Manioc,"Biblioteca digital das Guianas e do Caribe, com os atlas do Contestado",Europa,"map; liv; ofi",https://www.manioc.org/
+39,Gallica – BnF,"Biblioteca Nacional da França: Guiana, Contestado e mapas",Europa,"map; liv; jor",https://gallica.bnf.fr/
+40,HAL,Arquivo aberto da pesquisa francesa,Europa,"art; tes",https://hal.science/
+41,theses.fr,Teses defendidas na França,Europa,tes,https://theses.fr/
+42,Persée,Revistas francesas de ciências humanas,Europa,art,https://www.persee.fr/
+43,OpenEdition,Revistas e livros de ciências humanas e sociais,Europa,"art; liv",https://search.openedition.org/
+44,Cairn,Revistas francófonas de ciências humanas,Europa,art,https://www.cairn.info/
+45,Archives nationales d’outre-mer,Arquivos coloniais franceses da Guiana,Europa,"ofi; map",http://anom.archivesnationales.culture.gouv.fr/
+46,RetroNews,Jornais franceses históricos,Europa,jor,https://www.retronews.fr/
+47,Dialnet,Artigos e teses em espanhol,Europa,"art; tes",https://dialnet.unirioja.es/
+48,Biblioteca Digital Hispánica,Biblioteca Nacional da Espanha: mapas e livros antigos,Europa,"map; liv",https://bdh.bne.es/
+49,Biblioteca Nacional Digital de Portugal,Mapas e manuscritos portugueses,Europa,"map; liv",https://bndigital.bnportugal.gov.pt/
+50,The National Archives (Reino Unido),Inclui os atlas da arbitragem de 1899,Europa,"ofi; map",https://discovery.nationalarchives.gov.uk/
+51,Europeana,Acervos de museus e bibliotecas europeus,Europa,"map; liv",https://www.europeana.eu/
+52,Google Acadêmico,"Artigos, papers, resumos, teses e livros",Mundo,"art; tes; liv",https://scholar.google.com/
+53,Semantic Scholar,Artigos científicos com resumos e citações,Mundo,art,https://www.semanticscholar.org/
+54,CORE,Milhões de artigos e teses de acesso aberto,Mundo,"art; tes",https://core.ac.uk/
+55,BASE – Bielefeld,Um dos maiores buscadores acadêmicos de acesso aberto,Mundo,"art; tes",https://www.base-search.net/
+56,OATD,Teses e dissertações abertas do mundo inteiro,Mundo,tes,https://oatd.org/
+57,JSTOR,Revistas acadêmicas e livros,Mundo,"art; liv",https://www.jstor.org/
+58,Dimensions,"Publicações, financiamentos e patentes",Mundo,art,https://app.dimensions.ai/
+59,PubMed,Pesquisa biomédica e em saúde,Mundo,art,https://pubmed.ncbi.nlm.nih.gov/
+60,Zenodo,"Dados, artigos e materiais de pesquisa abertos",Mundo,"dad; art",https://zenodo.org/
+61,DOAJ,Diretório de revistas de acesso aberto,Mundo,art,https://doaj.org/
+62,Scopus,Base de citações (acesso institucional),Mundo,art,https://www.scopus.com/
+63,Web of Science,Base de citações (acesso institucional),Mundo,art,https://www.webofscience.com/
+64,ProQuest Dissertations,Teses internacionais (acesso institucional),Mundo,tes,https://www.proquest.com/
+65,Google Livros,Livros de editoras do Brasil e do exterior,Mundo,liv,https://www.google.com/
+66,WorldCat,Catálogo de bibliotecas do mundo inteiro,Mundo,liv,https://search.worldcat.org/
+67,HathiTrust,Milhões de livros digitalizados de universidades,Mundo,"liv; ofi",https://catalog.hathitrust.org/
+68,Internet Archive,"Livros antigos, relatórios e documentos",Mundo,"liv; ofi; map",https://archive.org/
+69,Biodiversity Heritage Library,Literatura histórica sobre biodiversidade,Mundo,"liv; dad",https://www.biodiversitylibrary.org/
+70,GBIF,Registros mundiais de ocorrência de espécies,Mundo,dad,https://www.gbif.org/
+71,Library of Congress – Mapas,Cartoteca da Biblioteca do Congresso dos EUA,Mundo,map,https://www.loc.gov/
+72,David Rumsey Map Collection,Mais de 100 mil mapas históricos,Mundo,map,https://www.davidrumsey.com/
+73,Wikimedia Commons,"Mapas, fotos e documentos de uso livre",Mundo,map,https://commons.wikimedia.org/

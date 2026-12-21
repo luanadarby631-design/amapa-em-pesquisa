@@ -1,0 +1,41 @@
+lugar_id,nome,cat_cod,categoria,latitude,longitude,descricao
+1,Macapá (capital),1,Municípios,0.034,-51.066,"Capital, cortada pela linha do Equador. Fortaleza de São José e Marco Zero."
+2,Santana,1,Municípios,-0.058,-51.181,"Porto principal do estado, às margens do Amazonas."
+3,Mazagão,1,Municípios,-0.115,-51.289,Município de origem colonial ligado à vila trazida do Marrocos.
+4,Laranjal do Jari,1,Municípios,-0.805,-52.453,"Às margens do rio Jari, porta para a RDS Iratapuru."
+5,Vitória do Jari,1,Municípios,-0.938,-52.424,"Baixo Jari, divisa com o Pará."
+6,Oiapoque,1,Municípios,3.841,-51.835,Fronteira com a Guiana Francesa e ponte binacional.
+7,Calçoene,1,Municípios,2.498,-50.949,Conhecido pelo sítio arqueológico do Parque do Solstício.
+8,Amapá,1,Municípios,2.053,-50.793,Antiga capital do Território até 1944.
+9,Pracuúba,1,Municípios,1.743,-50.789,Região de campos e lagos.
+10,Tartarugalzinho,1,Municípios,1.506,-50.912,"Na BR-156, entre lagos e campos inundáveis."
+11,Cutias,1,Municípios,0.971,-50.8,Região de várzea do rio Araguari.
+12,Itaubal,1,Municípios,0.602,-50.699,"Ribeirinho, próximo à foz do Amazonas."
+13,Ferreira Gomes,1,Municípios,0.857,-51.18,Rio Araguari e usinas hidrelétricas.
+14,Porto Grande,1,Municípios,0.713,-51.415,Polo agrícola no rio Araguari.
+15,Pedra Branca do Amapari,1,Municípios,0.777,-51.95,Mineração e acesso à TI Wajãpi.
+16,Serra do Navio,1,Municípios,0.901,-52.003,Vila planejada da antiga mineração de manganês.
+17,TI Uaçá,2,Terras indígenas,3.4,-51.3,"Povos Karipuna, Galibi-Marworno e Palikur."
+18,TI Juminá,2,Terras indígenas,3.95,-51.45,Povos Galibi-Marworno e Karipuna.
+19,TI Galibi,2,Terras indígenas,3.8,-51.62,"Povo Galibi Kali’na, às margens do Oiapoque."
+20,TI Wajãpi,2,Terras indígenas,1.25,-52.45,"Povo Wajãpi; grafismo kusiwa reconhecido pela Unesco."
+21,Parque Indígena do Tumucumaque (parte no AP),2,Terras indígenas,1.95,-54.45,"Povos Tiriyó, Kaxuyana, Wayana e Aparai; maior parte no Pará."
+22,Parque Nacional Montanhas do Tumucumaque,3,Unidades de conservação,1.7,-52.8,Um dos maiores parques de floresta tropical do mundo.
+23,Parque Nacional do Cabo Orange,3,Unidades de conservação,4,-51.2,Manguezais e campos na costa norte.
+24,Reserva Biológica do Lago Piratuba,3,Unidades de conservação,1.5,-50.2,"Lagos, campos inundáveis e peixe-boi."
+25,Estação Ecológica Maracá-Jipioca,3,Unidades de conservação,2.05,-50.4,Ilhas costeiras de manguezal.
+26,Floresta Nacional do Amapá,3,Unidades de conservação,1,-51.7,Floresta de terra firme no centro do estado.
+27,RESEX do Rio Cajari,3,Unidades de conservação,-0.55,-51.9,Extrativismo de castanha e açaí.
+28,RDS do Rio Iratapuru,3,Unidades de conservação,0.4,-52.6,Castanha-do-brasil e cooperativa comunitária.
+29,APA do Rio Curiaú,3,Unidades de conservação,0.15,-51.03,Campos e lagos junto ao quilombo do Curiaú.
+30,APA da Fazendinha,3,Unidades de conservação,-0.05,-51.12,"Área de proteção estadual às margens do Amazonas, perto de Macapá."
+31,Floresta Estadual do Amapá,3,Unidades de conservação,1.8,-51.5,"Floresta estadual dividida em módulos; ponto aproximado de um deles."
+32,Reserva Biológica do Parazinho,3,Unidades de conservação,0.84,-50.03,Ilha protegida na foz do Amazonas.
+33,Parque Natural Municipal do Cancão,3,Unidades de conservação,0.92,-52.03,Parque municipal em Serra do Navio.
+34,Quilombo do Curiaú,4,Comunidades remotas,0.16,-51.045,"Comunidade quilombola de Macapá, berço do Batuque."
+35,Mazagão Velho,4,Comunidades remotas,-0.24,-51.39,"Festa de São Tiago, encenada há mais de dois séculos."
+36,Arquipélago do Bailique,4,Comunidades remotas,1.05,-49.95,"Ilhas na foz do Amazonas, acesso só por barco, sofre com a erosão."
+37,Vila do Sucuriju,4,Comunidades remotas,1.68,-49.93,Vila pesqueira isolada no litoral atlântico.
+38,Vila de Cunani,4,Comunidades remotas,2.85,-51.1,Sede da efêmera República do Cunani (1886).
+39,Vila do Lourenço,4,Comunidades remotas,2.32,-51.63,Vila garimpeira histórica de Calçoene.
+40,Vila Brasil e Ilha Bela,4,Comunidades remotas,2.21,-52.87,"Alto Oiapoque, acesso fluvial na fronteira."

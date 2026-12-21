@@ -1,0 +1,16 @@
+area_cod,area_id,area_nome
+1,hum,Ciências humanas
+2,sab,Saberes tradicionais
+3,bio,Ciências biológicas
+4,sau,Ciências da saúde
+5,soc,Ciências sociais aplicadas
+6,eco,Economia e geração de valor
+7,seg,"Segurança, fronteira e violência"
+8,amb,Meio ambiente e clima
+9,exa,Ciências exatas e tecnológicas
+10,agr,Ciências agrárias e pesca
+11,let,Letras e linguística
+12,fil,Filosofia
+13,edu,Educação
+14,art,Artes e cultura
+15,mod,Moda e design

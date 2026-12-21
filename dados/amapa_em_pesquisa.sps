@@ -1,0 +1,102 @@
+* Amapá em Pesquisa: sintaxe SPSS para importar os arquivos CSV.
+* Criação do site: Luana Darby Nayrra da Silva Barbosa, professora e pesquisadora da Unifap.
+* Gerado em 2026-12-14. Troque o caminho abaixo pela pasta onde salvou os .csv.
+SET UNICODE=ON.
+FILE HANDLE dados /NAME='C:\amapa_em_pesquisa'.
+
+GET DATA /TYPE=TXT /FILE='dados/areas.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=area_cod F8.0 area_id A8 area_nome A36.
+DATASET NAME areas.
+VARIABLE LABELS area_cod 'Código da área' /area_id 'Sigla da área' /area_nome 'Nome da área'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/tipos.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=tipo_cod F8.0 tipo_id A8 tipo_nome A29.
+DATASET NAME tipos.
+VARIABLE LABELS tipo_cod 'Código do tipo de material' /tipo_id 'Sigla do tipo' /tipo_nome 'Tipo de material'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/obras.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=obra_id F8.0 ano F8.0 titulo A115 autor A57 tipo_cod F8.0 area_cod F8.0 descricao A96 link A108 temas A56.
+DATASET NAME obras.
+VARIABLE LABELS obra_id 'Identificador da obra' /ano 'Ano de publicação' /titulo 'Título' /autor 'Autor ou instituição' /tipo_cod 'Tipo de material (código)' /area_cod 'Área do conhecimento (código)' /descricao 'Descrição' /link 'Link de acesso' /temas 'Temas, separados por ponto e vírgula'.
+VALUE LABELS area_cod 1 'Ciências humanas' 2 'Saberes tradicionais' 3 'Ciências biológicas' 4 'Ciências da saúde' 5 'Ciências sociais aplicadas' 6 'Economia e geração de valor' 7 'Segurança, fronteira e violência' 8 'Meio ambiente e clima' 9 'Ciências exatas e tecnológicas' 10 'Ciências agrárias e pesca' 11 'Letras e linguística' 12 'Filosofia' 13 'Educação' 14 'Artes e cultura' 15 'Moda e design'.
+VALUE LABELS tipo_cod 1 'Artigos e papers' 2 'Teses, dissertações e TCC' 3 'Jornais e sites' 4 'Livros' 5 'Documentos oficiais' 6 'Mapas' 7 'Dados e biodiversidade'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/obra_temas.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=obra_id F8.0 tema A21.
+DATASET NAME obra_temas.
+VARIABLE LABELS obra_id 'Identificador da obra' /tema 'Tema'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/conexoes.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=origem_id F8.0 destino_id F8.0 peso F8.0 temas_comuns A41.
+DATASET NAME conexoes.
+VARIABLE LABELS origem_id 'Obra de origem' /destino_id 'Obra de destino' /peso 'Número de temas em comum' /temas_comuns 'Temas em comum'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/bases.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=base_id F8.0 nome A47 descricao A93 regiao A17 tipos A15 link A238.
+DATASET NAME bases.
+VARIABLE LABELS base_id 'Identificador da base' /nome 'Nome da base' /descricao 'Descrição' /regiao 'Região' /tipos 'Tipos de material' /link 'Endereço'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/lugares.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=lugar_id F8.0 nome A47 cat_cod F8.0 categoria A27 latitude F10.5 longitude F10.5 descricao A79.
+DATASET NAME lugares.
+VARIABLE LABELS lugar_id 'Identificador do lugar' /nome 'Nome' /cat_cod 'Categoria (código)' /categoria 'Categoria' /latitude 'Latitude aproximada' /longitude 'Longitude aproximada' /descricao 'Descrição'.
+VALUE LABELS cat_cod 1 'Municípios' 2 'Terras indígenas' 3 'Unidades de conservação' 4 'Comunidades remotas'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/mapas_historicos.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=mapa_id F8.0 periodo A22 data_texto A20 titulo A94 onde_esta A165 area_retratada A109 lacuna A198 lat_min F10.5 lon_min F10.5 lat_max F10.5 lon_max F10.5.
+DATASET NAME mapas_historicos.
+VARIABLE LABELS mapa_id 'Identificador do mapa' /periodo 'Século' /data_texto 'Data' /titulo 'Título' /onde_esta 'Onde o original está guardado' /area_retratada 'Área retratada' /lacuna 'O que falta pesquisar' /lat_min 'Latitude mínima' /lon_min 'Longitude mínima' /lat_max 'Latitude máxima' /lon_max 'Longitude máxima'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/lacunas.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=lacuna_id F8.0 tema A54 descricao A155 termo_busca A67.
+DATASET NAME lacunas.
+VARIABLE LABELS lacuna_id 'Identificador' /tema 'Tema pouco pesquisado' /descricao 'Descrição' /termo_busca 'Termo de busca sugerido'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/possibilidades_mapa.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=poss_id F8.0 lugar_id F8.0 titulo A40 descricao A120 termo_busca A45.
+DATASET NAME possibilidades_mapa.
+VARIABLE LABELS poss_id 'Identificador' /lugar_id 'Lugar (identificador)' /titulo 'Possibilidade de pesquisa' /descricao 'Descrição' /termo_busca 'Termo de busca sugerido'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/chuva_macapa.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=mes_num F8.0 mes A11 chuva_mm_aprox F8.0.
+DATASET NAME chuva_macapa.
+VARIABLE LABELS mes_num 'Mês (número)' /mes 'Mês' /chuva_mm_aprox 'Chuva média aproximada (mm)'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/panorama.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=topico_id A8 topico A30 situacao A44 ponto_num F8.0 ponto A219 atualizado_em A9.
+DATASET NAME panorama.
+VARIABLE LABELS topico_id 'Sigla do tema' /topico 'Tema' /situacao 'Situação resumida' /ponto_num 'Número do ponto' /ponto 'Ponto do panorama' /atualizado_em 'Mês da atualização'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/panorama_fontes.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=topico_id A8 fonte A52 link A198.
+DATASET NAME panorama_fontes.
+VARIABLE LABELS topico_id 'Sigla do tema' /fonte 'Fonte' /link 'Link'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/legislacao.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=norma_id F8.0 tipo A29 numero A11 data A12 ementa A123 tema A30 link A94.
+DATASET NAME legislacao.
+VARIABLE LABELS norma_id 'Identificador' /tipo 'Tipo de norma' /numero 'Número' /data 'Data (AAAA-MM-DD ou ano)' /ementa 'Ementa resumida' /tema 'Tema' /link 'Link do texto'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/indicadores.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=indicador_id F8.0 grupo A27 valor A19 indicador A56 detalhe A115 fonte A62 link A184 atualizado A12.
+DATASET NAME indicadores.
+VARIABLE LABELS indicador_id 'Identificador do indicador' /grupo 'Grupo' /valor 'Valor publicado' /indicador 'Indicador' /detalhe 'Detalhe' /fonte 'Fonte oficial' /link 'Link da fonte' /atualizado 'Data da atualização'.
+EXECUTE.
+
+* Exemplo: frequência de obras por área.
+DATASET ACTIVATE obras.
+FREQUENCIES VARIABLES=area_cod tipo_cod.

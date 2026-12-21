@@ -1,0 +1,65 @@
+origem_id,destino_id,peso,temas_comuns
+1,2,3,"Contestado; fronteira; diplomacia"
+1,3,3,"Contestado; fronteira; diplomacia"
+1,8,2,"fronteira; diplomacia"
+1,10,1,Oiapoque
+1,11,1,Oiapoque
+1,12,1,Contestado
+1,13,1,Contestado
+1,14,1,Oiapoque
+1,17,1,Oiapoque
+1,20,1,Contestado
+2,3,3,"Contestado; fronteira; diplomacia"
+2,5,1,cartografia
+2,8,3,"fronteira; cartografia; diplomacia"
+2,9,1,cartografia
+2,12,1,Contestado
+2,13,1,Contestado
+2,15,1,cartografia
+2,19,1,cartografia
+2,20,1,Contestado
+3,8,2,"fronteira; diplomacia"
+3,12,1,Contestado
+3,13,1,Contestado
+3,20,1,Contestado
+4,5,1,Território Federal
+4,6,1,história regional
+4,12,1,Território Federal
+4,13,1,história regional
+4,16,1,Território Federal
+4,20,1,história regional
+5,8,1,cartografia
+5,9,1,cartografia
+5,12,1,Território Federal
+5,15,1,cartografia
+5,16,1,Território Federal
+5,19,1,cartografia
+5,20,1,geografia
+6,13,2,"história regional; ensino"
+6,18,1,ensino
+6,20,1,história regional
+7,12,1,história política
+7,14,1,história política
+8,9,2,"cartografia; Mapa das Cortes"
+8,15,1,cartografia
+8,19,1,cartografia
+9,15,1,cartografia
+9,19,1,cartografia
+10,11,2,"povos indígenas; Oiapoque"
+10,14,2,"povos indígenas; Oiapoque"
+10,17,2,"povos indígenas; Oiapoque"
+11,14,2,"povos indígenas; Oiapoque"
+11,16,1,patrimônio
+11,17,3,"povos indígenas; Oiapoque; patrimônio"
+11,18,1,patrimônio
+12,13,1,Contestado
+12,14,1,história política
+12,16,1,Território Federal
+12,20,1,Contestado
+13,18,1,ensino
+13,20,2,"Contestado; história regional"
+14,17,2,"povos indígenas; Oiapoque"
+15,19,1,cartografia
+16,17,1,patrimônio
+16,18,1,patrimônio
+17,18,1,patrimônio

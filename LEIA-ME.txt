@@ -1,0 +1,63 @@
+AMAPÁ EM PESQUISA – PACOTE PARA PUBLICAR
+Criação do site: Luana Darby Nayrra da Silva Barbosa, professora e pesquisadora da Universidade Federal do Amapá (Unifap)
+
+O QUE TEM NESTA PASTA
+- index.html ............ o site completo (PT, EN, ES, FR)
+- api/busca.js .......... busca integrada (OpenAlex + Crossref), roda na Vercel
+- vercel.json ........... cabeçalhos de segurança para a Vercel
+- _headers .............. os mesmos cabeçalhos, caso use Netlify ou Cloudflare Pages
+- manifest.webmanifest, sw.js, icon-192.png, icon-512.png ... aplicativo instalável e uso offline
+- dados/ ................ CSV, sintaxe SPSS (.sps) e banco MySQL (.sql) prontos
+
+1. PUBLICAR NA VERCEL (grátis, recomendado)
+   a) Num computador, crie uma conta em vercel.com (pode entrar com Google ou GitHub).
+   b) Crie um repositório no GitHub e envie todos os arquivos desta pasta
+      (no site do GitHub: "Add file" > "Upload files").
+   c) Na Vercel: "Add New…" > "Project" > escolha o repositório > "Deploy".
+      Não é preciso configurar build: é um site estático com uma função em /api.
+   d) O site fica no ar em https://NOME-DO-PROJETO.vercel.app
+      Sugestão de nome do projeto: amapaempesquisa  ->  amapaempesquisa.vercel.app
+
+2. ATIVAR A BUSCA DENTRO DO SITE (chave protegida)
+   a) Crie uma conta gratuita em openalex.org e copie sua chave em openalex.org/settings/api.
+   b) Na Vercel: Project > Settings > Environment Variables:
+        OPENALEX_API_KEY = (cole a chave)
+        CONTACT_EMAIL    = um e-mail de contato (usado pelo Crossref; opcional)
+   c) Faça "Redeploy". A chave fica só no servidor: nunca aparece no navegador.
+   Sem a chave, a busca funciona só com o Crossref.
+   A chave gratuita do OpenAlex dá cerca de 1.000 buscas por dia; as respostas
+   ficam em cache por 1 hora para economizar.
+
+   LEITOR INTEGRADO (/api/leitor): ao tocar em qualquer link, a fonte abre dentro
+   do site, com título, resumo e texto da página. Ele usa a mesma chave do OpenAlex
+   para mostrar resumos de artigos com DOI. Só lê os sites que o portal cita (lista
+   fechada), por segurança. Alguns sites montados por programas no navegador ou
+   que bloqueiam leitores mostram só o botão "Abrir a fonte original".
+
+3. ENDEREÇO PRÓPRIO (opcional, pago)
+   Registre amapaempesquisa.com.br em registro.br e, na Vercel,
+   Settings > Domains > adicione o domínio e siga as instruções de DNS.
+
+4. APLICATIVO NO CELULAR E NO COMPUTADOR
+   Android (Chrome) e HarmonyOS (Huawei Browser): menu > "Adicionar à tela inicial".
+   iPhone e iPad (Safari): botão Compartilhar > "Adicionar à Tela de Início".
+   Computador (Chrome ou Edge): ícone de instalar na barra de endereço.
+   Depois da primeira visita, o site abre mesmo sem internet (o mapa e a busca precisam de rede).
+
+5. CONTAR AS VISITAS (grátis, sem cookies)
+   Crie uma conta em goatcounter.com, escolha um código (ex.: amapaempesquisa) e
+   coloque-o no index.html na linha <meta name="contador" content="">.
+   Para mostrar o total no rodapé, ative "Allow adding visitor counts on your website".
+
+6. DEPOIS DE PUBLICAR, CONFIRA
+   - mapa de satélite aparece; GPS mostra sua posição e as distâncias;
+   - botão azul do VLibras aparece no canto (Libras);
+   - "Abrir o mapa aqui" abre os mapas históricos;
+   - "Buscar aqui no site" mostra resultados.
+
+SEGURANÇA
+- Só o script do próprio site roda (conferido por hash), com HTTPS obrigatório,
+  bloqueio de iframe (clickjacking), nosniff e GPS restrito ao próprio site.
+- Para o VLibras funcionar, a política permite 'unsafe-eval' para o plugin do governo.
+- Se editar o código do script do index.html, o hash precisa ser refeito.
+  Mudar os blocos de dados (obras, leis, panorama, traduções) ou a linha do contador NÃO exige.
