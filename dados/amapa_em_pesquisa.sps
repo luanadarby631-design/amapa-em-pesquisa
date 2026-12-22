@@ -1,6 +1,6 @@
 * Amapá em Pesquisa: sintaxe SPSS para importar os arquivos CSV.
 * Criação do site: Luana Darby Nayrra da Silva Barbosa, professora e pesquisadora da Unifap.
-* Gerado em 2026-12-14. Troque o caminho abaixo pela pasta onde salvou os .csv.
+* Gerado em 2026-12-21. Troque o caminho abaixo pela pasta onde salvou os .csv.
 SET UNICODE=ON.
 FILE HANDLE dados /NAME='C:\amapa_em_pesquisa'.
 

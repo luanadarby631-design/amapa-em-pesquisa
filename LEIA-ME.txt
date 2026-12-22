@@ -61,3 +61,18 @@ SEGURANÇA
 - Para o VLibras funcionar, a política permite 'unsafe-eval' para o plugin do governo.
 - Se editar o código do script do index.html, o hash precisa ser refeito.
   Mudar os blocos de dados (obras, leis, panorama, traduções) ou a linha do contador NÃO exige.
+
+
+HISTÓRICO DE VISITAS ANÔNIMO (/api/visitas)
+   O portal mostra quantas visitas recebeu por dia, sem guardar nada de quem visita
+   (nem IP, nem cookies, nem localização). Para ligar:
+   1. Na Vercel, abra o projeto > Storage (ou Marketplace) > Upstash for Redis >
+      Create (o plano gratuito basta) e conecte ao projeto.
+   2. A Vercel cria sozinha as variáveis KV_REST_API_URL e KV_REST_API_TOKEN
+      (ou UPSTASH_REDIS_REST_URL e UPSTASH_REDIS_REST_TOKEN). Faça Redeploy.
+   3. A seção "Histórico de visitas" aparece sozinha quando houver dados.
+   Sem essas variáveis, o painel fica escondido e nada é contado.
+
+FOTOS DO TOPO E GALERIA
+   As fotos vêm da Wikipédia e do Wikimedia Commons, com autor e licença mostrados
+   na tela. Não é preciso configurar nada.

@@ -1,6 +1,6 @@
 -- Amapá em Pesquisa: banco de dados aberto
 -- Criação do site: Luana Darby Nayrra da Silva Barbosa, professora e pesquisadora da Unifap
--- Gerado em 2026-12-14. Coordenadas e chuva são aproximadas.
+-- Gerado em 2026-12-21. Coordenadas e chuva são aproximadas.
 
 CREATE DATABASE IF NOT EXISTS amapa_em_pesquisa CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE amapa_em_pesquisa;
@@ -260,26 +260,28 @@ INSERT INTO bases (base_id, nome, descricao, regiao, tipos, link) VALUES
 (51, 'Europeana', 'Acervos de museus e bibliotecas europeus', 'Europa', 'map; liv', 'https://www.europeana.eu/'),
 (52, 'Google Acadêmico', 'Artigos, papers, resumos, teses e livros', 'Mundo', 'art; tes; liv', 'https://scholar.google.com/'),
 (53, 'Semantic Scholar', 'Artigos científicos com resumos e citações', 'Mundo', 'art', 'https://www.semanticscholar.org/'),
-(54, 'CORE', 'Milhões de artigos e teses de acesso aberto', 'Mundo', 'art; tes', 'https://core.ac.uk/'),
-(55, 'BASE – Bielefeld', 'Um dos maiores buscadores acadêmicos de acesso aberto', 'Mundo', 'art; tes', 'https://www.base-search.net/'),
-(56, 'OATD', 'Teses e dissertações abertas do mundo inteiro', 'Mundo', 'tes', 'https://oatd.org/'),
-(57, 'JSTOR', 'Revistas acadêmicas e livros', 'Mundo', 'art; liv', 'https://www.jstor.org/'),
-(58, 'Dimensions', 'Publicações, financiamentos e patentes', 'Mundo', 'art', 'https://app.dimensions.ai/'),
-(59, 'PubMed', 'Pesquisa biomédica e em saúde', 'Mundo', 'art', 'https://pubmed.ncbi.nlm.nih.gov/'),
-(60, 'Zenodo', 'Dados, artigos e materiais de pesquisa abertos', 'Mundo', 'dad; art', 'https://zenodo.org/'),
-(61, 'DOAJ', 'Diretório de revistas de acesso aberto', 'Mundo', 'art', 'https://doaj.org/'),
-(62, 'Scopus', 'Base de citações (acesso institucional)', 'Mundo', 'art', 'https://www.scopus.com/'),
-(63, 'Web of Science', 'Base de citações (acesso institucional)', 'Mundo', 'art', 'https://www.webofscience.com/'),
-(64, 'ProQuest Dissertations', 'Teses internacionais (acesso institucional)', 'Mundo', 'tes', 'https://www.proquest.com/'),
-(65, 'Google Livros', 'Livros de editoras do Brasil e do exterior', 'Mundo', 'liv', 'https://www.google.com/'),
-(66, 'WorldCat', 'Catálogo de bibliotecas do mundo inteiro', 'Mundo', 'liv', 'https://search.worldcat.org/'),
-(67, 'HathiTrust', 'Milhões de livros digitalizados de universidades', 'Mundo', 'liv; ofi', 'https://catalog.hathitrust.org/'),
-(68, 'Internet Archive', 'Livros antigos, relatórios e documentos', 'Mundo', 'liv; ofi; map', 'https://archive.org/'),
-(69, 'Biodiversity Heritage Library', 'Literatura histórica sobre biodiversidade', 'Mundo', 'liv; dad', 'https://www.biodiversitylibrary.org/'),
-(70, 'GBIF', 'Registros mundiais de ocorrência de espécies', 'Mundo', 'dad', 'https://www.gbif.org/'),
-(71, 'Library of Congress – Mapas', 'Cartoteca da Biblioteca do Congresso dos EUA', 'Mundo', 'map', 'https://www.loc.gov/'),
-(72, 'David Rumsey Map Collection', 'Mais de 100 mil mapas históricos', 'Mundo', 'map', 'https://www.davidrumsey.com/'),
-(73, 'Wikimedia Commons', 'Mapas, fotos e documentos de uso livre', 'Mundo', 'map', 'https://commons.wikimedia.org/');
+(54, 'Academia.edu', 'Artigos, capítulos e trabalhos enviados pelos próprios pesquisadores', 'Mundo', 'art; tes; liv', 'https://www.academia.edu/'),
+(55, 'Scribd', 'Livros e documentos enviados por usuários; confira a origem e os direitos de cada arquivo', 'Mundo', 'liv; art', 'https://www.scribd.com/'),
+(56, 'CORE', 'Milhões de artigos e teses de acesso aberto', 'Mundo', 'art; tes', 'https://core.ac.uk/'),
+(57, 'BASE – Bielefeld', 'Um dos maiores buscadores acadêmicos de acesso aberto', 'Mundo', 'art; tes', 'https://www.base-search.net/'),
+(58, 'OATD', 'Teses e dissertações abertas do mundo inteiro', 'Mundo', 'tes', 'https://oatd.org/'),
+(59, 'JSTOR', 'Revistas acadêmicas e livros', 'Mundo', 'art; liv', 'https://www.jstor.org/'),
+(60, 'Dimensions', 'Publicações, financiamentos e patentes', 'Mundo', 'art', 'https://app.dimensions.ai/'),
+(61, 'PubMed', 'Pesquisa biomédica e em saúde', 'Mundo', 'art', 'https://pubmed.ncbi.nlm.nih.gov/'),
+(62, 'Zenodo', 'Dados, artigos e materiais de pesquisa abertos', 'Mundo', 'dad; art', 'https://zenodo.org/'),
+(63, 'DOAJ', 'Diretório de revistas de acesso aberto', 'Mundo', 'art', 'https://doaj.org/'),
+(64, 'Scopus', 'Base de citações (acesso institucional)', 'Mundo', 'art', 'https://www.scopus.com/'),
+(65, 'Web of Science', 'Base de citações (acesso institucional)', 'Mundo', 'art', 'https://www.webofscience.com/'),
+(66, 'ProQuest Dissertations', 'Teses internacionais (acesso institucional)', 'Mundo', 'tes', 'https://www.proquest.com/'),
+(67, 'Google Livros', 'Livros de editoras do Brasil e do exterior', 'Mundo', 'liv', 'https://www.google.com/'),
+(68, 'WorldCat', 'Catálogo de bibliotecas do mundo inteiro', 'Mundo', 'liv', 'https://search.worldcat.org/'),
+(69, 'HathiTrust', 'Milhões de livros digitalizados de universidades', 'Mundo', 'liv; ofi', 'https://catalog.hathitrust.org/'),
+(70, 'Internet Archive', 'Livros antigos, relatórios e documentos', 'Mundo', 'liv; ofi; map', 'https://archive.org/'),
+(71, 'Biodiversity Heritage Library', 'Literatura histórica sobre biodiversidade', 'Mundo', 'liv; dad', 'https://www.biodiversitylibrary.org/'),
+(72, 'GBIF', 'Registros mundiais de ocorrência de espécies', 'Mundo', 'dad', 'https://www.gbif.org/'),
+(73, 'Library of Congress – Mapas', 'Cartoteca da Biblioteca do Congresso dos EUA', 'Mundo', 'map', 'https://www.loc.gov/'),
+(74, 'David Rumsey Map Collection', 'Mais de 100 mil mapas históricos', 'Mundo', 'map', 'https://www.davidrumsey.com/'),
+(75, 'Wikimedia Commons', 'Mapas, fotos e documentos de uso livre', 'Mundo', 'map', 'https://commons.wikimedia.org/');
 
 CREATE TABLE lugares (lugar_id INT PRIMARY KEY, nome VARCHAR(150) NOT NULL, cat_cod INT, categoria VARCHAR(60), latitude DECIMAL(8,5), longitude DECIMAL(8,5), descricao VARCHAR(300)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 INSERT INTO lugares (lugar_id, nome, cat_cod, categoria, latitude, longitude, descricao) VALUES
