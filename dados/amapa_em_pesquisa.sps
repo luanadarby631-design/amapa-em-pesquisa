@@ -1,6 +1,6 @@
 * Amapá em Pesquisa: sintaxe SPSS para importar os arquivos CSV.
 * Criação do site: Luana Darby Nayrra da Silva Barbosa, professora e pesquisadora da Unifap.
-* Gerado em 2026-12-21. Troque o caminho abaixo pela pasta onde salvou os .csv.
+* Gerado em 2026-12-22. Troque o caminho abaixo pela pasta onde salvou os .csv.
 SET UNICODE=ON.
 FILE HANDLE dados /NAME='C:\amapa_em_pesquisa'.
 
@@ -74,7 +74,7 @@ VARIABLE LABELS mes_num 'Mês (número)' /mes 'Mês' /chuva_mm_aprox 'Chuva méd
 EXECUTE.
 
 GET DATA /TYPE=TXT /FILE='dados/panorama.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
-  /VARIABLES=topico_id A8 grupo A8 topico A30 situacao A44 ponto_num F8.0 ponto A228 atualizado_em A9.
+  /VARIABLES=topico_id A8 grupo A8 topico A35 situacao A44 ponto_num F8.0 ponto A271 atualizado_em A9.
 DATASET NAME panorama.
 VARIABLE LABELS topico_id 'Sigla do tema' /grupo 'Grupo do tema: eco (economia), cie (ciência e ambiente), soc (sociedade e política)' /topico 'Tema' /situacao 'Situação resumida' /ponto_num 'Número do ponto' /ponto 'Ponto do panorama' /atualizado_em 'Mês da atualização'.
 EXECUTE.
@@ -86,7 +86,7 @@ VARIABLE LABELS topico_id 'Sigla do tema' /fonte 'Fonte' /link 'Link'.
 EXECUTE.
 
 GET DATA /TYPE=TXT /FILE='dados/legislacao.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
-  /VARIABLES=norma_id F8.0 tipo A29 numero A11 data A12 ementa A123 tema A30 link A94.
+  /VARIABLES=norma_id F8.0 tipo A49 numero A14 data A12 ementa A183 tema A30 link A125.
 DATASET NAME legislacao.
 VARIABLE LABELS norma_id 'Identificador' /tipo 'Tipo de norma' /numero 'Número' /data 'Data (AAAA-MM-DD ou ano)' /ementa 'Ementa resumida' /tema 'Tema' /link 'Link do texto'.
 EXECUTE.

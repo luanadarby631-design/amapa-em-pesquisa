@@ -57,14 +57,16 @@ async function pega(url, headers) {
   } finally { clearTimeout(t); }
 }
 
-async function openalex(q, key) {
+const POR_PAGINA = 25;
+async function openalex(q, key, pagina) {
   const p = new URLSearchParams({
-    search: q, per_page: '12',
+    search: q, per_page: String(POR_PAGINA), page: String(pagina),
     select: 'id,doi,display_name,publication_year,authorships,primary_location,open_access,type'
   });
   p.set('api_key', key);
   const j = await pega(OPENALEX + '?' + p.toString());
-  return (Array.isArray(j.results) ? j.results : []).map(w => ({
+  const total = j && j.meta && Number.isInteger(j.meta.count) ? j.meta.count : 0;
+  const lista = (Array.isArray(j.results) ? j.results : []).map(w => ({
     fonte: 'OpenAlex',
     titulo: limpa(w.display_name, 300),
     autores: limpa((w.authorships || []).slice(0, 5).map(a => a && a.author && a.author.display_name).filter(Boolean).join(', '), 200),
@@ -75,14 +77,16 @@ async function openalex(q, key) {
     doi: doiUrl(w.doi),
     link: doiUrl(w.doi) || https(w.open_access && w.open_access.oa_url) || https(w.primary_location && w.primary_location.landing_page_url)
   }));
+  return { total, lista };
 }
 
-async function crossref(q, email) {
-  const p = new URLSearchParams({ query: q, rows: '12', select: 'DOI,title,author,issued,container-title,type,URL' });
+async function crossref(q, email, pagina) {
+  const p = new URLSearchParams({ query: q, rows: String(POR_PAGINA), offset: String((pagina - 1) * POR_PAGINA), select: 'DOI,title,author,issued,container-title,type,URL' });
   if (email) p.set('mailto', email);
   const j = await pega(CROSSREF + '?' + p.toString());
   const items = (j && j.message && Array.isArray(j.message.items)) ? j.message.items : [];
-  return items.map(w => {
+  const total = j && j.message && Number.isInteger(j.message['total-results']) ? j.message['total-results'] : 0;
+  const lista = items.map(w => {
     const y = w.issued && Array.isArray(w.issued['date-parts']) && w.issued['date-parts'][0] && w.issued['date-parts'][0][0];
     return {
       fonte: 'Crossref',
@@ -96,6 +100,7 @@ async function crossref(q, email) {
       link: doiUrl(w.DOI) || https(w.URL)
     };
   });
+  return { total, lista };
 }
 
 function responde(res, status, corpo, extra) {
@@ -119,25 +124,29 @@ async function handler(req, res) {
   const q = limpa(bruto[0], 200);
   if (q.length < 2 || q.length > 160 || !/\p{L}/u.test(q)) return responde(res, 400, { erro: 'Termo de busca inválido.' });
 
+  const pg = url.searchParams.getAll('pagina');
+  if (pg.length > 1 || (pg.length === 1 && !/^(?:[1-9]|10)$/.test(pg[0]))) return responde(res, 400, { erro: 'Página inválida.' });
+  const pagina = pg.length ? Number(pg[0]) : 1;
+
   const key = String(process.env.OPENALEX_API_KEY || '').trim();
   const emailEnv = String(process.env.CONTACT_EMAIL || '').trim();
   const email = /^[^@\s]{1,64}@[^@\s]{1,190}\.[a-z]{2,}$/i.test(emailEnv) ? emailEnv : '';
 
   const tarefas = [
-    key ? openalex(q, key) : Promise.reject(new Error('sem chave')),
-    crossref(q, email)
+    key ? openalex(q, key, pagina) : Promise.reject(new Error('sem chave')),
+    crossref(q, email, pagina)
   ];
   const [oa, cr] = await Promise.allSettled(tarefas);
   const vistos = new Set();
   const resultados = [];
   for (const lote of [oa, cr]) {
     if (lote.status !== 'fulfilled') continue;
-    for (const r of lote.value) {
+    for (const r of lote.value.lista) {
       if (!r.titulo || !r.link) continue;
       const chave = (r.doi || r.titulo.toLowerCase());
       if (vistos.has(chave)) continue;
       vistos.add(chave); resultados.push(r);
-      if (resultados.length >= 24) break;
+      if (resultados.length >= 50) break;
     }
   }
   if (oa.status !== 'fulfilled' || cr.status !== 'fulfilled') {
@@ -146,6 +155,9 @@ async function handler(req, res) {
   }
   return responde(res, 200, {
     consulta: q,
+    pagina,
+    total: { openalex: oa.status === 'fulfilled' ? oa.value.total : null, crossref: cr.status === 'fulfilled' ? cr.value.total : null },
+    mais: pagina < 10 && [oa, cr].some(l => l.status === 'fulfilled' && l.value.lista.length === POR_PAGINA),
     fontes: { openalex: oa.status === 'fulfilled' ? 'ok' : 'indisponível', crossref: cr.status === 'fulfilled' ? 'ok' : 'indisponível' },
     resultados
   });

@@ -26,7 +26,7 @@ base_id,nome,descricao,regiao,tipos,link
 25,Hemeroteca Digital Brasileira,Jornais e revistas históricos digitalizados,Brasil,jor,https://bndigital.bn.gov.br/
 26,Biblioteca Nacional Digital,"Cartografia, manuscritos e iconografia",Brasil,"map; ofi",https://bndigital.bn.gov.br/
 27,Brasiliana Guita e José Mindlin – USP,Livros raros sobre o Brasil,Brasil,liv,https://digital.bbm.usp.br/
-28,Domínio Público,Obras em domínio público do MEC,Brasil,liv,http://www.dominiopublico.gov.br/
+28,Domínio Público,Obras em domínio público do MEC,Brasil,liv,https://www.dominiopublico.gov.br/
 29,Acervo do Instituto Socioambiental,Notícias e documentos sobre povos indígenas e ambiente,Brasil,"jor; ofi",https://acervo.socioambiental.org/
 30,speciesLink,Registros de espécies de coleções biológicas,Brasil,dad,https://specieslink.net/
 31,Google Notícias,Reportagens recentes de jornais e portais,Mundo,jor,https://news.google.com/
@@ -43,7 +43,7 @@ base_id,nome,descricao,regiao,tipos,link
 42,Persée,Revistas francesas de ciências humanas,Europa,art,https://www.persee.fr/
 43,OpenEdition,Revistas e livros de ciências humanas e sociais,Europa,"art; liv",https://search.openedition.org/
 44,Cairn,Revistas francófonas de ciências humanas,Europa,art,https://www.cairn.info/
-45,Archives nationales d’outre-mer,Arquivos coloniais franceses da Guiana,Europa,"ofi; map",http://anom.archivesnationales.culture.gouv.fr/
+45,Archives nationales d’outre-mer,Arquivos coloniais franceses da Guiana,Europa,"ofi; map",https://www.archivesnationales.culture.gouv.fr/
 46,RetroNews,Jornais franceses históricos,Europa,jor,https://www.retronews.fr/
 47,Dialnet,Artigos e teses em espanhol,Europa,"art; tes",https://dialnet.unirioja.es/
 48,Biblioteca Digital Hispánica,Biblioteca Nacional da Espanha: mapas e livros antigos,Europa,"map; liv",https://bdh.bne.es/
