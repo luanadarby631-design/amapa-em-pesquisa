@@ -76,3 +76,9 @@ HISTÓRICO DE VISITAS ANÔNIMO (/api/visitas)
 FOTOS DO TOPO E GALERIA
    As fotos vêm da Wikipédia e do Wikimedia Commons, com autor e licença mostrados
    na tela. Não é preciso configurar nada.
+
+VERIFICAÇÃO DAS BASES (/api/status)
+   A cada 30 minutos, no máximo, o servidor confere se cada base responde e o site
+   mostra: "Funcionando agora", "Abre no navegador; bloqueia verificação" (sites como
+   o Google Acadêmico recusam robôs, mas abrem normalmente para pessoas) ou
+   "Não abriu na última verificação". Não precisa configurar nada.

@@ -74,13 +74,13 @@ VARIABLE LABELS mes_num 'Mês (número)' /mes 'Mês' /chuva_mm_aprox 'Chuva méd
 EXECUTE.
 
 GET DATA /TYPE=TXT /FILE='dados/panorama.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
-  /VARIABLES=topico_id A8 topico A30 situacao A44 ponto_num F8.0 ponto A219 atualizado_em A9.
+  /VARIABLES=topico_id A8 grupo A8 topico A30 situacao A44 ponto_num F8.0 ponto A228 atualizado_em A9.
 DATASET NAME panorama.
-VARIABLE LABELS topico_id 'Sigla do tema' /topico 'Tema' /situacao 'Situação resumida' /ponto_num 'Número do ponto' /ponto 'Ponto do panorama' /atualizado_em 'Mês da atualização'.
+VARIABLE LABELS topico_id 'Sigla do tema' /grupo 'Grupo do tema: eco (economia), cie (ciência e ambiente), soc (sociedade e política)' /topico 'Tema' /situacao 'Situação resumida' /ponto_num 'Número do ponto' /ponto 'Ponto do panorama' /atualizado_em 'Mês da atualização'.
 EXECUTE.
 
 GET DATA /TYPE=TXT /FILE='dados/panorama_fontes.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
-  /VARIABLES=topico_id A8 fonte A52 link A198.
+  /VARIABLES=topico_id A8 fonte A64 link A198.
 DATASET NAME panorama_fontes.
 VARIABLE LABELS topico_id 'Sigla do tema' /fonte 'Fonte' /link 'Link'.
 EXECUTE.
