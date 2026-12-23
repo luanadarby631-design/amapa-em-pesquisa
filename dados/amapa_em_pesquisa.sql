@@ -762,7 +762,10 @@ INSERT INTO rede_politica_pessoas (pessoa_id, sigla, nome, nome_completo, famili
 (141, 'rud', 'Rudá Nunes', NULL, 'Nunes', 1, 'Sem cargo público documentado em fonte pública', NULL, 'https://www.diariodoamapa.com.br/cadernos/nota-10/filho-de-janary-nunes-ruda-relembra-legado-do-pai-ex-governador/'),
 (142, 'ota', 'Otaciano Bento Pereira', NULL, 'Pinto Pereira', 1, 'Pioneiro e empresário; fundador da Associação Comercial', NULL, 'https://porta-retrato-ap.blogspot.com/2011/12/'),
 (143, 'har', 'Haroldo Pinto Pereira', NULL, 'Pinto Pereira', 1, 'Empresário; dirigente da Federação Amapaense de Futebol', NULL, 'https://selesnafes.com/2021/01/aos-77-anos-falece-o-empresario-haroldo-pinto-pereira/ https://porta-retrato-ap.blogspot.com/2011/12/'),
-(144, 'lcp', 'Lucenira Pimentel', NULL, 'Pimentel', 1, 'Sem cargo público documentado em fonte pública', NULL, 'https://pt.wikipedia.org/wiki/Jo%C3%A3o_Henrique_Pimentel');
+(144, 'lcp', 'Lucenira Pimentel', NULL, 'Pimentel', 1, 'Sem cargo público documentado em fonte pública', NULL, 'https://pt.wikipedia.org/wiki/Jo%C3%A3o_Henrique_Pimentel'),
+(145, 'bsa', 'Barbudo Sarraf', 'Idemar Sarraf Felipe', 'Sarraf', 0, 'Prefeito de Laranjal do Jari (maio a dezembro de 2009); Candidato a prefeito (2008 e 2012) e a deputado estadual', NULL, 'https://www.diariodoamapa.com.br/cadernos/politica/barbudo-sarraf-empresario-e-ex-prefeito-de-laranjal-do-jari-morre-em-macapa-vitima-da-covid-19/ https://informandoeeducando.blogspot.com/2012/04/'),
+(146, 'jks', 'Jackelyne Sarraf', NULL, 'Sarraf', 1, 'Sem cargo público documentado em fonte pública', NULL, 'https://www.jornaldosmunicipiosap.com.br/noticia/amapa-perde-idemar-sarraf-felipe'),
+(147, 'msa', 'Marcelo Sarraf', 'Marcelo Sarraf Santos', 'Sarraf', 0, 'Candidato a vereador de Laranjal do Jari (2012)', NULL, 'https://www.econodata.com.br/consulta-empresa/16438746000111-eleicao-2012-marcelo-sarraf-santos-vereador');
 
 CREATE TABLE rede_politica_ligacoes (ligacao_id INT PRIMARY KEY, origem VARCHAR(10) NOT NULL, destino VARCHAR(10) NOT NULL, tipo VARCHAR(10) NOT NULL, descricao VARCHAR(600), ano SMALLINT NULL, fonte VARCHAR(250), link VARCHAR(600), FOREIGN KEY (origem) REFERENCES rede_politica_pessoas(sigla), FOREIGN KEY (destino) REFERENCES rede_politica_pessoas(sigla)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 INSERT INTO rede_politica_ligacoes (ligacao_id, origem, destino, tipo, descricao, ano, fonte, link) VALUES
@@ -945,7 +948,9 @@ INSERT INTO rede_politica_ligacoes (ligacao_id, origem, destino, tipo, descricao
 (177, 'ota', 'har', 'familia', 'Pai e filho', NULL, 'Seles Nafes (2021) – morre o empresário Haroldo Pinto Pereira', 'https://selesnafes.com/2021/01/aos-77-anos-falece-o-empresario-haroldo-pinto-pereira/'),
 (178, 'jmp', 'har', 'familia', 'Irmãos', NULL, 'Blog Porta-Retrato (2011) – o pioneiro Otaciano Bento Pereira', 'https://porta-retrato-ap.blogspot.com/2011/12/'),
 (179, 'ota', 'jny', 'apoio', 'Otaciano apoiou a política de Janary Nunes', NULL, 'Blog Porta-Retrato (2011) – o pioneiro Otaciano Bento Pereira', 'https://porta-retrato-ap.blogspot.com/2011/12/'),
-(180, 'jhp', 'lcp', 'familia', 'Casados', NULL, 'Wikipédia – João Henrique Pimentel', 'https://pt.wikipedia.org/wiki/Jo%C3%A3o_Henrique_Pimentel');
+(180, 'jhp', 'lcp', 'familia', 'Casados', NULL, 'Wikipédia – João Henrique Pimentel', 'https://pt.wikipedia.org/wiki/Jo%C3%A3o_Henrique_Pimentel'),
+(181, 'bsa', 'jks', 'familia', 'Casados', NULL, 'Jornal dos Municípios (2021) – Amapá perde Idemar Sarraf Felipe', 'https://www.jornaldosmunicipiosap.com.br/noticia/amapa-perde-idemar-sarraf-felipe'),
+(182, 'bsa', 'msa', 'relato', 'Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.', NULL, 'Sem fonte pública citada', NULL);
 
 CREATE TABLE temas_pesquisados (tema_id VARCHAR(12) PRIMARY KEY, grupo VARCHAR(80), tema VARCHAR(120) NOT NULL, trabalhos INT, termo_busca VARCHAR(200)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 INSERT INTO temas_pesquisados (tema_id, grupo, tema, trabalhos, termo_busca) VALUES
