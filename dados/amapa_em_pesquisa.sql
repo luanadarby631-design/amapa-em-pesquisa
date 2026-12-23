@@ -639,11 +639,11 @@ INSERT INTO rede_politica_pessoas (pessoa_id, sigla, nome, nome_completo, famili
 (18, 'cab', 'Cabuçu Borges', NULL, 'Pinheiro Borges', 0, 'Deputado federal pelo Amapá', NULL, 'https://congressoemfoco.com.br/noticias/a-incrivel-bancada-dos-parentes-na-camara'),
 (19, 'ron', 'Ronaldo Borges', NULL, 'Pinheiro Borges', 0, 'Vice-governador do Amapá (1991–1995)', NULL, 'https://legal-amazonia.org/familias-politicas-e-poder-legistativo-no-amapa/'),
 (20, 'jon', 'Jonas Pinheiro Borges', NULL, 'Pinheiro Borges', 0, 'Senador pelo Amapá (1991–1995); Prefeito de Macapá', NULL, 'https://pt.wikipedia.org/wiki/Jonas_Pinheiro_Borges https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-biografico/gilvam-borges'),
-(21, 'tel', 'Telma Gurgel', NULL, 'Azevedo Gurgel', 0, 'Deputada estadual', NULL, 'https://www.transparencia.org.br/downloads/publicacoes/Clas%20politicos%20no%20congresso%20nacional.pdf https://en.wikipedia.org/wiki/Vin%C3%ADcius_Gurgel'),
-(22, 'vin', 'Vinícius Gurgel', 'Vinícius de Azevedo Gurgel', 'Azevedo Gurgel', 0, 'Deputado federal (desde 2011; reeleito em 2026)', NULL, 'https://en.wikipedia.org/wiki/Vin%C3%ADcius_Gurgel'),
-(23, 'hil', 'Hildegard Gurgel', 'Hildegard de Azevedo Gurgel', 'Azevedo Gurgel', 0, 'Candidato em 2022', NULL, 'https://en.wikipedia.org/wiki/Vin%C3%ADcius_Gurgel https://legal-amazonia.org/familias-politicas-e-poder-legistativo-no-amapa/'),
-(24, 'ali', 'Aline Gurgel', NULL, 'Azevedo Gurgel', 0, 'Vereadora de Macapá (2013–2016); Deputada federal (2019–2023 e a partir de 2025; reeleita em 2026)', NULL, 'https://en.wikipedia.org/wiki/Aline_Gurgel'),
-(25, 'luc', 'Luciana Gurgel', NULL, 'Azevedo Gurgel', 0, 'Deputada estadual (dois mandatos); Vice-governadora eleita em 2026', NULL, 'https://diariodopoder.com.br/uncategorized/dr-furlan-oficializa-luciana-gurgel-pl-como-vice-para-o-governo-do-amapa https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/no-amapa-dr-furlan-psd-e-o-novo-governador-do-estado'),
+(21, 'tel', 'Telma Gurgel', NULL, 'Gurgel', 0, 'Deputada estadual', NULL, 'https://www.transparencia.org.br/downloads/publicacoes/Clas%20politicos%20no%20congresso%20nacional.pdf https://en.wikipedia.org/wiki/Vin%C3%ADcius_Gurgel'),
+(22, 'vin', 'Vinícius Gurgel', 'Vinícius de Azevedo Gurgel', 'Gurgel', 0, 'Deputado federal (desde 2011; reeleito em 2026)', NULL, 'https://en.wikipedia.org/wiki/Vin%C3%ADcius_Gurgel'),
+(23, 'hil', 'Hildegard Gurgel', 'Hildegard de Azevedo Gurgel', 'Gurgel', 0, 'Candidato em 2022', NULL, 'https://en.wikipedia.org/wiki/Vin%C3%ADcius_Gurgel https://legal-amazonia.org/familias-politicas-e-poder-legistativo-no-amapa/'),
+(24, 'ali', 'Aline Gurgel', NULL, 'Gurgel', 0, 'Vereadora de Macapá (2013–2016); Deputada federal (2019–2023 e a partir de 2025; reeleita em 2026)', NULL, 'https://en.wikipedia.org/wiki/Aline_Gurgel'),
+(25, 'luc', 'Luciana Gurgel', NULL, 'Gurgel', 0, 'Deputada estadual (dois mandatos); Vice-governadora eleita em 2026', NULL, 'https://diariodopoder.com.br/uncategorized/dr-furlan-oficializa-luciana-gurgel-pl-como-vice-para-o-governo-do-amapa https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/no-amapa-dr-furlan-psd-e-o-novo-governador-do-estado'),
 (26, 'moi', 'Moisés Souza', 'Moisés Reátegui de Souza', 'Reátegui Souza', 0, 'Deputado estadual (2007–2016); Presidente da Assembleia Legislativa', NULL, 'https://pt.wikipedia.org/wiki/Mois%C3%A9s_Souza'),
 (27, 'mrc', 'Marcos Reátegui', 'Marcos José Reátegui Souza', 'Reátegui Souza', 0, 'Procurador-geral do Amapá (2006–2009); Deputado federal (2015–2019); Candidato a governador (2026)', NULL, 'https://pt.wikipedia.org/wiki/Mois%C3%A9s_Souza https://pt.wikipedia.org/wiki/Elei%C3%A7%C3%B5es_estaduais_no_Amap%C3%A1_em_2026'),
 (28, 'reg', 'Regilene Gurgel', NULL, 'Reátegui Souza', 0, 'Candidata em 2022', NULL, 'https://pt.wikipedia.org/wiki/Mois%C3%A9s_Souza https://legal-amazonia.org/familias-politicas-e-poder-legistativo-no-amapa/'),
@@ -753,7 +753,7 @@ INSERT INTO rede_politica_pessoas (pessoa_id, sigla, nome, nome_completo, famili
 (132, 'gac', 'General Azevedo Costa', NULL, 'Azevedo Costa', 1, 'Sem cargo público documentado em fonte pública', NULL, NULL),
 (133, 'rco', 'Raimundo Costa', NULL, 'Azevedo Costa', 1, 'Sem cargo público documentado em fonte pública', NULL, NULL),
 (134, 'snc', 'Socorro de Nazaré Costa', NULL, 'Azevedo Costa', 1, 'Sem cargo público documentado em fonte pública', NULL, NULL),
-(135, 'hgm', 'Hermínio Gurgel de Medeiros', NULL, 'Azevedo Gurgel', 1, 'Sem cargo público documentado em fonte pública', NULL, NULL),
+(135, 'hgm', 'Hermínio Gurgel', 'Hermínio Carlos Gurgel de Medeiros', 'Gurgel', 1, 'Radialista da Rádio Difusora de Macapá, o “Pai D’Égua” do programa Alvorada Sertaneja', NULL, 'https://porta-retrato-ap.blogspot.com/2010/09/ https://www.blogderocha.com.br/category/cultura/page/133/ https://selesnafes.com/2017/03/exclusivo-so-os-verdadeiros-amigos-ficaram-e-ajudam-diz-esposa-de-deputado-preso/'),
 (136, 'gdb', 'Geodalto Pinheiro Borges', NULL, 'Pinheiro Borges', 1, 'Sem cargo público documentado em fonte pública', NULL, NULL),
 (137, 'gdl', 'Giodilson Pinheiro Borges', NULL, 'Pinheiro Borges', 1, 'Sem cargo público documentado em fonte pública', NULL, NULL),
 (138, 'rpg', 'Raimundo Pereira Góes da Silva Netto', NULL, 'Góes', 1, 'Sem cargo público documentado em fonte pública', NULL, NULL),
@@ -950,7 +950,8 @@ INSERT INTO rede_politica_ligacoes (ligacao_id, origem, destino, tipo, descricao
 (179, 'ota', 'jny', 'apoio', 'Otaciano apoiou a política de Janary Nunes', NULL, 'Blog Porta-Retrato (2011) – o pioneiro Otaciano Bento Pereira', 'https://porta-retrato-ap.blogspot.com/2011/12/'),
 (180, 'jhp', 'lcp', 'familia', 'Casados', NULL, 'Wikipédia – João Henrique Pimentel', 'https://pt.wikipedia.org/wiki/Jo%C3%A3o_Henrique_Pimentel'),
 (181, 'bsa', 'jks', 'familia', 'Casados', NULL, 'Jornal dos Municípios (2021) – Amapá perde Idemar Sarraf Felipe', 'https://www.jornaldosmunicipiosap.com.br/noticia/amapa-perde-idemar-sarraf-felipe'),
-(182, 'bsa', 'msa', 'relato', 'Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.', NULL, 'Sem fonte pública citada', NULL);
+(182, 'bsa', 'msa', 'relato', 'Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.', NULL, 'Sem fonte pública citada', NULL),
+(183, 'hgm', 'reg', 'familia', 'Pai e filha', NULL, 'Seles Nafes (2017) – Regilene Gurgel, filha do radialista Hermínio Gurgel', 'https://selesnafes.com/2017/03/exclusivo-so-os-verdadeiros-amigos-ficaram-e-ajudam-diz-esposa-de-deputado-preso/');
 
 CREATE TABLE temas_pesquisados (tema_id VARCHAR(12) PRIMARY KEY, grupo VARCHAR(80), tema VARCHAR(120) NOT NULL, trabalhos INT, termo_busca VARCHAR(200)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 INSERT INTO temas_pesquisados (tema_id, grupo, tema, trabalhos, termo_busca) VALUES
