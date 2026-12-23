@@ -904,7 +904,7 @@ INSERT INTO rede_politica_ligacoes (ligacao_id, origem, destino, tipo, descricao
 (133, 'fur', 'oga', 'apoio', 'Furlan, suplente, assumiu a vaga de Gatinho na Assembleia depois da morte dele', 2013, 'JOTA (2024) – pré-candidatos em Macapá, via Harvard TagTeam', 'https://tagteam.harvard.edu/hub_feeds/3885/feed_items/12058171'),
 (134, 'ant', 'zln', 'familia', 'Irmãos', NULL, 'Diário do Amapá – Antônio Nogueira e os irmãos no PT', 'https://www.diariodoamapa.com.br/cadernos/politica/vitorioso-no-ped-do-pt-antonio-nogueira-prega-uniao-da-legenda/'),
 (135, 'cle', 'gut', 'nomeacao', 'No governo Clécio, Gutemberg Vilhena preside a Fundação de Amparo à Pesquisa do Amapá (Fapeap)', 2024, 'Seles Nafes (2024) – Gutemberg Vilhena, presidente da Fapeap', 'https://selesnafes.com/2024/11/iniciativa-que-combate-poluicao-da-pesca-e-apresentada-no-suriname/'),
-(136, 'cle', 'gut', 'relato', 'Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.', NULL, 'Sem fonte pública citada', NULL),
+(136, 'cle', 'gut', 'relato', 'Primos. Ainda sem fonte pública citada.', NULL, 'Sem fonte pública citada', NULL),
 (137, 'leo', 'hei', 'familia', 'Bisavô e bisneto: Leonardo é avô de João Batista de Azevedo Picanço, pai de Heitor', NULL, 'Nilson Montoril (2011) – Heitor de Azevedo Picanço, o Galinho Branco', 'https://montorilaraujo.blogspot.com/2011/09/'),
 (138, 'hei', 'rov', 'familia', 'Pai e filho', NULL, 'Nilson Montoril (2011) – Heitor de Azevedo Picanço, o Galinho Branco', 'https://montorilaraujo.blogspot.com/2011/09/'),
 (139, 'hei', 'bad', 'familia', 'Pai e filho', NULL, 'Nilson Montoril (2011) – Heitor de Azevedo Picanço, o Galinho Branco', 'https://montorilaraujo.blogspot.com/2011/09/'),
