@@ -22,3 +22,14 @@ Criação do site: **Luana Darby Nayrra da Silva Barbosa**, professora e pesquis
 3. Em **Settings > Environment Variables**, crie `OPENALEX_API_KEY` (chave gratuita do OpenAlex) e, se quiser, `CONTACT_EMAIL`. Depois faça **Redeploy**.
 
 A chave fica só no servidor e nunca aparece no navegador. Não coloque chaves ou senhas neste repositório.
+
+## Como acessar e instalar
+
+O site funciona no navegador do computador, do celular e do tablet. Também pode ser colocado na tela inicial e aberto como aplicativo, sem passar por loja de aplicativos:
+
+- **Computador (Chrome ou Edge):** ícone de instalar na barra de endereço. **Safari no Mac:** Arquivo > Adicionar ao Dock.
+- **iPhone e iPad:** Safari > Compartilhar > Adicionar à Tela de Início (no iOS 26, deixe ligado "Abrir como App Web").
+- **Android:** Chrome > Instalar (ou menu ⋮ > Adicionar à tela inicial).
+- **Huawei com HarmonyOS 5 ou mais novo:** Navegador Huawei > ∷ > Adicionar à área de trabalho.
+
+O passo a passo completo está na seção "Como acessar e instalar" do próprio site.

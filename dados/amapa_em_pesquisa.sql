@@ -1,6 +1,6 @@
 -- Amapá em Pesquisa: banco de dados aberto
 -- Criação do site: Luana Darby Nayrra da Silva Barbosa, professora e pesquisadora da Unifap
--- Gerado em 2026-12-22. Coordenadas e chuva são aproximadas.
+-- Gerado em 2026-12-23. Coordenadas e chuva são aproximadas.
 
 CREATE DATABASE IF NOT EXISTS amapa_em_pesquisa CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE amapa_em_pesquisa;

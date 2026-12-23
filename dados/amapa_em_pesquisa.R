@@ -1,6 +1,6 @@
 # Amapá em Pesquisa: script R para importar os arquivos CSV
 # Criação do site: Luana Darby Nayrra da Silva Barbosa, professora e pesquisadora da Unifap.
-# Gerado em 2026-12-22. Salve os .csv numa pasta "dados" ao lado deste script.
+# Gerado em 2026-12-23. Salve os .csv numa pasta "dados" ao lado deste script.
 
 pasta <- "dados"
 ler <- function(n) read.csv(file.path(pasta, paste0(n, ".csv")), encoding = "UTF-8", fileEncoding = "UTF-8", stringsAsFactors = FALSE, na.strings = "")
