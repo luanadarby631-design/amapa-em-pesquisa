@@ -60,10 +60,10 @@ amapa$municipios_decadas <- ler("municipios_decadas")
 attr(amapa$municipios_decadas, "rotulos") <- c(decada = "Década (ano inicial)", n_municipios = "Número de municípios", titulo = "Resumo da década", municipios = "Municípios existentes (vazio = igual à década anterior)", criados_na_decada = "Municípios criados na década", fatos = "Fatos da década", fontes = "Links das fontes")
 
 amapa$rede_politica_pessoas <- ler("rede_politica_pessoas")
-attr(amapa$rede_politica_pessoas, "rotulos") <- c(pessoa_id = "Identificador", sigla = "Sigla usada nas ligações", nome = "Nome público", familia = "Família política", cargos = "Cargos e candidaturas", atividade_empresarial_noticiada = "Atividade empresarial noticiada", fontes = "Links das fontes")
+attr(amapa$rede_politica_pessoas, "rotulos") <- c(pessoa_id = "Identificador", sigla = "Sigla usada nas ligações", nome = "Nome público", nome_completo = "Nome completo", familia = "Família política", parente_sem_cargo = "Parente sem cargo que liga famílias (1 = sim)", cargos = "Cargos e candidaturas", atividade_empresarial_noticiada = "Atividade empresarial noticiada", fontes = "Links das fontes")
 
 amapa$rede_politica_ligacoes <- ler("rede_politica_ligacoes")
-attr(amapa$rede_politica_ligacoes, "rotulos") <- c(ligacao_id = "Identificador", origem = "Sigla da pessoa de origem", destino = "Sigla da pessoa de destino", tipo = "Tipo: familia, chapa, apoio ou disputa", descricao = "Descrição da ligação", ano = "Ano", fonte = "Fonte", link = "Link da fonte")
+attr(amapa$rede_politica_ligacoes, "rotulos") <- c(ligacao_id = "Identificador", origem = "Sigla da pessoa de origem", destino = "Sigla da pessoa de destino", tipo = "Tipo: familia, chapa, apoio, disputa, nomeacao ou relato (parentesco sem fonte pública)", descricao = "Descrição da ligação", ano = "Ano", fonte = "Fonte", link = "Link da fonte")
 
 amapa$temas_pesquisados <- ler("temas_pesquisados")
 attr(amapa$temas_pesquisados, "rotulos") <- c(tema_id = "Identificador do tema no OpenAlex", grupo = "Agrupamento", tema = "Tema", trabalhos = "Trabalhos com Amapá no título ou resumo (2000–2026)", termo_busca = "Termo de busca sugerido")

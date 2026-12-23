@@ -73,17 +73,17 @@ ligacao_id,origem,destino,tipo,descricao,ano,fonte,link
 72,cle,cli,nomeacao,"No governo Clécio, a irmã Clícia Vilhena assumiu a Secretaria de Cultura",2023,Ponto da Pauta (2023) – família no governo Clécio,https://pontodapauta.com.br/noticia_view.php?id_noticia=127135
 73,cle,mon,nomeacao,"No governo Clécio, a ex-esposa Mônica Silva assumiu a Secretaria de Habitação",2023,Ponto da Pauta (2023) – família no governo Clécio,https://pontodapauta.com.br/noticia_view.php?id_noticia=127135
 74,cle,rod,nomeacao,"No governo Clécio, o genro Rodolfo Vale foi secretário de Governo",2023,Ponto da Pauta (2023) – família no governo Clécio,https://pontodapauta.com.br/noticia_view.php?id_noticia=127135
-75,jan,wal,relato,"Primos de terceiro grau, segundo a pesquisadora autora do site. Não encontramos fonte pública que confirme.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
+75,jan,wal,relato,Primos de terceiro grau. Ainda sem fonte pública citada.,,Sem fonte pública citada,
 76,con,jcap,familia,Irmãos,,Seles Nafes (2025) – Conceição Capiberibe,https://selesnafes.com/2025/08/fundadora-da-uniodonto-morre-conceicao-capiberibe/
 77,con,raq,familia,Irmãs,,Seles Nafes (2025) – Conceição Capiberibe,https://selesnafes.com/2025/08/fundadora-da-uniodonto-morre-conceicao-capiberibe/
 78,con,cam,familia,Tia e sobrinho,,Seles Nafes (2025) – Conceição Capiberibe,https://selesnafes.com/2025/08/fundadora-da-uniodonto-morre-conceicao-capiberibe/
 79,con,dav,familia,"Tia por casamento: Conceição foi casada com o empresário Alberto Alcolumbre, tio de Davi, com quem teve três filhos",,Seles Nafes (2025) – Conceição Capiberibe,https://selesnafes.com/2025/08/fundadora-da-uniodonto-morre-conceicao-capiberibe/
 80,jcap,rbe,nomeacao,Rubem Bemerguy foi secretário de Educação e procurador-geral do Estado nos governos Capiberibe (1995–2002),,Diário do Amapá (2020) – Rubem Bemerguy vice de Capiberibe,https://www.diariodoamapa.com.br/cadernos/politica/eleicoes-2020-rubem-bemerguy-recua-para-ser-vice-de-capiberibe-na-disputa-pela-pmm/
 81,jcap,rbe,chapa,Rubem Bemerguy desistiu da pré-candidatura para ser anunciado como vice de Capiberibe na disputa pela Prefeitura de Macapá,2020,Diário do Amapá (2020) – Rubem Bemerguy vice de Capiberibe,https://www.diariodoamapa.com.br/cadernos/politica/eleicoes-2020-rubem-bemerguy-recua-para-ser-vice-de-capiberibe-na-disputa-pela-pmm/
-82,fab,fur,relato,"Primos de terceiro grau, segundo a pesquisadora autora do site, que aponta José Furlan Júnior, natural de São Paulo, como elo entre os ramos. Não encontramos fonte pública que confirme.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
-83,fab,net,relato,"Primos de terceiro grau, segundo a pesquisadora autora do site, que aponta José Furlan Júnior, natural de São Paulo, como elo entre os ramos. Não encontramos fonte pública que confirme.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
-84,cri,fur,relato,"Primos de terceiro grau, segundo a pesquisadora autora do site, que aponta José Furlan Júnior, natural de São Paulo, como elo entre os ramos. Não encontramos fonte pública que confirme.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
-85,cri,net,relato,"Primos de terceiro grau, segundo a pesquisadora autora do site, que aponta José Furlan Júnior, natural de São Paulo, como elo entre os ramos. Não encontramos fonte pública que confirme.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
+82,fab,fur,relato,"Primos de terceiro grau, com José Furlan Júnior, natural de São Paulo, como elo entre os ramos. Ainda sem fonte pública citada.",,Sem fonte pública citada,
+83,fab,net,relato,"Primos de terceiro grau, com José Furlan Júnior, natural de São Paulo, como elo entre os ramos. Ainda sem fonte pública citada.",,Sem fonte pública citada,
+84,cri,fur,relato,"Primos de terceiro grau, com José Furlan Júnior, natural de São Paulo, como elo entre os ramos. Ainda sem fonte pública citada.",,Sem fonte pública citada,
+85,cri,net,relato,"Primos de terceiro grau, com José Furlan Júnior, natural de São Paulo, como elo entre os ramos. Ainda sem fonte pública citada.",,Sem fonte pública citada,
 86,dav,jos,chapa,Josiel é suplente de Davi no Senado,,"O Globo, 07/10/2020 (clipping do Senado)",https://www2.senado.leg.br/jspui/bitstream/id/582217/2/noticia.html
 87,gil,geo,chapa,Geovani foi primeiro suplente de Gilvam no Senado,,Senado – perfil de Gilvam Borges,https://www25.senado.leg.br/web/senadores/senador/-/perfil/30
 88,saj,gil,chapa,Salomão Júnior foi suplente na chapa de Gilvam ao Senado,,Senado – perfil de Gilvam Borges,https://www25.senado.leg.br/web/senadores/senador/-/perfil/30
@@ -117,11 +117,11 @@ ligacao_id,origem,destino,tipo,descricao,ano,fonte,link
 116,bal,ros,familia,Primos,,Congresso em Foco – Bala Rocha sai da disputa em favor do primo,https://www.congressoemfoco.com.br/noticia/79202/deputado-sai-da-disputa-em-favor-do-primo
 117,bal,ros,apoio,Bala Rocha desistiu de concorrer à Prefeitura de Santana para apoiar o primo Rosemiro,,Congresso em Foco – Bala Rocha sai da disputa em favor do primo,https://www.congressoemfoco.com.br/noticia/79202/deputado-sai-da-disputa-em-favor-do-primo
 118,ros,joz,familia,Foram casados,,Wikipédia – Rosemiro Rocha,https://pt.wikipedia.org/wiki/Rosemiro_Rocha
-119,ben,ros,relato,"Mesma família, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
+119,ben,ros,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
 120,jac,jam,apoio,Jaci Amanajás compareceu ao ato de filiação de Jorge ao PPS,,Wikipédia – Jorge Amanajás,https://pt.wikipedia.org/wiki/Jorge_Amanaj%C3%A1s
-121,jac,jam,relato,"Mesma família, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
+121,jac,jam,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
 122,jam,eid,apoio,"Jorge Amanajás e Eider Pena atuaram juntos pelo escoamento de grãos pelo porto de Santana, segundo reportagem",,Combate Racismo Ambiental (2018) – disputa pelo Senado no Amapá,https://racismoambiental.net.br/2018/09/25/no-amapa-briga-pelo-senado-opoe-politicos-envolvidos-em-grilagem-internacional/
-123,eid,edn,relato,"Mesma família, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
+123,eid,edn,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
 124,lbe,rfb,familia,Pai e filho,,Wikipédia – Rayfran Beirão,https://pt.wikipedia.org/wiki/Rayfran_Beir%C3%A3o
 125,rmb,rfb,familia,Mãe e filho,,Wikipédia – Rayfran Beirão,https://pt.wikipedia.org/wiki/Rayfran_Beir%C3%A3o
 126,lbe,rmb,familia,Pais de Rayfran Beirão,,Wikipédia – Rayfran Beirão,https://pt.wikipedia.org/wiki/Rayfran_Beir%C3%A3o
@@ -131,13 +131,13 @@ ligacao_id,origem,destino,tipo,descricao,ano,fonte,link
 130,wal,tjr,nomeacao,Teles Júnior foi secretário de Planejamento (2015–2018) e de Desenvolvimento Urbano (2019–2021) nos governos Waldez Góes,2015,Wikipedia (inglês) – Teles Junior,https://en.wikipedia.org/wiki/Teles_Junior
 131,jab,aab,familia,Pai e filho,,Congresso em Foco – a bancada dos parentes na Câmara,https://congressoemfoco.com.br/noticias/a-incrivel-bancada-dos-parentes-na-camara
 132,sal,dav,apoio,Salomão lançou o sobrinho Davi a deputado federal,2002,O Povo (2026) – o peso político do Amapá,https://www.opovo.com.br/noticias/politica/2026/08/21/por-que-amapa-tem-peso-politico-e-eleicao-pode-mudar-cenario.html
-133,nsa,aps,relato,"Mesma família, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
-134,lbr,lor,relato,"Mesma família, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
-135,acp,jpo,relato,"Mesma família, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
-136,jpo,agb,relato,"Mesma família, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
+133,nsa,aps,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
+134,lbr,lor,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
+135,acp,jpo,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
+136,jpo,agb,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
 137,alt,bmi,familia,Pai e filho,,Wikipédia – Bruno Mineiro,https://pt.wikipedia.org/wiki/Bruno_Mineiro_(pol%C3%ADtico)
-138,bmi,lil,relato,"Mesma família, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
-139,bre,kam,relato,"Mesma família, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
-140,mup,gil,relato,"Mesma família Pinheiro, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
+138,bmi,lil,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
+139,bre,kam,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
+140,mup,gil,relato,Mesma família Pinheiro. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
 141,jcap,jra,chapa,José Ramalho foi o 1º suplente na chapa de Capiberibe ao Senado,2026,Agência Senado – candidatos ao Senado pelo Amapá (2026),https://www12.senado.leg.br/noticias/infomaterias/2026/06/candidatos-2026-amapa
 142,fur,oga,chapa,"Furlan, suplente, assumiu a vaga de Gatinho na Assembleia depois da morte dele",2013,"JOTA (2024) – pré-candidatos em Macapá, via Harvard TagTeam",https://tagteam.harvard.edu/hub_feeds/3885/feed_items/12058171
