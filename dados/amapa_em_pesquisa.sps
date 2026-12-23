@@ -110,13 +110,13 @@ VARIABLE LABELS decada 'Década (ano inicial)' /n_municipios 'Número de municí
 EXECUTE.
 
 GET DATA /TYPE=TXT /FILE='dados/rede_politica_pessoas.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
-  /VARIABLES=pessoa_id F8.0 sigla A8 nome A30 nome_completo A42 familia A20 parente_sem_cargo F8.0 cargos A158 atividade_empresarial_noticiada A203 fontes A288.
+  /VARIABLES=pessoa_id F8.0 sigla A8 nome A30 nome_completo A42 familia A20 parente_sem_cargo F8.0 cargos A194 atividade_empresarial_noticiada A203 fontes A288.
 DATASET NAME rede_politica_pessoas.
 VARIABLE LABELS pessoa_id 'Identificador' /sigla 'Sigla usada nas ligações' /nome 'Nome público' /nome_completo 'Nome completo' /familia 'Família política' /parente_sem_cargo 'Parente sem cargo que liga famílias (1 = sim)' /cargos 'Cargos e candidaturas' /atividade_empresarial_noticiada 'Atividade empresarial noticiada' /fontes 'Links das fontes'.
 EXECUTE.
 
 GET DATA /TYPE=TXT /FILE='dados/rede_politica_ligacoes.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
-  /VARIABLES=ligacao_id F8.0 origem A8 destino A8 tipo A10 descricao A133 ano F8.0 fonte A68 link A199.
+  /VARIABLES=ligacao_id F8.0 origem A8 destino A8 tipo A10 descricao A152 ano F8.0 fonte A74 link A199.
 DATASET NAME rede_politica_ligacoes.
 VARIABLE LABELS ligacao_id 'Identificador' /origem 'Sigla da pessoa de origem' /destino 'Sigla da pessoa de destino' /tipo 'Tipo: familia, chapa, apoio, disputa, nomeacao ou relato (parentesco sem fonte pública)' /descricao 'Descrição da ligação' /ano 'Ano' /fonte 'Fonte' /link 'Link da fonte'.
 EXECUTE.

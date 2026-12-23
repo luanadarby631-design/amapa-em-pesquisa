@@ -144,3 +144,15 @@ ligacao_id,origem,destino,tipo,descricao,ano,fonte,link
 143,ant,zln,familia,Irmãos,,Diário do Amapá – Antônio Nogueira e os irmãos no PT,https://www.diariodoamapa.com.br/cadernos/politica/vitorioso-no-ped-do-pt-antonio-nogueira-prega-uniao-da-legenda/
 144,cle,gut,nomeacao,"No governo Clécio, Gutemberg Vilhena preside a Fundação de Amparo à Pesquisa do Amapá (Fapeap)",2024,"Seles Nafes (2024) – Gutemberg Vilhena, presidente da Fapeap",https://selesnafes.com/2024/11/iniciativa-que-combate-poluicao-da-pesca-e-apresentada-no-suriname/
 145,cle,gut,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
+146,leo,hei,familia,"Bisavô e bisneto: Leonardo é avô de João Batista de Azevedo Picanço, pai de Heitor",,"Nilson Montoril (2011) – Heitor de Azevedo Picanço, o Galinho Branco",https://montorilaraujo.blogspot.com/2011/09/
+147,hei,rov,familia,Pai e filho,,"Nilson Montoril (2011) – Heitor de Azevedo Picanço, o Galinho Branco",https://montorilaraujo.blogspot.com/2011/09/
+148,hei,bad,familia,Pai e filho,,"Nilson Montoril (2011) – Heitor de Azevedo Picanço, o Galinho Branco",https://montorilaraujo.blogspot.com/2011/09/
+149,rov,bad,familia,Irmãos,,"Nilson Montoril (2011) – Heitor de Azevedo Picanço, o Galinho Branco",https://montorilaraujo.blogspot.com/2011/09/
+150,azc,alx,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
+151,azc,raq,chapa,Raquel Capiberibe foi vice-prefeita de Azevedo Costa e rompeu com ele em 1987,1986,Amapá Dia a Dia (Edgar Rodrigues) – Raquel Capiberibe e Azevedo Costa,https://edgar-rodrigues.blogspot.com/2016/01/
+152,aro,wal,familia,"Mesma família Góes. A Wikipédia chama Waldez de irmão de Aroldo, mas dá pais diferentes para os dois, por isso o grau exato não está confirmado",,Wikipédia – Aroldo Góes,https://pt.wikipedia.org/wiki/Aroldo_G%C3%B3es
+153,fat,yur,familia,Mãe e filho,,"O Antagônico (2025) – Yuri Pelaes, filho de Fátima",https://oantagonico.net.br/macapa-a-deputada-fatima-pelaes-o-acidente-a-morte-do-marido
+154,fat,bet,familia,Tia e sobrinha,,"Seles Nafes (2018) – Beth Pelaes, sobrinha de Fátima",https://selesnafes.com/2018/03/prefeita-de-34-anos-e-sondada-por-grupos-antagonicos/
+155,yur,bet,familia,Primos,,"Seles Nafes (2018) – Beth Pelaes, sobrinha de Fátima",https://selesnafes.com/2018/03/prefeita-de-34-anos-e-sondada-por-grupos-antagonicos/
+156,wal,fat,nomeacao,Waldez Góes convidou Fátima Pelaes para a Secretaria de Turismo do Estado,2004,FGV CPDOC – Fátima Pelaes,https://www18.fgv.br/CPDOC/ACERVO/dicionarios/verbete-biografico/fatima-lucia-pelaes
+157,iac,lei,familia,Casados,,A Gazeta do Amapá (2025) – Iaci Pelaes dos Reis e Léia Pelaes,https://agazetadoamapa.com.br/colunista/coluna-tribuna-crista-no-851-22-06-2025
