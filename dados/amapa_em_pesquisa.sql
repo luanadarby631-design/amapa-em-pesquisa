@@ -720,7 +720,9 @@ INSERT INTO rede_politica_pessoas (pessoa_id, sigla, nome, nome_completo, famili
 (103, 'kam', 'Kamille Almeida', NULL, 'Almeida', 0, 'Candidata a deputada federal (2026)', NULL, 'https://portaln10.com.br/politica/eleicoes/2026/apuracao/amapa/'),
 (104, 'mup', 'Murilo Pinheiro', 'Murilo Agostinho Pinheiro', 'Pinheiro Borges', 0, 'Deputado federal (eleito em 1994)', NULL, 'https://www.tre-ap.jus.br/eleicoes/eleicoes-anteriores/eleicoes-anteriores-dados-complementares/eleicoes-anteriores-88-a-96/eleicoes-94-dados-das-eleicoes'),
 (105, 'jra', 'José Ramalho', NULL, 'Ramalho', 0, '1º suplente na chapa de João Capiberibe ao Senado (2026)', NULL, 'https://www12.senado.leg.br/noticias/infomaterias/2026/06/candidatos-2026-amapa'),
-(106, 'oga', 'Gatinho', 'Ocivaldo Serique Gato', 'Gato', 0, 'Deputado estadual (morreu em 2013)', NULL, 'https://tagteam.harvard.edu/hub_feeds/3885/feed_items/12058171');
+(106, 'oga', 'Gatinho', 'Ocivaldo Serique Gato', 'Gato', 0, 'Deputado estadual (morreu em 2013)', NULL, 'https://tagteam.harvard.edu/hub_feeds/3885/feed_items/12058171'),
+(107, 'zln', 'Zé Luiz Nogueira', 'José Luiz Nogueira', 'Nogueira', 0, 'Vereador de Santana; Presidente estadual do PT no Amapá', NULL, 'https://www.luizmelo.blog.br/destaques/politica-22/ https://www.diariodoamapa.com.br/cadernos/politica/vitorioso-no-ped-do-pt-antonio-nogueira-prega-uniao-da-legenda/'),
+(108, 'gut', 'Gutemberg Vilhena', 'Gutemberg de Vilhena Silva', 'Vilhena Vieira', 0, 'Professor de Geografia Política da Unifap; Presidente da Fundação de Amparo à Pesquisa do Amapá (Fapeap)', NULL, 'https://selesnafes.com/2024/11/iniciativa-que-combate-poluicao-da-pesca-e-apresentada-no-suriname/ https://scholar.google.com.br/citations?user=weGwjn4AAAAJ&hl=pt-BR');
 
 CREATE TABLE rede_politica_ligacoes (ligacao_id INT PRIMARY KEY, origem VARCHAR(10) NOT NULL, destino VARCHAR(10) NOT NULL, tipo VARCHAR(10) NOT NULL, descricao VARCHAR(600), ano SMALLINT NULL, fonte VARCHAR(250), link VARCHAR(600), FOREIGN KEY (origem) REFERENCES rede_politica_pessoas(sigla), FOREIGN KEY (destino) REFERENCES rede_politica_pessoas(sigla)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 INSERT INTO rede_politica_ligacoes (ligacao_id, origem, destino, tipo, descricao, ano, fonte, link) VALUES
@@ -865,7 +867,10 @@ INSERT INTO rede_politica_ligacoes (ligacao_id, origem, destino, tipo, descricao
 (139, 'bre', 'kam', 'relato', 'Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.', NULL, 'Sem fonte pública citada', NULL),
 (140, 'mup', 'gil', 'relato', 'Mesma família Pinheiro. O grau de parentesco ainda não foi documentado em fonte pública.', NULL, 'Sem fonte pública citada', NULL),
 (141, 'jcap', 'jra', 'chapa', 'José Ramalho foi o 1º suplente na chapa de Capiberibe ao Senado', 2026, 'Agência Senado – candidatos ao Senado pelo Amapá (2026)', 'https://www12.senado.leg.br/noticias/infomaterias/2026/06/candidatos-2026-amapa'),
-(142, 'fur', 'oga', 'chapa', 'Furlan, suplente, assumiu a vaga de Gatinho na Assembleia depois da morte dele', 2013, 'JOTA (2024) – pré-candidatos em Macapá, via Harvard TagTeam', 'https://tagteam.harvard.edu/hub_feeds/3885/feed_items/12058171');
+(142, 'fur', 'oga', 'chapa', 'Furlan, suplente, assumiu a vaga de Gatinho na Assembleia depois da morte dele', 2013, 'JOTA (2024) – pré-candidatos em Macapá, via Harvard TagTeam', 'https://tagteam.harvard.edu/hub_feeds/3885/feed_items/12058171'),
+(143, 'ant', 'zln', 'familia', 'Irmãos', NULL, 'Diário do Amapá – Antônio Nogueira e os irmãos no PT', 'https://www.diariodoamapa.com.br/cadernos/politica/vitorioso-no-ped-do-pt-antonio-nogueira-prega-uniao-da-legenda/'),
+(144, 'cle', 'gut', 'nomeacao', 'No governo Clécio, Gutemberg Vilhena preside a Fundação de Amparo à Pesquisa do Amapá (Fapeap)', 2024, 'Seles Nafes (2024) – Gutemberg Vilhena, presidente da Fapeap', 'https://selesnafes.com/2024/11/iniciativa-que-combate-poluicao-da-pesca-e-apresentada-no-suriname/'),
+(145, 'cle', 'gut', 'relato', 'Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.', NULL, 'Sem fonte pública citada', NULL);
 
 CREATE TABLE temas_pesquisados (tema_id VARCHAR(12) PRIMARY KEY, grupo VARCHAR(80), tema VARCHAR(120) NOT NULL, trabalhos INT, termo_busca VARCHAR(200)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 INSERT INTO temas_pesquisados (tema_id, grupo, tema, trabalhos, termo_busca) VALUES
