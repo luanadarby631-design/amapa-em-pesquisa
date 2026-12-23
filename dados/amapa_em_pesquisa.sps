@@ -116,9 +116,9 @@ VARIABLE LABELS pessoa_id 'Identificador' /sigla 'Sigla usada nas ligações' /n
 EXECUTE.
 
 GET DATA /TYPE=TXT /FILE='dados/rede_politica_ligacoes.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
-  /VARIABLES=ligacao_id F8.0 origem A8 destino A8 tipo A10 descricao A152 ano F8.0 fonte A74 link A199.
+  /VARIABLES=ligacao_id F8.0 origem A8 destino A8 tipo A10 descricao A152 ano F8.0 fonte A80 link A199.
 DATASET NAME rede_politica_ligacoes.
-VARIABLE LABELS ligacao_id 'Identificador' /origem 'Sigla da pessoa de origem' /destino 'Sigla da pessoa de destino' /tipo 'Tipo: familia, chapa, apoio, disputa, nomeacao ou relato (parentesco sem fonte pública)' /descricao 'Descrição da ligação' /ano 'Ano' /fonte 'Fonte' /link 'Link da fonte'.
+VARIABLE LABELS ligacao_id 'Identificador' /origem 'Sigla da pessoa de origem' /destino 'Sigla da pessoa de destino' /tipo 'Tipo: familia, apoio, disputa, nomeacao ou relato (parentesco sem fonte pública)' /descricao 'Descrição da ligação' /ano 'Ano' /fonte 'Fonte' /link 'Link da fonte'.
 EXECUTE.
 
 GET DATA /TYPE=TXT /FILE='dados/temas_pesquisados.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2

@@ -57,15 +57,15 @@ ligacao_id,origem,destino,tipo,descricao,ano,fonte,link
 56,ami,jun,familia,Pai e filho,,Blog Acácio Favacho (2010),https://acaciofavacho.blogspot.com/2010/04/acacio-da-silva-favacho-neto.html
 57,cri,fab,familia,Irmãos,,Conversa de Bastidores (2025) – Cristiano Furlan,https://conversadebastidores.blog.br/cristiano-furlan-da-rede-assume-mandato-de-deputado-federal/
 58,ado,san,familia,Pai e filha,,Tribuna Amapaense (2013) – Adolpho Nery,https://tribunaamapaense.blogspot.com/2013/06/ser-prefeito-de-macapa-e-suicidio.html
-59,cam,dor,chapa,Dora Nascimento foi a vice-governadora de Camilo (2011–2014),2010,Wikipédia – Camilo Capiberibe (vice Dora Nascimento),https://en.wikipedia.org/wiki/Camilo_Capiberibe
-60,dal,jcap,chapa,Dalva foi vice-governadora de Capiberibe e o sucedeu (2002),1998,Wikipédia – João Capiberibe,https://en.wikipedia.org/wiki/Jo%C3%A3o_Capiberibe
-61,pap,wal,chapa,Papaléo foi vice-governador de Waldez (2015–2018),2014,Wikipédia – Papaléo Paes (vice-governadores),https://en.wikipedia.org/wiki/Papal%C3%A9o_Paes
-62,jai,wal,chapa,Jaime Nunes foi vice-governador de Waldez (2019–2022),2018,Wikipédia – Papaléo Paes (vice-governadores),https://en.wikipedia.org/wiki/Papal%C3%A9o_Paes
+59,cam,dor,apoio,Dora Nascimento foi a vice-governadora de Camilo (2011–2014),2010,Wikipédia – Camilo Capiberibe (vice Dora Nascimento),https://en.wikipedia.org/wiki/Camilo_Capiberibe
+60,dal,jcap,apoio,Dalva foi vice-governadora de Capiberibe e o sucedeu (2002),1998,Wikipédia – João Capiberibe,https://en.wikipedia.org/wiki/Jo%C3%A3o_Capiberibe
+61,pap,wal,apoio,Papaléo foi vice-governador de Waldez (2015–2018),2014,Wikipédia – Papaléo Paes (vice-governadores),https://en.wikipedia.org/wiki/Papal%C3%A9o_Paes
+62,jai,wal,apoio,Jaime Nunes foi vice-governador de Waldez (2019–2022),2018,Wikipédia – Papaléo Paes (vice-governadores),https://en.wikipedia.org/wiki/Papal%C3%A9o_Paes
 63,bar,pap,nomeacao,Barcellos nomeou Papaléo secretário de Saúde do Amapá (1992–1993),1992,Wikipédia – Papaléo Paes (vice-governadores),https://en.wikipedia.org/wiki/Papal%C3%A9o_Paes
 64,jnc,jcap,nomeacao,Nova da Costa nomeou Capiberibe secretário de Agricultura (1985),,Unifap – trajetória da família Capiberibe,https://repositorio.unifap.br/srv-unifap-s01/api/core/bitstreams/3b9f898e-2bd6-4063-be0d-cc50bb863acd/content
-65,bal,isa,chapa,Isaac Alcolumbre foi vice na chapa de Bala Rocha a prefeito de Macapá,2004,Wikipédia – eleição em Macapá (2004),https://pt.wikipedia.org/wiki/Elei%C3%A7%C3%A3o_municipal_em_Macap%C3%A1_em_2004
+65,bal,isa,apoio,Isaac Alcolumbre foi vice na chapa de Bala Rocha a prefeito de Macapá,2004,Wikipédia – eleição em Macapá (2004),https://pt.wikipedia.org/wiki/Elei%C3%A7%C3%A3o_municipal_em_Macap%C3%A1_em_2004
 66,bal,jan,disputa,Adversários na eleição para prefeito de Macapá,2004,Wikipédia – eleição em Macapá (2004),https://pt.wikipedia.org/wiki/Elei%C3%A7%C3%A3o_municipal_em_Macap%C3%A1_em_2004
-67,rod,pau,chapa,"Rodolfo Vale, suplente da mesma federação, assumiu a vaga de Paulo Nogueira na Assembleia",2026,Ponto da Pauta (2026) – vaga de Paulo Nogueira,https://pontodapauta.com.br/noticia_view.php?id_noticia=129390
+67,rod,pau,apoio,"Rodolfo Vale, suplente da mesma federação, assumiu a vaga de Paulo Nogueira na Assembleia",2026,Ponto da Pauta (2026) – vaga de Paulo Nogueira,https://pontodapauta.com.br/noticia_view.php?id_noticia=129390
 68,dav,lua,apoio,Luana foi eleita em 2024 com apoio de Davi Alcolumbre,2024,Seles Nafes (2025) – Luana Serrão,https://selesnafes.com/2025/03/seduzida-por-espacos-na-prefeitura-vereadora-deixa-oposicao-a-furlan/
 69,lua,fur,apoio,Luana passou a apoiar a gestão Furlan,2025,Seles Nafes (2025) – Luana Serrão,https://selesnafes.com/2025/03/seduzida-por-espacos-na-prefeitura-vereadora-deixa-oposicao-a-furlan/
 70,gil,jcap,disputa,"Rivalidade histórica; Gilvam assumiu a vaga de Capiberibe no Senado após a cassação",2005,FGV CPDOC – Gilvam Borges,https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-biografico/gilvam-borges
@@ -79,22 +79,22 @@ ligacao_id,origem,destino,tipo,descricao,ano,fonte,link
 78,con,cam,familia,Tia e sobrinho,,Seles Nafes (2025) – Conceição Capiberibe,https://selesnafes.com/2025/08/fundadora-da-uniodonto-morre-conceicao-capiberibe/
 79,con,dav,familia,"Tia por casamento: Conceição foi casada com o empresário Alberto Alcolumbre, tio de Davi, com quem teve três filhos",,Seles Nafes (2025) – Conceição Capiberibe,https://selesnafes.com/2025/08/fundadora-da-uniodonto-morre-conceicao-capiberibe/
 80,jcap,rbe,nomeacao,Rubem Bemerguy foi secretário de Educação e procurador-geral do Estado nos governos Capiberibe (1995–2002),,Diário do Amapá (2020) – Rubem Bemerguy vice de Capiberibe,https://www.diariodoamapa.com.br/cadernos/politica/eleicoes-2020-rubem-bemerguy-recua-para-ser-vice-de-capiberibe-na-disputa-pela-pmm/
-81,jcap,rbe,chapa,Rubem Bemerguy desistiu da pré-candidatura para ser anunciado como vice de Capiberibe na disputa pela Prefeitura de Macapá,2020,Diário do Amapá (2020) – Rubem Bemerguy vice de Capiberibe,https://www.diariodoamapa.com.br/cadernos/politica/eleicoes-2020-rubem-bemerguy-recua-para-ser-vice-de-capiberibe-na-disputa-pela-pmm/
+81,jcap,rbe,apoio,Rubem Bemerguy desistiu da pré-candidatura para ser anunciado como vice de Capiberibe na disputa pela Prefeitura de Macapá,2020,Diário do Amapá (2020) – Rubem Bemerguy vice de Capiberibe,https://www.diariodoamapa.com.br/cadernos/politica/eleicoes-2020-rubem-bemerguy-recua-para-ser-vice-de-capiberibe-na-disputa-pela-pmm/
 82,fab,fur,relato,"Primos de terceiro grau, com José Furlan Júnior, natural de São Paulo, como elo entre os ramos. Ainda sem fonte pública citada.",,Sem fonte pública citada,
 83,fab,net,relato,"Primos de terceiro grau, com José Furlan Júnior, natural de São Paulo, como elo entre os ramos. Ainda sem fonte pública citada.",,Sem fonte pública citada,
 84,cri,fur,relato,"Primos de terceiro grau, com José Furlan Júnior, natural de São Paulo, como elo entre os ramos. Ainda sem fonte pública citada.",,Sem fonte pública citada,
 85,cri,net,relato,"Primos de terceiro grau, com José Furlan Júnior, natural de São Paulo, como elo entre os ramos. Ainda sem fonte pública citada.",,Sem fonte pública citada,
-86,dav,jos,chapa,Josiel é suplente de Davi no Senado,,"O Globo, 07/10/2020 (clipping do Senado)",https://www2.senado.leg.br/jspui/bitstream/id/582217/2/noticia.html
-87,gil,geo,chapa,Geovani foi primeiro suplente de Gilvam no Senado,,Senado – perfil de Gilvam Borges,https://www25.senado.leg.br/web/senadores/senador/-/perfil/30
-88,saj,gil,chapa,Salomão Júnior foi suplente na chapa de Gilvam ao Senado,,Senado – perfil de Gilvam Borges,https://www25.senado.leg.br/web/senadores/senador/-/perfil/30
-89,sal,sar,chapa,Salomão disputou eleições como suplente de senador de Sarney,,O Povo (2026) – peso político do Amapá,https://www.opovo.com.br/noticias/politica/2026/08/21/por-que-amapa-tem-peso-politico-e-eleicao-pode-mudar-cenario.html
-90,cam,ran,chapa,Randolfe foi candidato a vice na chapa de Camilo,2008,Congresso em Foco – perfil de Camilo Capiberibe,https://www.congressoemfoco.com.br/noticia/78973/camilo-capiberibe-psb
-91,ubi,jcap,chapa,Ubiraci foi 2º suplente na chapa de Capiberibe ao Senado,,Senado – perfil de João Capiberibe,https://www25.senado.leg.br/web/senadores/senador/-/perfil/3394
-92,ray,net,chapa,Neto é o 1º suplente de Rayssa ao Senado,2026,BNews (2026) – família Furlan na chapa,https://www.bnews.com.br/noticias/politica/lider-nas-pesquisas-candidato-leva-mulher-e-irmao-para-sua-chapa.html
-93,fur,luc,chapa,Luciana Gurgel é a vice-governadora eleita com Furlan,2026,TSE (2026) – Furlan eleito governador,https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/no-amapa-dr-furlan-psd-e-o-novo-governador-do-estado
-94,ron,bar,chapa,Ronaldo Borges foi vice-governador no mandato de Barcellos (1991–1994),1990,Legal Amazônia – Famílias políticas no Amapá,https://legal-amazonia.org/familias-politicas-e-poder-legistativo-no-amapa/
-95,fat,rob,chapa,Fátima foi primeira suplente da coligação de Roberto Góes e Cabuçu Borges,2014,Congresso em Foco – suplência de Fátima Pelaes,https://www.congressoemfoco.com.br/noticias/dilma-exonera-diretora-da-sudam-e-nomeia-para-o-cargo-indicada-pelo-pp/attachment/rsf_dilma-rousseff-durante-lancamento-programa-hora-do-enem_02-jpgcopy/
-96,fat,cab,chapa,Fátima foi primeira suplente da coligação de Roberto Góes e Cabuçu Borges,2014,Congresso em Foco – suplência de Fátima Pelaes,https://www.congressoemfoco.com.br/noticias/dilma-exonera-diretora-da-sudam-e-nomeia-para-o-cargo-indicada-pelo-pp/attachment/rsf_dilma-rousseff-durante-lancamento-programa-hora-do-enem_02-jpgcopy/
+86,dav,jos,apoio,Josiel é suplente de Davi no Senado,,"O Globo, 07/10/2020 (clipping do Senado)",https://www2.senado.leg.br/jspui/bitstream/id/582217/2/noticia.html
+87,gil,geo,apoio,Geovani foi primeiro suplente de Gilvam no Senado,,Senado – perfil de Gilvam Borges,https://www25.senado.leg.br/web/senadores/senador/-/perfil/30
+88,saj,gil,apoio,Salomão Júnior foi suplente na chapa de Gilvam ao Senado,,Senado – perfil de Gilvam Borges,https://www25.senado.leg.br/web/senadores/senador/-/perfil/30
+89,sal,sar,apoio,Salomão disputou eleições como suplente de senador de Sarney,,O Povo (2026) – peso político do Amapá,https://www.opovo.com.br/noticias/politica/2026/08/21/por-que-amapa-tem-peso-politico-e-eleicao-pode-mudar-cenario.html
+90,cam,ran,apoio,Randolfe foi candidato a vice na chapa de Camilo,2008,Congresso em Foco – perfil de Camilo Capiberibe,https://www.congressoemfoco.com.br/noticia/78973/camilo-capiberibe-psb
+91,ubi,jcap,apoio,Ubiraci foi 2º suplente na chapa de Capiberibe ao Senado,,Senado – perfil de João Capiberibe,https://www25.senado.leg.br/web/senadores/senador/-/perfil/3394
+92,ray,net,apoio,Neto é o 1º suplente de Rayssa ao Senado,2026,BNews (2026) – família Furlan na chapa,https://www.bnews.com.br/noticias/politica/lider-nas-pesquisas-candidato-leva-mulher-e-irmao-para-sua-chapa.html
+93,fur,luc,apoio,Luciana Gurgel é a vice-governadora eleita com Furlan,2026,TSE (2026) – Furlan eleito governador,https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/no-amapa-dr-furlan-psd-e-o-novo-governador-do-estado
+94,ron,bar,apoio,Ronaldo Borges foi vice-governador no mandato de Barcellos (1991–1994),1990,Legal Amazônia – Famílias políticas no Amapá,https://legal-amazonia.org/familias-politicas-e-poder-legistativo-no-amapa/
+95,fat,rob,apoio,Fátima foi primeira suplente da coligação de Roberto Góes e Cabuçu Borges,2014,Congresso em Foco – suplência de Fátima Pelaes,https://www.congressoemfoco.com.br/noticias/dilma-exonera-diretora-da-sudam-e-nomeia-para-o-cargo-indicada-pelo-pp/attachment/rsf_dilma-rousseff-durante-lancamento-programa-hora-do-enem_02-jpgcopy/
+96,fat,cab,apoio,Fátima foi primeira suplente da coligação de Roberto Góes e Cabuçu Borges,2014,Congresso em Foco – suplência de Fátima Pelaes,https://www.congressoemfoco.com.br/noticias/dilma-exonera-diretora-da-sudam-e-nomeia-para-o-cargo-indicada-pelo-pp/attachment/rsf_dilma-rousseff-durante-lancamento-programa-hora-do-enem_02-jpgcopy/
 97,wal,jos,apoio,Waldez apoiou Josiel para prefeito de Macapá,2020,Folha Vitória (2020),https://www.folhavitoria.com.br/politica/antonio-furlan-e-eleito-prefeito-de-macapa-com-55-7-dos-votos/
 98,cle,jos,apoio,Clécio apoiou Josiel para prefeito de Macapá,2020,Folha Vitória (2020),https://www.folhavitoria.com.br/politica/antonio-furlan-e-eleito-prefeito-de-macapa-com-55-7-dos-votos/
 99,sar,wal,apoio,Aliados na eleição para governador,2014,Gazeta do Povo (2014),https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq
@@ -125,9 +125,9 @@ ligacao_id,origem,destino,tipo,descricao,ano,fonte,link
 124,lbe,rfb,familia,Pai e filho,,Wikipédia – Rayfran Beirão,https://pt.wikipedia.org/wiki/Rayfran_Beir%C3%A3o
 125,rmb,rfb,familia,Mãe e filho,,Wikipédia – Rayfran Beirão,https://pt.wikipedia.org/wiki/Rayfran_Beir%C3%A3o
 126,lbe,rmb,familia,Pais de Rayfran Beirão,,Wikipédia – Rayfran Beirão,https://pt.wikipedia.org/wiki/Rayfran_Beir%C3%A3o
-127,rmb,fur,chapa,Raimunda Beirão foi primeira suplente da coligação que reelegeu Furlan deputado estadual,2018,Seles Nafes (2021) – Raimunda Beirão e a vaga de Furlan,https://selesnafes.com/2021/01/ex-deputada-quer-vaga-de-furlan-na-assembleia/
+127,rmb,fur,apoio,Raimunda Beirão foi primeira suplente da coligação que reelegeu Furlan deputado estadual,2018,Seles Nafes (2021) – Raimunda Beirão e a vaga de Furlan,https://selesnafes.com/2021/01/ex-deputada-quer-vaga-de-furlan-na-assembleia/
 128,apt,tjr,familia,Pai e filho,,Wikipédia – Teles Júnior,https://pt.wikipedia.org/wiki/Teles_Junior_(pol%C3%ADtico)
-129,cle,tjr,chapa,Teles Júnior foi eleito vice-governador na chapa de Clécio Luís,2022,Wikipédia – Teles Júnior,https://pt.wikipedia.org/wiki/Teles_Junior_(pol%C3%ADtico)
+129,cle,tjr,apoio,Teles Júnior foi eleito vice-governador na chapa de Clécio Luís,2022,Wikipédia – Teles Júnior,https://pt.wikipedia.org/wiki/Teles_Junior_(pol%C3%ADtico)
 130,wal,tjr,nomeacao,Teles Júnior foi secretário de Planejamento (2015–2018) e de Desenvolvimento Urbano (2019–2021) nos governos Waldez Góes,2015,Wikipedia (inglês) – Teles Junior,https://en.wikipedia.org/wiki/Teles_Junior
 131,jab,aab,familia,Pai e filho,,Congresso em Foco – a bancada dos parentes na Câmara,https://congressoemfoco.com.br/noticias/a-incrivel-bancada-dos-parentes-na-camara
 132,sal,dav,apoio,Salomão lançou o sobrinho Davi a deputado federal,2002,O Povo (2026) – o peso político do Amapá,https://www.opovo.com.br/noticias/politica/2026/08/21/por-que-amapa-tem-peso-politico-e-eleicao-pode-mudar-cenario.html
@@ -139,8 +139,8 @@ ligacao_id,origem,destino,tipo,descricao,ano,fonte,link
 138,bmi,lil,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
 139,bre,kam,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
 140,mup,gil,relato,Mesma família Pinheiro. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
-141,jcap,jra,chapa,José Ramalho foi o 1º suplente na chapa de Capiberibe ao Senado,2026,Agência Senado – candidatos ao Senado pelo Amapá (2026),https://www12.senado.leg.br/noticias/infomaterias/2026/06/candidatos-2026-amapa
-142,fur,oga,chapa,"Furlan, suplente, assumiu a vaga de Gatinho na Assembleia depois da morte dele",2013,"JOTA (2024) – pré-candidatos em Macapá, via Harvard TagTeam",https://tagteam.harvard.edu/hub_feeds/3885/feed_items/12058171
+141,jcap,jra,apoio,José Ramalho foi o 1º suplente na chapa de Capiberibe ao Senado,2026,Agência Senado – candidatos ao Senado pelo Amapá (2026),https://www12.senado.leg.br/noticias/infomaterias/2026/06/candidatos-2026-amapa
+142,fur,oga,apoio,"Furlan, suplente, assumiu a vaga de Gatinho na Assembleia depois da morte dele",2013,"JOTA (2024) – pré-candidatos em Macapá, via Harvard TagTeam",https://tagteam.harvard.edu/hub_feeds/3885/feed_items/12058171
 143,ant,zln,familia,Irmãos,,Diário do Amapá – Antônio Nogueira e os irmãos no PT,https://www.diariodoamapa.com.br/cadernos/politica/vitorioso-no-ped-do-pt-antonio-nogueira-prega-uniao-da-legenda/
 144,cle,gut,nomeacao,"No governo Clécio, Gutemberg Vilhena preside a Fundação de Amparo à Pesquisa do Amapá (Fapeap)",2024,"Seles Nafes (2024) – Gutemberg Vilhena, presidente da Fapeap",https://selesnafes.com/2024/11/iniciativa-que-combate-poluicao-da-pesca-e-apresentada-no-suriname/
 145,cle,gut,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
@@ -148,11 +148,23 @@ ligacao_id,origem,destino,tipo,descricao,ano,fonte,link
 147,hei,rov,familia,Pai e filho,,"Nilson Montoril (2011) – Heitor de Azevedo Picanço, o Galinho Branco",https://montorilaraujo.blogspot.com/2011/09/
 148,hei,bad,familia,Pai e filho,,"Nilson Montoril (2011) – Heitor de Azevedo Picanço, o Galinho Branco",https://montorilaraujo.blogspot.com/2011/09/
 149,rov,bad,familia,Irmãos,,"Nilson Montoril (2011) – Heitor de Azevedo Picanço, o Galinho Branco",https://montorilaraujo.blogspot.com/2011/09/
-150,azc,alx,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
-151,azc,raq,chapa,Raquel Capiberibe foi vice-prefeita de Azevedo Costa e rompeu com ele em 1987,1986,Amapá Dia a Dia (Edgar Rodrigues) – Raquel Capiberibe e Azevedo Costa,https://edgar-rodrigues.blogspot.com/2016/01/
+150,azc,aaz,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
+151,azc,raq,apoio,Raquel Capiberibe foi vice-prefeita de Azevedo Costa e rompeu com ele em 1987,1986,Amapá Dia a Dia (Edgar Rodrigues) – Raquel Capiberibe e Azevedo Costa,https://edgar-rodrigues.blogspot.com/2016/01/
 152,aro,wal,familia,"Mesma família Góes. A Wikipédia chama Waldez de irmão de Aroldo, mas dá pais diferentes para os dois, por isso o grau exato não está confirmado",,Wikipédia – Aroldo Góes,https://pt.wikipedia.org/wiki/Aroldo_G%C3%B3es
 153,fat,yur,familia,Mãe e filho,,"O Antagônico (2025) – Yuri Pelaes, filho de Fátima",https://oantagonico.net.br/macapa-a-deputada-fatima-pelaes-o-acidente-a-morte-do-marido
 154,fat,bet,familia,Tia e sobrinha,,"Seles Nafes (2018) – Beth Pelaes, sobrinha de Fátima",https://selesnafes.com/2018/03/prefeita-de-34-anos-e-sondada-por-grupos-antagonicos/
 155,yur,bet,familia,Primos,,"Seles Nafes (2018) – Beth Pelaes, sobrinha de Fátima",https://selesnafes.com/2018/03/prefeita-de-34-anos-e-sondada-por-grupos-antagonicos/
 156,wal,fat,nomeacao,Waldez Góes convidou Fátima Pelaes para a Secretaria de Turismo do Estado,2004,FGV CPDOC – Fátima Pelaes,https://www18.fgv.br/CPDOC/ACERVO/dicionarios/verbete-biografico/fatima-lucia-pelaes
 157,iac,lei,familia,Casados,,A Gazeta do Amapá (2025) – Iaci Pelaes dos Reis e Léia Pelaes,https://agazetadoamapa.com.br/colunista/coluna-tribuna-crista-no-851-22-06-2025
+158,rob,clg,familia,Irmãos,,Legal Amazônia – Câmaras de Macapá e Santana após 2020,https://legal-amazonia.org/o-cenario-politico-no-legislativo-municipal-apos-as-eleicoes-de-2020-os-casos-de-macapa-e-santana/
+159,aca,lny,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
+160,aca,lny,apoio,"Acácio Favacho, presidente do MDB no Amapá, celebrou a eleição de Luany entre os vereadores do partido",2024,Diário do Amapá (2024) – vereadores eleitos pelo MDB,https://www.diariodoamapa.com.br/cadernos/politica/acacio-favacho-celebra-resultados-expressivos-do-mdb-no-amapa/
+161,jhp,gian,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
+162,jhp,jan,disputa,João Henrique foi reeleito prefeito de Macapá contra Janete Capiberibe,2004,Wikipédia – eleição em Macapá (2004),https://pt.wikipedia.org/wiki/Elei%C3%A7%C3%A3o_municipal_de_Macap%C3%A1_em_2004
+163,jhp,bal,disputa,Bala Rocha também disputou a prefeitura de Macapá contra João Henrique,2004,Wikipédia – eleição em Macapá (2004),https://pt.wikipedia.org/wiki/Elei%C3%A7%C3%A3o_municipal_de_Macap%C3%A1_em_2004
+164,zec,jab,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
+165,jga,oga,relato,Mesma família. O grau de parentesco ainda não foi documentado em fonte pública.,,Sem fonte pública citada,
+166,elo,jny,familia,Tio e sobrinho,,Diário do Amapá – Nilson Montoril: Janary Nunes e seus primeiros diretores,https://www.diariodoamapa.com.br/articulistas/nilson-montoril/janary-nunes-e-seus-primeiros-diretores/
+167,jny,elo,nomeacao,Janary nomeou o tio Elói para a Superintendência dos Serviços Industriais do Território,1944,Diário do Amapá – Nilson Montoril: Janary Nunes e seus primeiros diretores,https://www.diariodoamapa.com.br/articulistas/nilson-montoril/janary-nunes-e-seus-primeiros-diretores/
+168,jny,jcn,familia,Pai e filho,,Diário do Amapá – filhos de Janary Nunes relembram histórias,https://www.diariodoamapa.com.br/cadernos/politica/filhos-de-janary-nunes-relembram-historias-em-conversa-no-radio/
+169,bar,jcn,nomeacao,Janary Carvão Nunes foi secretário no governo de Annibal Barcellos,,Diário do Amapá – filhos de Janary Nunes relembram histórias,https://www.diariodoamapa.com.br/cadernos/politica/filhos-de-janary-nunes-relembram-historias-em-conversa-no-radio/
