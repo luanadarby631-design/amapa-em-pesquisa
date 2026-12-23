@@ -2,22 +2,70 @@ ligacao_id,origem,destino,tipo,descricao,ano,fonte,link
 1,jcap,jan,familia,Casados,,Congresso em Foco – parentes no Senado,https://www.congressoemfoco.com.br/noticia/40126/a-incrivel-bancada-dos-parentes-no-senado
 2,jcap,cam,familia,Pai e filho,,Congresso em Foco – perfil de Camilo Capiberibe,https://www.congressoemfoco.com.br/noticia/78973/camilo-capiberibe-psb
 3,jan,cam,familia,Mãe e filho,,Congresso em Foco – perfil de Camilo Capiberibe,https://www.congressoemfoco.com.br/noticia/78973/camilo-capiberibe-psb
-4,wal,mar,familia,Casados,,Gazeta do Povo (2014),https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq
-5,wal,rob,familia,Primos,,Jornal Grande Bahia (2008),https://jornalgrandebahia.com.br/?p=2528
-6,mgo,rob,familia,Mãe e filho,,Gazeta do Povo (2014),https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq
-7,dav,jos,familia,Irmãos,,"O Globo, 07/10/2020 (clipping do Senado)",https://www2.senado.leg.br/jspui/bitstream/id/582217/2/noticia.html
-8,gil,geo,familia,Irmãos,,Congresso em Foco – parentes na Câmara,https://congressoemfoco.com.br/noticias/a-incrivel-bancada-dos-parentes-na-camara
-9,gil,cab,familia,Irmãos,,Congresso em Foco – parentes na Câmara,https://congressoemfoco.com.br/noticias/a-incrivel-bancada-dos-parentes-na-camara
-10,geo,cab,familia,Irmãos,,Congresso em Foco – parentes na Câmara,https://congressoemfoco.com.br/noticias/a-incrivel-bancada-dos-parentes-na-camara
-11,dav,jos,chapa,Josiel é suplente de Davi no Senado,,"O Globo, 07/10/2020 (clipping do Senado)",https://www2.senado.leg.br/jspui/bitstream/id/582217/2/noticia.html
-12,gil,geo,chapa,Geovani foi primeiro suplente de Gilvam no Senado,,Senado – perfil de Gilvam Borges,https://www25.senado.leg.br/web/senadores/senador/-/perfil/30
-13,cam,ran,chapa,Randolfe foi candidato a vice na chapa de Camilo,2008,Congresso em Foco – perfil de Camilo Capiberibe,https://www.congressoemfoco.com.br/noticia/78973/camilo-capiberibe-psb
-14,wal,jos,apoio,Waldez apoiou Josiel para prefeito de Macapá,2020,Folha Vitória (2020),https://www.folhavitoria.com.br/politica/antonio-furlan-e-eleito-prefeito-de-macapa-com-55-7-dos-votos/
-15,cle,jos,apoio,Clécio apoiou Josiel para prefeito de Macapá,2020,Folha Vitória (2020),https://www.folhavitoria.com.br/politica/antonio-furlan-e-eleito-prefeito-de-macapa-com-55-7-dos-votos/
-16,sar,wal,apoio,Aliados na eleição para governador,2014,Gazeta do Povo (2014),https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq
-17,wal,cle,apoio,Clécio foi o aliado de Waldez eleito governador,2022,Diário do Pará (2022),https://diariodopara.com.br/noticias/brasil/governador-do-amapa-e-internado-na-uti-apos-sofrer-avc/
-18,jos,fur,disputa,"Segundo turno para prefeito de Macapá; Furlan venceu",2020,Folha Vitória (2020),https://www.folhavitoria.com.br/politica/antonio-furlan-e-eleito-prefeito-de-macapa-com-55-7-dos-votos/
-19,jos,jcap,disputa,Adversários na eleição para prefeito de Macapá,2020,"O Globo, 07/10/2020 (clipping do Senado)",https://www2.senado.leg.br/jspui/bitstream/id/582217/2/noticia.html
-20,wal,cam,disputa,"Segundo turno para governador; Waldez venceu",2014,Gazeta do Povo (2014),https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq
-21,wal,jcap,disputa,"Eleição para governador; Waldez foi reeleito",2018,CartaCapital (2018),https://www.cartacapital.com.br/?p=2717
-22,cam,rob,disputa,Segundo turno para prefeito de Macapá,2008,Jornal Grande Bahia (2008),https://jornalgrandebahia.com.br/?p=2528
+4,jcap,raq,familia,Irmãos,,Legal Amazônia – Famílias políticas no Amapá,https://legal-amazonia.org/familias-politicas-e-poder-legistativo-no-amapa/
+5,wal,mar,familia,Casados,,Gazeta do Povo (2014),https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq
+6,wal,rob,familia,"Primos (a imprensa diz primos; um estudo acadêmico diz irmãos)",,Jornal Grande Bahia (2008),https://jornalgrandebahia.com.br/?p=2528
+7,mgo,rob,familia,Mãe e filho,,Gazeta do Povo (2014),https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq
+8,wal,jpg,familia,Pai e filho,,Ney Pantaleão (2026) – estreantes na Alap,https://neypantaleao.com/2026/10/04/nove-estreantes-chegam-a-alap-com-perfis-que-vao-de-herdeiros-politicos-a-empresarios-e-policial-penal/
+9,mar,jpg,familia,Mãe e filho,,Ney Pantaleão (2026) – estreantes na Alap,https://neypantaleao.com/2026/10/04/nove-estreantes-chegam-a-alap-com-perfis-que-vao-de-herdeiros-politicos-a-empresarios-e-policial-penal/
+10,dav,jos,familia,Irmãos,,"O Globo, 07/10/2020 (clipping do Senado)",https://www2.senado.leg.br/jspui/bitstream/id/582217/2/noticia.html
+11,sal,dav,familia,Tio e sobrinho,,O Povo (2026) – peso político do Amapá,https://www.opovo.com.br/noticias/politica/2026/08/21/por-que-amapa-tem-peso-politico-e-eleicao-pode-mudar-cenario.html
+12,sal,isa,familia,Pai e filho,,O Tempo (2021) – família Alcolumbre,https://www.otempo.com.br/politica/congresso/quem-e-o-primo-de-alcolumbre-preso-por-trafico-internacional-de-drogas-1.2558349
+13,dav,isa,familia,Primos,,Folha de Pernambuco (2019) – família Alcolumbre,"https://www.folhape.com.br/politica/politica/senado/2019/02/05/NWS,95462,7,770,POLITICA,2193-DAVI-ALCOLUMBRE-SERA-JUDEU-PRESIDIR-SENADO.aspx"
+14,dav,saj,familia,Primos,,Folha de Pernambuco (2019) – família Alcolumbre,"https://www.folhape.com.br/politica/politica/senado/2019/02/05/NWS,95462,7,770,POLITICA,2193-DAVI-ALCOLUMBRE-SERA-JUDEU-PRESIDIR-SENADO.aspx"
+15,dav,moa,familia,Primos,,Folha de Pernambuco (2019) – família Alcolumbre,"https://www.folhape.com.br/politica/politica/senado/2019/02/05/NWS,95462,7,770,POLITICA,2193-DAVI-ALCOLUMBRE-SERA-JUDEU-PRESIDIR-SENADO.aspx"
+16,gil,geo,familia,Irmãos,,Legal Amazônia – Famílias políticas no Amapá,https://legal-amazonia.org/familias-politicas-e-poder-legistativo-no-amapa/
+17,gil,cab,familia,Irmãos,,Congresso em Foco – parentes na Câmara,https://congressoemfoco.com.br/noticias/a-incrivel-bancada-dos-parentes-na-camara
+18,geo,cab,familia,Irmãos,,Congresso em Foco – parentes na Câmara,https://congressoemfoco.com.br/noticias/a-incrivel-bancada-dos-parentes-na-camara
+19,gil,ron,familia,Irmãos,,Legal Amazônia – Famílias políticas no Amapá,https://legal-amazonia.org/familias-politicas-e-poder-legistativo-no-amapa/
+20,geo,ron,familia,Irmãos,,Legal Amazônia – Famílias políticas no Amapá,https://legal-amazonia.org/familias-politicas-e-poder-legistativo-no-amapa/
+21,jon,gil,familia,Primos,,Legal Amazônia – Famílias políticas no Amapá,https://legal-amazonia.org/familias-politicas-e-poder-legistativo-no-amapa/
+22,jon,geo,familia,Primos,,Legal Amazônia – Famílias políticas no Amapá,https://legal-amazonia.org/familias-politicas-e-poder-legistativo-no-amapa/
+23,tel,vin,familia,Mãe e filho,,Wikipédia – Vinícius Gurgel,https://en.wikipedia.org/wiki/Vin%C3%ADcius_Gurgel
+24,tel,hil,familia,Mãe e filho,,Wikipédia – Vinícius Gurgel,https://en.wikipedia.org/wiki/Vin%C3%ADcius_Gurgel
+25,vin,hil,familia,Irmãos,,Wikipédia – Vinícius Gurgel,https://en.wikipedia.org/wiki/Vin%C3%ADcius_Gurgel
+26,vin,luc,familia,Casados,,Wikipédia – Vinícius Gurgel,https://en.wikipedia.org/wiki/Vin%C3%ADcius_Gurgel
+27,hil,ali,familia,Casados,,Wikipédia – Aline Gurgel,https://en.wikipedia.org/wiki/Aline_Gurgel
+28,tel,ali,familia,Sogra e nora,,Wikipédia – Aline Gurgel,https://en.wikipedia.org/wiki/Aline_Gurgel
+29,moi,mrc,familia,Irmãos,,Wikipédia – Moisés Souza,https://pt.wikipedia.org/wiki/Mois%C3%A9s_Souza
+30,moi,reg,familia,Casados,,Wikipédia – Moisés Souza,https://pt.wikipedia.org/wiki/Mois%C3%A9s_Souza
+31,aca,jun,familia,Irmãos,,Wikipédia – Acácio Favacho,https://en.wikipedia.org/wiki/Ac%C3%A1cio_Favacho
+32,fra,aca,familia,Matriarca da família,,ConectAmapá (2026) – família Favacho,https://conectamapa.com/familia-favacho-coloca-tres-nomes-na-disputa-eleitoral-e-amplia-projeto-politico-no-amapa/
+33,fra,jun,familia,Matriarca da família,,ConectAmapá (2026) – família Favacho,https://conectamapa.com/familia-favacho-coloca-tres-nomes-na-disputa-eleitoral-e-amplia-projeto-politico-no-amapa/
+34,ant,soc,familia,Irmãos,,Legal Amazônia – Câmaras de Macapá e Santana (2020),https://legal-amazonia.org/o-cenario-politico-no-legislativo-municipal-apos-as-eleicoes-de-2020-os-casos-de-macapa-e-santana/
+35,ant,isb,familia,Irmãos,,Legal Amazônia – Câmaras de Macapá e Santana (2020),https://legal-amazonia.org/o-cenario-politico-no-legislativo-municipal-apos-as-eleicoes-de-2020-os-casos-de-macapa-e-santana/
+36,soc,isb,familia,Irmãs,,Legal Amazônia – Câmaras de Macapá e Santana (2020),https://legal-amazonia.org/o-cenario-politico-no-legislativo-municipal-apos-as-eleicoes-de-2020-os-casos-de-macapa-e-santana/
+37,ant,pau,familia,Irmãos,,Andrey Mello – Antônio Nogueira,https://andreymello.com/antonio-nogueira-consolida-sua-forca-politica-atraves-de-vitorias-consecutivas/
+38,ant,ber,familia,Primos,,Andrey Mello – Antônio Nogueira,https://andreymello.com/antonio-nogueira-consolida-sua-forca-politica-atraves-de-vitorias-consecutivas/
+39,joe,dor,familia,Casados,,Diário do Amapá – eleição no PT,https://www.diariodoamapa.com.br/cadernos/politica/nogueira-confirma-lideranca-e-eleito-presidente-e-promete-reconstruir-o-pt/
+40,led,ofi,familia,Irmãos,,Blog Conexão Brasília (2019) – bancada do Amapá,https://conexao-brasilia.blogspot.com/
+41,aly,mse,familia,Casados,,Portal Política – Alliny Serrão,https://portalpolitica.com.br/deputados-estaduais/alliny-serrao/
+42,fur,ray,familia,Casados,,BNews (2026) – família Furlan na chapa,https://www.bnews.com.br/noticias/politica/lider-nas-pesquisas-candidato-leva-mulher-e-irmao-para-sua-chapa.html
+43,fur,net,familia,Irmãos,,BNews (2026) – família Furlan na chapa,https://www.bnews.com.br/noticias/politica/lider-nas-pesquisas-candidato-leva-mulher-e-irmao-para-sua-chapa.html
+44,dav,jos,chapa,Josiel é suplente de Davi no Senado,,"O Globo, 07/10/2020 (clipping do Senado)",https://www2.senado.leg.br/jspui/bitstream/id/582217/2/noticia.html
+45,gil,geo,chapa,Geovani foi primeiro suplente de Gilvam no Senado,,Senado – perfil de Gilvam Borges,https://www25.senado.leg.br/web/senadores/senador/-/perfil/30
+46,saj,gil,chapa,Salomão Júnior foi suplente na chapa de Gilvam ao Senado,,Senado – perfil de Gilvam Borges,https://www25.senado.leg.br/web/senadores/senador/-/perfil/30
+47,sal,sar,chapa,Salomão disputou eleições como suplente de senador de Sarney,,O Povo (2026) – peso político do Amapá,https://www.opovo.com.br/noticias/politica/2026/08/21/por-que-amapa-tem-peso-politico-e-eleicao-pode-mudar-cenario.html
+48,cam,ran,chapa,Randolfe foi candidato a vice na chapa de Camilo,2008,Congresso em Foco – perfil de Camilo Capiberibe,https://www.congressoemfoco.com.br/noticia/78973/camilo-capiberibe-psb
+49,ubi,jcap,chapa,Ubiraci foi 2º suplente na chapa de Capiberibe ao Senado,,Senado – perfil de João Capiberibe,https://www25.senado.leg.br/web/senadores/senador/-/perfil/3394
+50,ray,net,chapa,Neto é o 1º suplente de Rayssa ao Senado,2026,BNews (2026) – família Furlan na chapa,https://www.bnews.com.br/noticias/politica/lider-nas-pesquisas-candidato-leva-mulher-e-irmao-para-sua-chapa.html
+51,fur,luc,chapa,Luciana Gurgel é a vice-governadora eleita com Furlan,2026,TSE (2026) – Furlan eleito governador,https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/no-amapa-dr-furlan-psd-e-o-novo-governador-do-estado
+52,ron,bar,chapa,Ronaldo Borges foi vice-governador no mandato de Barcellos (1991–1994),1990,Legal Amazônia – Famílias políticas no Amapá,https://legal-amazonia.org/familias-politicas-e-poder-legistativo-no-amapa/
+53,fat,rob,chapa,Fátima foi primeira suplente da coligação de Roberto Góes e Cabuçu Borges,2014,Congresso em Foco – suplência de Fátima Pelaes,https://www.congressoemfoco.com.br/noticias/dilma-exonera-diretora-da-sudam-e-nomeia-para-o-cargo-indicada-pelo-pp/attachment/rsf_dilma-rousseff-durante-lancamento-programa-hora-do-enem_02-jpgcopy/
+54,fat,cab,chapa,Fátima foi primeira suplente da coligação de Roberto Góes e Cabuçu Borges,2014,Congresso em Foco – suplência de Fátima Pelaes,https://www.congressoemfoco.com.br/noticias/dilma-exonera-diretora-da-sudam-e-nomeia-para-o-cargo-indicada-pelo-pp/attachment/rsf_dilma-rousseff-durante-lancamento-programa-hora-do-enem_02-jpgcopy/
+55,wal,jos,apoio,Waldez apoiou Josiel para prefeito de Macapá,2020,Folha Vitória (2020),https://www.folhavitoria.com.br/politica/antonio-furlan-e-eleito-prefeito-de-macapa-com-55-7-dos-votos/
+56,cle,jos,apoio,Clécio apoiou Josiel para prefeito de Macapá,2020,Folha Vitória (2020),https://www.folhavitoria.com.br/politica/antonio-furlan-e-eleito-prefeito-de-macapa-com-55-7-dos-votos/
+57,sar,wal,apoio,Aliados na eleição para governador,2014,Gazeta do Povo (2014),https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq
+58,wal,cle,apoio,Clécio foi o aliado de Waldez eleito governador,2022,Diário do Pará (2022),https://diariodopara.com.br/noticias/brasil/governador-do-amapa-e-internado-na-uti-apos-sofrer-avc/
+59,dav,sar,apoio,Davi foi próximo de Sarney e do tio Salomão desde o início da carreira,,O Povo (2026) – peso político do Amapá,https://www.opovo.com.br/noticias/politica/2026/08/21/por-que-amapa-tem-peso-politico-e-eleicao-pode-mudar-cenario.html
+60,dav,ran,apoio,"Na mesma aliança, contra Furlan, na eleição de 2026",2026,O Povo (2026) – peso político do Amapá,https://www.opovo.com.br/noticias/politica/2026/08/21/por-que-amapa-tem-peso-politico-e-eleicao-pode-mudar-cenario.html
+61,vin,fur,apoio,Vinícius Gurgel foi um dos principais aliados de Furlan na prefeitura,,Diário do Poder (2026) – vice de Furlan,https://diariodopoder.com.br/uncategorized/dr-furlan-oficializa-luciana-gurgel-pl-como-vice-para-o-governo-do-amapa
+62,lbr,fur,apoio,Na mesma coligação do PSD na eleição de 2026,2026,Diário do Poder (2026) – chapa do PSD,https://diariodopoder.com.br/brasil-e-regioes/e10-brasil/dr-furlan-e-lancado-pelo-psd-e-entra-na-disputa-pelo-governo-do-amapa-em-2026
+63,jun,wal,apoio,Júnior Favacho se reelegeu em 2014 na chapa do governador Waldez,2014,Cleber Barbosa – Júnior Favacho,https://cleberbarbosa.net/favacho-diz-que-o-zee-vai-ajudar-o-amapa-a-destravar-sua-economia/
+64,jos,fur,disputa,"Segundo turno para prefeito de Macapá; Furlan venceu",2020,Folha Vitória (2020),https://www.folhavitoria.com.br/politica/antonio-furlan-e-eleito-prefeito-de-macapa-com-55-7-dos-votos/
+65,jos,jcap,disputa,Adversários na eleição para prefeito de Macapá,2020,"O Globo, 07/10/2020 (clipping do Senado)",https://www2.senado.leg.br/jspui/bitstream/id/582217/2/noticia.html
+66,wal,cam,disputa,"Segundo turno para governador; Waldez venceu",2014,Gazeta do Povo (2014),https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq
+67,wal,jcap,disputa,"Eleição para governador; Waldez foi reeleito",2018,CartaCapital (2018),https://www.cartacapital.com.br/?p=2717
+68,cam,rob,disputa,Segundo turno para prefeito de Macapá,2008,Jornal Grande Bahia (2008),https://jornalgrandebahia.com.br/?p=2528
+69,cle,fur,disputa,"Eleição para governador; Furlan venceu no 1º turno",2026,Jovem Pan (2026) – quem é Dr. Furlan,https://jovempan.com.br/?p=289374
+70,ant,joe,disputa,"Disputa interna pela presidência do PT no Amapá; Nogueira venceu a corrente de Joel Banha e Dora Nascimento",,Diário do Amapá – eleição no PT,https://www.diariodoamapa.com.br/cadernos/politica/nogueira-confirma-lideranca-e-eleito-presidente-e-promete-reconstruir-o-pt/
