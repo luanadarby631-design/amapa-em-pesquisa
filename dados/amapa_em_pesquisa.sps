@@ -127,6 +127,30 @@ DATASET NAME temas_pesquisados.
 VARIABLE LABELS tema_id 'Identificador do tema no OpenAlex' /grupo 'Agrupamento' /tema 'Tema' /trabalhos 'Trabalhos com Amapá no título ou resumo (2000–2026)' /termo_busca 'Termo de busca sugerido'.
 EXECUTE.
 
+GET DATA /TYPE=TXT /FILE='dados/investimentos.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=investimento_id F8.0 empresa A64 setor A35 local A54 valor_anunciado A140 descricao A138 fontes A367.
+DATASET NAME investimentos.
+VARIABLE LABELS investimento_id 'Posição na lista (maior valor anunciado = 1)' /empresa 'Empresa ou projeto' /setor 'Setor' /local 'Onde' /valor_anunciado 'Valor anunciado (texto da fonte)' /descricao 'Descrição' /fontes 'Links das fontes'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/eleitorado_cor_raca.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=cor_raca_id F8.0 cor_raca A12 eleitores F8.0 percentual F10.5.
+DATASET NAME eleitorado_cor_raca.
+VARIABLE LABELS cor_raca_id 'Código' /cor_raca 'Cor ou raça declarada' /eleitores 'Número de eleitores' /percentual 'Percentual do eleitorado com cor ou raça declarada'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/linha_do_tempo.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=evento_id F8.0 ano F8.0 periodo A24 titulo A77 descricao A289 fontes A333.
+DATASET NAME linha_do_tempo.
+VARIABLE LABELS evento_id 'Código do fato' /ano 'Ano' /periodo 'Período' /titulo 'Fato' /descricao 'Descrição' /fontes 'Fontes e links'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/populacao_censos.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=ano F8.0 populacao F8.0 tipo A12.
+DATASET NAME populacao_censos.
+VARIABLE LABELS ano 'Ano' /populacao 'População residente' /tipo 'Censo ou estimativa do IBGE'.
+EXECUTE.
+
 * Exemplo: frequência de obras por área.
 DATASET ACTIVATE obras.
 FREQUENCIES VARIABLES=area_cod tipo_cod.

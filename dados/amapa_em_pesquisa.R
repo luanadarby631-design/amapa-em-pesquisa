@@ -68,6 +68,18 @@ attr(amapa$rede_politica_ligacoes, "rotulos") <- c(ligacao_id = "Identificador",
 amapa$temas_pesquisados <- ler("temas_pesquisados")
 attr(amapa$temas_pesquisados, "rotulos") <- c(tema_id = "Identificador do tema no OpenAlex", grupo = "Agrupamento", tema = "Tema", trabalhos = "Trabalhos com Amapá no título ou resumo (2000–2026)", termo_busca = "Termo de busca sugerido")
 
+amapa$investimentos <- ler("investimentos")
+attr(amapa$investimentos, "rotulos") <- c(investimento_id = "Posição na lista (maior valor anunciado = 1)", empresa = "Empresa ou projeto", setor = "Setor", local = "Onde", valor_anunciado = "Valor anunciado (texto da fonte)", descricao = "Descrição", fontes = "Links das fontes")
+
+amapa$eleitorado_cor_raca <- ler("eleitorado_cor_raca")
+attr(amapa$eleitorado_cor_raca, "rotulos") <- c(cor_raca_id = "Código", cor_raca = "Cor ou raça declarada", eleitores = "Número de eleitores", percentual = "Percentual do eleitorado com cor ou raça declarada")
+
+amapa$linha_do_tempo <- ler("linha_do_tempo")
+attr(amapa$linha_do_tempo, "rotulos") <- c(evento_id = "Código do fato", ano = "Ano", periodo = "Período", titulo = "Fato", descricao = "Descrição", fontes = "Fontes e links")
+
+amapa$populacao_censos <- ler("populacao_censos")
+attr(amapa$populacao_censos, "rotulos") <- c(ano = "Ano", populacao = "População residente", tipo = "Censo ou estimativa do IBGE")
+
 # Exemplos
 table(amapa$obras$area)
 plot(amapa$municipios_decadas$decada, amapa$municipios_decadas$n_municipios, type = "s", xlab = "Década", ylab = "Municípios")

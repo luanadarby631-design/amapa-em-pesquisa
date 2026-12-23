@@ -6,6 +6,10 @@ CREATE DATABASE IF NOT EXISTS amapa_em_pesquisa CHARACTER SET utf8mb4 COLLATE ut
 USE amapa_em_pesquisa;
 SET NAMES utf8mb4;
 SET FOREIGN_KEY_CHECKS=0;
+DROP TABLE IF EXISTS populacao_censos;
+DROP TABLE IF EXISTS linha_do_tempo;
+DROP TABLE IF EXISTS eleitorado_cor_raca;
+DROP TABLE IF EXISTS investimentos;
 DROP TABLE IF EXISTS temas_pesquisados;
 DROP TABLE IF EXISTS rede_politica_ligacoes;
 DROP TABLE IF EXISTS rede_politica_pessoas;
@@ -402,7 +406,7 @@ INSERT INTO chuva_macapa (mes_num, mes, chuva_mm_aprox) VALUES
 (11, 'Novembro', 45),
 (12, 'Dezembro', 120);
 
-CREATE TABLE panorama (topico_id VARCHAR(10) NOT NULL, topico VARCHAR(120), situacao VARCHAR(120), ponto_num TINYINT NOT NULL, ponto VARCHAR(600), atualizado_em VARCHAR(10), PRIMARY KEY (topico_id, ponto_num)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+CREATE TABLE panorama (topico_id VARCHAR(10) NOT NULL, grupo VARCHAR(10), topico VARCHAR(120), situacao VARCHAR(120), ponto_num TINYINT NOT NULL, ponto VARCHAR(600), atualizado_em VARCHAR(10), PRIMARY KEY (topico_id, ponto_num)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 INSERT INTO panorama (topico_id, grupo, topico, situacao, ponto_num, ponto, atualizado_em) VALUES
 ('pet', 'eco', 'Petróleo na Foz do Amazonas', 'Em avaliação', 1, 'Em agosto de 2026, a Petrobras encontrou hidrocarbonetos no poço exploratório Morpho, no bloco FZA-M-59, a cerca de 175 km da costa do Amapá e sob 2.886 m de lâmina d’água.', '2026-12'),
 ('pet', 'eco', 'Petróleo na Foz do Amazonas', 'Em avaliação', 2, 'Em outubro de 2026, a empresa anunciou uma nova descoberta em camadas mais profundas do mesmo poço; ao todo foram três intervalos com petróleo.', '2026-12'),
@@ -564,7 +568,7 @@ INSERT INTO legislacao (norma_id, tipo, numero, data, ementa, tema, link) VALUES
 (29, 'Lei', '2.775', '2022-10-26', 'Política Estadual de proteção ao patrimônio cultural das comunidades quilombolas.', 'Cultura e povos tradicionais', 'https://ojs.uc.cl/index.php/bjur/article/download/55651/45001/157769'),
 (30, 'Lei', '3.207', '2025-04-23', 'Reestruturação remuneratória da Polícia Penal e do Grupo Penitenciário.', 'Segurança pública', 'https://cnmp.mp.br/portal/institucional/1073-comissao-do-sistema-prisional/norte/19065-amapa');
 
-CREATE TABLE indicadores (undefined) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+CREATE TABLE indicadores (indicador_id INT PRIMARY KEY, grupo VARCHAR(120), valor VARCHAR(120), indicador VARCHAR(300), detalhe VARCHAR(1200), fonte VARCHAR(300), link VARCHAR(800), atualizado VARCHAR(40)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 INSERT INTO indicadores (indicador_id, grupo, valor, indicador, detalhe, fonte, link, atualizado) VALUES
 (1, 'População e território', '809,9 mil', 'habitantes estimados em 2026', '0,38% da população do Brasil; o Amapá é o segundo estado menos populoso.', 'IBGE – Estimativas da População 2026', 'https://www.gazetadopovo.com.br/brasil/brasil-chega-a-2142-milhoes-de-habitantes-e-reduz-ritmo-de-crescimento/', '2026-12-14'),
 (2, 'População e território', '733.759', 'pessoas no Censo 2022', 'Último censo demográfico.', 'IBGE – Cidades e Estados', 'https://www.ibge.gov.br/cidades-e-estados/ap', '2026-12-14'),
@@ -924,6 +928,65 @@ INSERT INTO temas_pesquisados (tema_id, grupo, tema, trabalhos, termo_busca) VAL
 ('T13010', 'Território, economia e cidades', 'Agroindústria', 109, 'agroindústria Amapá'),
 ('T12273', 'Território, economia e cidades', 'Estudos urbanos latino-americanos', 102, 'cidades Amapá'),
 ('T13687', 'Território, economia e cidades', 'Extrativismo e socioeconomia', 100, 'extrativismo Amapá');
+
+CREATE TABLE investimentos (investimento_id INT PRIMARY KEY, empresa VARCHAR(120) NOT NULL, setor VARCHAR(80), local VARCHAR(120), valor_anunciado VARCHAR(300), descricao VARCHAR(400), fontes VARCHAR(1000)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT INTO investimentos (investimento_id, empresa, setor, local, valor_anunciado, descricao, fontes) VALUES
+(1, 'Petrobras', 'Petróleo e gás', 'Bacia da Foz do Amazonas, na costa do Amapá', 'US$ 3,3 bilhões para a Margem Equatorial em cinco anos (inclui outras bacias da Margem); cerca de US$ 300 milhões gastos no poço Morpho', 'Perfuração exploratória em águas profundas. Há óleo confirmado no poço Morpho; os próximos poços dependem de licença do Ibama.', 'https://selesnafes.com/2026/11/com-3-reservatorios-de-petroleo-em-apenas-1-poco-no-amapa-petrobras-anuncia-investimento-bilionario/ https://www.itatiaia.com.br/economia/petrobras-gasto-us300mi-margem-equatorial-viabilidade/'),
+(2, 'Equatorial – saneamento (Consórcio Marco Zero)', 'Água e esgoto', '16 municípios', 'R$ 930 milhões de outorga; R$ 2,2 bilhões em esgoto e R$ 900 milhões em água ao longo de 35 anos', 'Concessão dos serviços antes prestados pela Caesa. A meta é levar o esgoto de 8% para 90% da população em até 18 anos.', 'https://www.suno.com.br/noticias/?p=180666'),
+(3, 'Engie Brasil Energia', 'Energia hidrelétrica', 'Laranjal do Jari e Ferreira Gomes', 'R$ 2,9 bilhões na compra das usinas Santo Antônio do Jari e Cachoeira Caldeirão (2025)', 'As duas usinas somam 612 MW de capacidade instalada.', 'https://canalsolar.com.br/engie-amplia-portfolio-com-a-compra-de-duas-hidreletricas/'),
+(4, 'Amapá Minerals', 'Mineração de ouro (Mina Tucano)', 'Pedra Branca do Amapari e Serra do Navio', 'Estimativa de R$ 1,5 bilhão em três anos; US$ 91 milhões já aplicados na reativação; C$ 140 milhões captados na Bolsa de Toronto', 'A mina voltou a operar em 2026, depois de quatro anos parada, com mais de mil empregos na fase inicial.', 'https://selesnafes.com/2026/05/com-aval-do-governo-mineradora-contrata-1-mil-trabalhadores-e-pode-chegar-a-2-mil-empregos/ https://www.noticiasdemineracao.com/metais-preciosos/news-articles/4530494/mina-ouro-tucano-volta-funcionar https://www.diariodoamapa.com.br/cadernos/politica/mineracao-do-amapa-entra-em-novo-ciclo-de-investimentos-e-chega-a-bolsa-de-toronto/'),
+(5, 'Equatorial Energia (CEA Equatorial)', 'Distribuição de energia', '16 municípios', 'Aporte inicial de R$ 400 milhões na privatização da CEA; mais de R$ 300 milhões no Luz para Todos em regiões remotas, com o governo', 'Distribuidora de energia do Amapá desde a privatização. O Luz para Todos leva energia solar a comunidades isoladas.', 'https://monitormercantil.com.br/cea-e-a-10a-distribuidora-privatizada-pelo-bndes/ https://cenarioenergia.com.br/2025/08/19/grupo-equatorial-e-governo-do-amapa-ampliam-programa-luz-para-todos-e-levam-energia-solar-a-comunidades-ribeirinhas-ate-2026/'),
+(6, 'Concessão da Floresta Estadual do Amapá (empresas a definir)', 'Manejo florestal', 'Seis municípios, 603 mil hectares', 'R$ 643 milhões em investimentos privados previstos em 31 anos', 'Edital do governo estadual com o BNDES para dez unidades de manejo florestal. As empresas vencedoras ainda serão escolhidas.', 'https://www.correiodamanha.com.br/nacional/norte/2026/10/328107-amapa-preve-rs-14-bi-com-concessao-florestal-publica.html'),
+(7, 'DEV Mineração (Cadence Minerals e Indo Sino)', 'Minério de ferro', 'Pedra Branca do Amapari, ferrovia e porto em Santana', 'US$ 200 milhões previstos para a retomada plena; R$ 150 milhões no beneficiamento', 'Retomada do Projeto Ferro Amapá, parado desde 2019, começando pela mina Azteca.', 'https://brasilmineral.com.br/noticias/retomada-de-projeto-no-amapa-deve-receber-us-200-milhoes https://clickpetroleoegas.com.br/projeto-de-mineracao-no-amapa-sera-retomado-com-r-150-milhoes-em-investimentos-e-previsao-de-300-empregos-rmrm97'),
+(8, 'Rocha (terminal de grãos)', 'Logística portuária', 'Porto de Santana', 'R$ 88 milhões', 'Terminal com armazém para 76,6 mil toneladas, que começou a embarcar soja e milho em julho de 2026.', 'https://en.clickpetroleoegas.com.br/a-newly-opened-terminal-in-the-middle-of-the-amazon-has-begun-transporting-soy-and-corn-through-amapa-eyeing-the-queue-of-ships-that-is-cong-davila/'),
+(9, 'Caramuru Alimentos', 'Logística de grãos', 'Porto de Santana', 'R$ 76 milhões', 'Carregador de navios para 1.500 toneladas por hora, inaugurado em 2026.', 'https://forbes.com.br/forbes-agro/2026/11/caramuru-inaugura-carregador-de-graos-em-porto-no-amapa/');
+
+CREATE TABLE eleitorado_cor_raca (cor_raca_id INT PRIMARY KEY, cor_raca VARCHAR(30) NOT NULL, eleitores INT, percentual DECIMAL(6,2)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT INTO eleitorado_cor_raca (cor_raca_id, cor_raca, eleitores, percentual) VALUES
+(1, 'Parda', 141002, 72.15),
+(2, 'Branca', 27181, 13.91),
+(3, 'Preta', 22539, 11.53),
+(4, 'Indígena', 3774, 1.93),
+(5, 'Quilombola', 2630, 1.35),
+(6, 'Amarela', 921, 0.47);
+
+CREATE TABLE linha_do_tempo (evento_id INT PRIMARY KEY, ano SMALLINT NOT NULL, periodo VARCHAR(40), titulo VARCHAR(200) NOT NULL, descricao VARCHAR(800), fontes VARCHAR(2000)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT INTO linha_do_tempo (evento_id, ano, periodo, titulo, descricao, fontes) VALUES
+(1, 1400, 'Antes da colonização', 'Povos indígenas ocupam todo o território', 'Entre os séculos 10 e 15, grupos que faziam cerâmica Koriabo viviam nas serras do rio Amapari. Outras culturas, como a Aristé e a Maracá, deixaram urnas funerárias e sítios em todo o estado. O sítio megalítico do Rego Grande, em Calçoene, é ainda mais antigo (séculos 9 e 10).', 'National Geographic Brasil https://www.nationalgeographicbrasil.com/historia/2021/05/do-caribe-ao-xingu-amapa-guarda-vestigios-do-processo-de-ocupacao-da-amazonia | Iphan https://www.gov.br/iphan/pt-br/superintendencias/amapa/patrimonio-arqueologico'),
+(2, 1494, 'Antes da colonização', 'Tratado de Tordesilhas', 'A linha que dividiu as terras entre Portugal e Espanha passava, sem que se soubesse, na altura da foz do Amazonas.', 'Revista Cantareira (UFF) https://periodicos.uff.br/cantareira/article/download/27891/16299/96366'),
+(3, 1500, 'Primeiros europeus', 'Vicente Pinzón navega a costa', 'O navegador espanhol explorou a foz do Amazonas e o litoral amapaense até o Oiapoque, que passou a ser chamado também de rio Vicente Pinzón.', 'Revista Eletrônica Científica (UFS) https://ufs.emnuvens.com.br/revec/article/download/5447/4466/15285'),
+(4, 1637, 'Colônia', 'Criação da Capitania do Cabo Norte', 'Em 14 de junho de 1637 a capitania foi criada e doada a Bento Maciel Parente, numa resposta à presença francesa em Caiena.', 'Boletim AGB Bauru https://www.agbbauru.org.br/publicacoes/revista/anoXXIV_3/agb_xxiv_3_web/agb_xxiv_3-32.pdf'),
+(5, 1713, 'Colônia', 'Tratado de Utrecht', 'O tratado fixou como fronteira o rio Japoc ou Vicente Pinzón. França e Portugal discordaram por quase dois séculos sobre qual rio era esse.', 'Senado Federal https://www2.senado.leg.br/bdsf/bitstream/handle/id/573551/001088438_Oiapoque_Amazonas.pdf | Revista Brasileira de História https://old.scielo.br/pdf/rbh/v39n82/1806-9347-rbh-39-82-131.pdf'),
+(6, 1758, 'Colônia', 'Macapá vira vila', 'Em 4 de fevereiro de 1758 Mendonça Furtado elevou o povoado à Vila de São José de Macapá.', 'IBGE – histórico de Macapá https://biblioteca.ibge.gov.br/visualizacao/dtb/amapa/macapa.pdf'),
+(7, 1764, 'Colônia', 'Começa a Fortaleza de São José de Macapá', 'A obra durou de 1764 a 1782, com mão de obra de indígenas e de africanos escravizados. Foi inaugurada em 19 de março de 1782 e tombada pelo Iphan em 1950.', 'IBGE – histórico de Macapá https://biblioteca.ibge.gov.br/visualizacao/dtb/amapa/macapa.pdf | Iphan https://www.gov.br/iphan/pt-br/superintendencias/amapa/patrimonio-material'),
+(8, 1770, 'Colônia', 'Fundação de Nova Mazagão', 'A vila foi fundada para receber famílias da praça portuguesa de Mazagão, no Marrocos. Hoje é Mazagão Velho, onde acontece a Festa de São Tiago.', 'IBGE – histórico de Mazagão https://biblioteca.ibge.gov.br/visualizacao/dtb/amapa/mazagao.pdf | Marrocos no Brasil (Etnográfica Press) https://books.openedition.org/etnograficapress/330'),
+(9, 1808, 'Império', 'Tropas do Pará tomam a Guiana Francesa', 'Em 14 de janeiro de 1808 voluntários paraenses ocuparam a Guiana. O território foi devolvido à França depois.', 'IBGE – histórico de Amapá https://biblioteca.ibge.gov.br/visualizacao/dtb/amapa/amapa.pdf'),
+(10, 1886, 'Contestado', 'República do Cunani', 'Um país independente foi proclamado em 1886 na área disputada por França e Brasil, entre a linha do Equador e o Oiapoque.', 'Revista Mundos do Trabalho (UFSC) https://periodicos.ufsc.br/index.php/mundosdotrabalho/article/view/113175'),
+(11, 1895, 'Contestado', 'Conflito na vila do Amapá', 'Em 15 de maio de 1895 tropas francesas atacaram a vila do Espírito Santo do Amapá. Os moradores, liderados por Francisco Xavier da Veiga Cabral, o Cabralzinho, reagiram.', 'IBGE – histórico de Amapá https://biblioteca.ibge.gov.br/visualizacao/dtb/amapa/amapa.pdf | Portal Amazônia https://portalamazonia.com/amazonia-de-a-a-z/amapa-estado/'),
+(12, 1900, 'República', 'Laudo Suíço define o Oiapoque como fronteira', 'A arbitragem suíça de 1º de dezembro de 1900 deu razão ao Brasil. Em 1901 o governo organizou a região como Território do Aricari.', 'IBGE – histórico de Amapá https://biblioteca.ibge.gov.br/visualizacao/dtb/amapa/amapa.pdf'),
+(13, 1941, 'República', 'Descoberta do manganês da Serra do Navio', 'Os depósitos, achados em 1941, eram considerados os maiores do hemisfério ocidental.', 'Revista Brasileira de Geografia (IBGE) https://rbg.ibge.gov.br/index.php/rbg/article/view/2583/1955'),
+(14, 1943, 'Território Federal', 'Criação do Território Federal do Amapá', 'Em 13 de setembro de 1943 a área foi separada do Pará. Em 1945 a capital passou para Macapá; Janary Nunes foi o primeiro governador.', 'Portal Amazônia https://portalamazonia.com/cultura/criacao-ex-territorio-federal-amapa/'),
+(15, 1957, 'Território Federal', 'Começa a exportação de manganês pela ICOMI', 'De 1957 a 1998 a ICOMI explorou a mina de Serra do Navio, a primeira grande mineração industrial da Amazônia brasileira.', 'História, Ciências, Saúde – Manguinhos https://doi.org/10.1590/S0104-59702000000500002'),
+(16, 1988, 'Estado', 'Amapá vira estado', 'O artigo 14 do Ato das Disposições Constitucionais Transitórias, de 5 de outubro de 1988, transformou o Território em Estado.', 'Senado Federal – Constituição de 1988 https://legis.senado.leg.br/sdleg-getter/documento?dm=4483409'),
+(17, 1990, 'Estado', 'Criação da Universidade Federal do Amapá', 'O Decreto nº 98.997, de 2 de março de 1990, instituiu a Fundação Universidade Federal do Amapá (Unifap).', 'Senado Federal https://legis.senado.leg.br/norma/521637/publicacao/15754239'),
+(18, 1991, 'Estado', 'Posse do primeiro governador eleito e criação da Área de Livre Comércio', 'Anníbal Barcellos assumiu em 1º de janeiro de 1991. A Lei nº 8.387, de 30 de dezembro de 1991, criou a Área de Livre Comércio de Macapá e Santana, implantada em 1993.', 'Educação e Pesquisa (SciELO) https://www.scielo.br/j/ep/a/rb6qPKBWSKqbZPxcfzTHnSC/?ilang=es&lang=en | Suframa https://www.gov.br/suframa/pt-br/assuntos/invest-pt/alc'),
+(19, 2002, 'Estado', 'Criação do Parque Nacional Montanhas do Tumucumaque', 'O decreto de 22 de agosto de 2002 criou o parque, com cerca de 3,87 milhões de hectares no Amapá e no Pará.', 'Planalto – decreto de 22/08/2002 https://www.planalto.gov.br/ccivil_03/dnn/2002/Dnn9643.htm'),
+(20, 2017, 'Estado', 'Abertura da ponte binacional do Oiapoque', 'A ponte entre Oiapoque e Saint-Georges-de-l’Oyapock, pronta desde 2011, foi inaugurada em 18 de março de 2017.', 'Diário do Pará https://diariodopara.com.br/cotidiano/a-ponte-que-liga-brasil-e-franca-existe-conheca-a-fronteira-onde-a-amazonia-encontra-a-uniao-europeia/'),
+(21, 2020, 'Estado', 'Apagão de 22 dias', 'Um incêndio na principal subestação, em 3 de novembro de 2020, deixou 13 cidades sem energia elétrica, entre elas Macapá.', 'IHU Unisinos / Portal Amazônia https://ihu.unisinos.br/publicacoes/78-noticias/605043-apos-22-dias-sem-energia-por-conta-de-apagao-amapa-volta-a-ter-100-de-energia'),
+(22, 2022, 'Estado', 'Censo conta 733.759 habitantes', 'O Censo Demográfico de 2022 registrou 733.759 pessoas e densidade de 5,15 habitantes por km².', 'IBGE Cidades e Estados https://www.ibge.gov.br/cidades-e-estados/ap.html'),
+(23, 2026, 'Estado', 'Ouro e petróleo', 'A Mina Tucano voltou a operar em abril de 2026, e a Petrobras confirmou petróleo no poço Morpho, na Bacia da Foz do Amazonas. O IBGE estima 809.953 habitantes em 2026.', 'Notícias de Mineração https://www.noticiasdemineracao.com/metais-preciosos/news-articles/4530494/mina-ouro-tucano-volta-funcionar | Exame https://exame.com/esferabrasil/margem-equatorial-petrobras-aposta-em-investimentos-bilionarios-para-repor-reservas/ | IBGE Cidades e Estados https://www.ibge.gov.br/cidades-e-estados/ap.html');
+
+CREATE TABLE populacao_censos (ano SMALLINT PRIMARY KEY, populacao INT NOT NULL, tipo VARCHAR(12)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT INTO populacao_censos (ano, populacao, tipo) VALUES
+(1950, 37477, 'Censo'),
+(1960, 68889, 'Censo'),
+(1970, 116480, 'Censo'),
+(1980, 180078, 'Censo'),
+(1991, 288690, 'Censo'),
+(2000, 477032, 'Censo'),
+(2010, 669526, 'Censo'),
+(2022, 733759, 'Censo'),
+(2026, 809953, 'Estimativa');
 
 -- Exemplo: obras por área
 -- SELECT a.area_nome, COUNT(*) FROM obras o JOIN areas a USING(area_cod) GROUP BY a.area_nome;
