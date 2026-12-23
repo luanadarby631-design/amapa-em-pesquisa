@@ -6,6 +6,11 @@ CREATE DATABASE IF NOT EXISTS amapa_em_pesquisa CHARACTER SET utf8mb4 COLLATE ut
 USE amapa_em_pesquisa;
 SET NAMES utf8mb4;
 SET FOREIGN_KEY_CHECKS=0;
+DROP TABLE IF EXISTS temas_pesquisados;
+DROP TABLE IF EXISTS rede_politica_ligacoes;
+DROP TABLE IF EXISTS rede_politica_pessoas;
+DROP TABLE IF EXISTS municipios_decadas;
+DROP TABLE IF EXISTS municipios;
 DROP TABLE IF EXISTS indicadores;
 DROP TABLE IF EXISTS legislacao;
 DROP TABLE IF EXISTS panorama_fontes;
@@ -574,6 +579,136 @@ INSERT INTO indicadores (indicador_id, grupo, valor, indicador, detalhe, fonte, 
 (11, 'Educação', '212.026', 'matrículas na educação básica em 2025', 'Em 864 escolas, com 11.873 professores. Rede estadual 49,7%, municipal 38%, privada 11,1% e federal 1,2%.', 'Inep – Censo Escolar 2025 (Anuário da Educação Básica)', 'https://anuario.todospelaeducacao.org.br/2026/estados-ap.html', '2026-12-14'),
 (12, 'Educação', '5,5 · 4,6 · 4,0', 'Ideb 2025: anos iniciais, anos finais e ensino médio', 'Subiu nas três etapas desde 2023, mas segue abaixo da média do Brasil (6,3 · 5,3 · 4,5).', 'Inep – Ideb 2025', 'https://descomplica.com.br/blog/amapa-bate-recorde-no-ideb-o-que-isso-muda-pra-voce-2/', '2026-12-14'),
 (13, 'Educação', '3 estados', 'cresceram no ensino médio em 2025', 'Amapá, Goiás e Distrito Federal foram os únicos com mais matrículas no ensino médio.', 'Inep – Censo Escolar 2025', 'https://conectamapa.com/censo-escolar-apenas-amapa-goias-e-df-registraram-crescimento-nas-matriculas-no-ensino-medio/', '2026-12-14');
+
+CREATE TABLE municipios (municipio_id INT PRIMARY KEY, municipio VARCHAR(80) NOT NULL, ano_criacao SMALLINT NULL, ato_criacao VARCHAR(300), desmembrado_de VARCHAR(80), ano_instalacao SMALLINT NULL) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT INTO municipios (municipio_id, municipio, ano_criacao, ato_criacao, desmembrado_de, ano_instalacao) VALUES
+(1, 'Macapá', 1758, 'Vila de São José de Macapá (1758); cidade pela Lei provincial nº 281, de 06/09/1856', NULL, 1758),
+(2, 'Mazagão', 1841, 'Vila pela Lei provincial nº 86, de 30/04/1841; extinto em 1930 e restabelecido em 1933', NULL, 1842),
+(3, 'Amapá', 1901, 'Criado em 22/10/1901; chamou-se Montenegro no início do século XX', NULL, 1901),
+(4, 'Oiapoque', 1945, 'Decreto-lei federal nº 7.578, de 23/05/1945', 'Amapá', 1945),
+(5, 'Calçoene', 1956, 'Lei federal nº 3.055, de 22/12/1956', 'Amapá', 1957),
+(6, 'Santana', 1987, 'Lei federal nº 7.639, de 17/12/1987', 'Macapá', 1989),
+(7, 'Ferreira Gomes', 1987, 'Lei federal nº 7.639, de 17/12/1987', 'Macapá', 1989),
+(8, 'Laranjal do Jari', 1987, 'Lei federal nº 7.639, de 17/12/1987', 'Mazagão', 1989),
+(9, 'Tartarugalzinho', 1987, 'Lei federal nº 7.639, de 17/12/1987', NULL, 1989),
+(10, 'Cutias', 1992, 'Lei estadual nº 6, de 01/05/1992', 'Macapá', 1993),
+(11, 'Pedra Branca do Amapari', 1992, 'Lei estadual nº 8, de 01/05/1992', 'Macapá', 1993),
+(12, 'Serra do Navio', 1992, 'Criado em 01/05/1992 como Água Branca do Amapari; nome atual pela Lei estadual nº 76, de 22/06/1993', 'Macapá', 1993),
+(13, 'Itaubal', 1992, 'Leis estaduais nº 3 a 8, de 01/05/1992', NULL, 1993),
+(14, 'Porto Grande', 1992, 'Leis estaduais nº 3 a 8, de 01/05/1992', NULL, 1993),
+(15, 'Pracuúba', 1992, 'Leis estaduais nº 3 a 8, de 01/05/1992', NULL, 1993),
+(16, 'Vitória do Jari', 1994, 'Lei estadual nº 171, de 08/09/1994', 'Laranjal do Jari', 1995);
+
+CREATE TABLE municipios_decadas (decada SMALLINT PRIMARY KEY, n_municipios TINYINT NOT NULL, titulo VARCHAR(120), municipios VARCHAR(600), criados_na_decada VARCHAR(400), fatos VARCHAR(2000), fontes VARCHAR(1500)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT INTO municipios_decadas (decada, n_municipios, titulo, municipios, criados_na_decada, fatos, fontes) VALUES
+(1920, 3, 'Parte do Pará', 'Macapá; Mazagão; Montenegro (hoje Amapá)', NULL, 'A região ainda pertencia ao estado do Pará. | Macapá era cidade desde 1856 e, no recenseamento de 1920, o município tinha só o distrito-sede. | O município de Amapá se chamava Montenegro.', 'https://biblioteca.ibge.gov.br/visualizacao/dtb/amapa/macapa.pdf https://biblioteca.ibge.gov.br/visualizacao/dtb/amapa/amapa.pdf'),
+(1930, 3, 'Municípios extintos e recriados', 'Macapá; Mazagão; Amapá', NULL, 'Em 1930, Mazagão foi extinto e anexado a Macapá; voltou a ser município em 1933. | Em 1932, os postos fiscais de Montenegro e do Oiapoque deram lugar à Mesa de Rendas Alfandegada do Amapá. | Em 1938, foi criado o distrito de Amapari, depois chamado Ferreira Gomes.', 'https://biblioteca.ibge.gov.br/visualizacao/dtb/amapa/mazagao.pdf https://legis.senado.leg.br/norma/440594/publicacao/15767737 https://biblioteca.ibge.gov.br/visualizacao/dtb/amapa/macapa.pdf'),
+(1940, 4, 'Nasce o Território Federal', 'Macapá; Mazagão; Amapá; Oiapoque', 'Oiapoque', 'Em 13/09/1943, o Território Federal do Amapá foi criado com terras do Pará e três municípios: Amapá, Mazagão e Macapá. | Macapá passou a ser a capital do Território em 1944. | Em 1945, foi criado o município de Oiapoque, e o Território passou a ter 4 municípios e 11 distritos.', 'https://biblioteca.ibge.gov.br/visualizacao/dtb/amapa/macapa.pdf https://planalto.gov.br/ccivil_03/decreto-lei/1937-1946/Del7578.htm https://periodicos.sbu.unicamp.br/ojs/index.php/labore/article/download/8649770/16199/28935'),
+(1950, 5, 'Manganês e Calçoene', 'Macapá; Mazagão; Amapá; Oiapoque; Calçoene', 'Calçoene', 'O Censo de 1950 contou 20.594 habitantes no município de Macapá. | Em 1956, a Lei 3.055 criou Calçoene; o Território passou a ter 5 municípios e 17 distritos. | Em 1957, a Icomi fez o primeiro embarque de manganês de Serra do Navio, levado por ferrovia até o porto de Santana.', 'https://biblioteca.ibge.gov.br/visualizacao/periodicos/113/col_mono_n412_macapa.pdf https://planalto.gov.br/ccivil_03/leis/1950-1969/L3055.htm https://periodicos.ufpa.br/index.php/ncn/article/download/50/46'),
+(1960, 5, 'Macapá cresce', 'Macapá; Mazagão; Amapá; Oiapoque; Calçoene', NULL, 'O município de Macapá chegou a 46.777 habitantes em 1960, um crescimento de 127% em dez anos. | Em 1967, Daniel Ludwig lançou o Projeto Jari, de celulose; do outro lado do rio surgiu o povoado de Beiradão, hoje Laranjal do Jari.', 'https://biblioteca.ibge.gov.br/visualizacao/periodicos/113/col_mono_n412_macapa.pdf https://biblioteca.ibge.gov.br/visualizacao/dtb/amapa/laranjaldojari.pdf'),
+(1970, 5, 'Grandes projetos', 'Macapá; Mazagão; Amapá; Oiapoque; Calçoene', NULL, 'O Território manteve os mesmos 5 municípios durante toda a década. | O Projeto Jari e a mineração da Icomi seguiam como os grandes empreendimentos da região.', 'https://biblioteca.ibge.gov.br/visualizacao/dtb/amapa/amapa.pdf https://revistas.usp.br/agraria/article/download/82798/107945/196426'),
+(1980, 9, 'Novos municípios e o Estado', 'Macapá; Mazagão; Amapá; Oiapoque; Calçoene; Santana; Ferreira Gomes; Laranjal do Jari; Tartarugalzinho', 'Santana; Ferreira Gomes; Laranjal do Jari; Tartarugalzinho', 'Em 1981, Santana virou distrito de Macapá. | Em 1987, a Lei 7.639 criou Ferreira Gomes, Laranjal do Jari, Santana e Tartarugalzinho, instalados em 1989. | Em 5 de outubro de 1988, a Constituição transformou o Território em Estado do Amapá.', 'https://biblioteca.ibge.gov.br/visualizacao/dtb/amapa/santana.pdf https://www.planalto.gov.br/ccivil_03/LEIS/1980-1988/L7639.htm https://portalamazonia.com/cultura/criacao-ex-territorio-federal-amapa/'),
+(1990, 16, 'De 9 para 16 municípios', 'Macapá; Mazagão; Amapá; Oiapoque; Calçoene; Santana; Ferreira Gomes; Laranjal do Jari; Tartarugalzinho; Cutias; Itaubal; Pedra Branca do Amapari; Porto Grande; Pracuúba; Serra do Navio; Vitória do Jari', 'Cutias; Itaubal; Pedra Branca do Amapari; Porto Grande; Pracuúba; Serra do Navio; Vitória do Jari', 'Em 1991, foram instaladas a Assembleia Legislativa e a primeira Constituição estadual. | A Área de Livre Comércio de Macapá e Santana foi criada em 1991 e implantada em março de 1993. | Em 1º de maio de 1992, seis leis estaduais criaram Cutias, Itaubal, Pedra Branca do Amapari, Porto Grande, Pracuúba e Serra do Navio. | Em 1994, Vitória do Jari foi desmembrado de Laranjal do Jari e se tornou o 16º município.', 'https://portalamazonia.com/cultura/criacao-ex-territorio-federal-amapa/ https://www.gov.br/suframa/pt-br/assuntos/invest-pt/alc https://biblioteca.ibge.gov.br/visualizacao/dtb/amapa/vitoriadojari.pdf'),
+(2000, 16, '16 municípios', NULL, NULL, 'O mapa municipal ficou estável: nenhum município novo foi criado depois de 1994. | Em 2006, a Floresta Estadual do Amapá foi criada abrangendo áreas de dez municípios.', 'https://planalto.gov.br/ccivil_03/Leis_estaduais/LE1028-06-PA.htm'),
+(2010, 16, 'Ligação com a Guiana Francesa', NULL, NULL, 'A ponte binacional sobre o rio Oiapoque, com 378 metros, ficou pronta no início da década.', 'https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/pronunciamento/388437'),
+(2020, 16, 'Hoje', NULL, NULL, 'Em 2020, um apagão deixou partes do estado até 22 dias sem energia e adiou a eleição municipal em Macapá. | O Censo 2022 contou 733.759 habitantes, e o IBGE estimou 809,9 mil em 2026.', 'https://www.congressoemfoco.com.br/noticia/30941/eleicao-prefeito-macapa-segundo-turno https://www.ibge.gov.br/cidades-e-estados/ap');
+
+CREATE TABLE rede_politica_pessoas (pessoa_id INT PRIMARY KEY, sigla VARCHAR(10) NOT NULL UNIQUE, nome VARCHAR(120) NOT NULL, familia VARCHAR(60), cargos VARCHAR(600), atividade_empresarial_noticiada VARCHAR(300), fontes VARCHAR(1000)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT INTO rede_politica_pessoas (pessoa_id, sigla, nome, familia, cargos, atividade_empresarial_noticiada, fontes) VALUES
+(1, 'jcap', 'João Capiberibe', 'Capiberibe', 'Governador do Amapá (1995–2002); Senador pelo Amapá', NULL, 'https://www25.senado.leg.br/web/senadores/senador/-/perfil/3394 https://jornalgrandebahia.com.br/?p=2528'),
+(2, 'jan', 'Janete Capiberibe', 'Capiberibe', 'Deputada federal pelo Amapá', NULL, 'https://www.congressoemfoco.com.br/noticia/78973/camilo-capiberibe-psb'),
+(3, 'cam', 'Camilo Capiberibe', 'Capiberibe', 'Deputado estadual (2007–2011); Governador do Amapá (2011–2014)', NULL, 'https://en.wikipedia.org/wiki/Camilo_Capiberibe'),
+(4, 'wal', 'Waldez Góes', 'Góes', 'Deputado estadual (1995–1998); Governador do Amapá (2003–2010 e 2015–2022); Ministro da Integração e do Desenvolvimento Regional (a partir de 2023)', NULL, 'https://www.cartacapital.com.br/?p=2717 https://en.wikipedia.org/wiki/Waldez_G%C3%B3es'),
+(5, 'mar', 'Marília Góes', 'Góes', 'Deputada estadual (eleita em 2014 como a mais votada)', NULL, 'https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq'),
+(6, 'rob', 'Roberto Góes', 'Góes', 'Candidato a prefeito de Macapá (2008); Deputado estadual (eleito em 2026)', NULL, 'https://jornalgrandebahia.com.br/?p=2528 https://www.congressoemfoco.com.br/noticia/130264/roberto-goes-uniao-foi-eleito-deputado-estadual-no-amapa'),
+(7, 'mgo', 'Maria Góes', 'Góes', 'Deputada estadual (eleita em 2014)', NULL, 'https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq'),
+(8, 'dav', 'Davi Alcolumbre', 'Alcolumbre', 'Deputado federal pelo Amapá; Senador pelo Amapá; Presidente do Senado (em 2020)', NULL, 'https://www2.senado.leg.br/jspui/bitstream/id/582217/2/noticia.html'),
+(9, 'jos', 'Josiel Alcolumbre', 'Alcolumbre', 'Suplente de senador; Candidato a prefeito de Macapá (2020)', 'Empresário; dono de uma emissora de TV em Macapá, segundo O Globo (2020).', 'https://www2.senado.leg.br/jspui/bitstream/id/582217/2/noticia.html'),
+(10, 'gil', 'Gilvam Borges', 'Borges', 'Deputado federal (1990–1992); Senador pelo Amapá (1995–2003 e 2005–2011)', NULL, 'https://www.congressonacional.leg.br/web/senadores/senador/-/perfil/30'),
+(11, 'geo', 'Geovani Borges', 'Borges', 'Vereador (1977–1983); Deputado federal (1983–1991); Senador pelo Amapá (2005–2011)', NULL, 'https://www.congressonacional.leg.br/web/senadores/senador/-/perfil/4522'),
+(12, 'cab', 'Cabuçu Borges', 'Borges', 'Deputado federal pelo Amapá', NULL, 'https://congressoemfoco.com.br/noticias/a-incrivel-bancada-dos-parentes-na-camara'),
+(13, 'fur', 'Antônio Furlan', NULL, 'Prefeito de Macapá (eleito em 2020)', NULL, 'https://www.folhavitoria.com.br/politica/antonio-furlan-e-eleito-prefeito-de-macapa-com-55-7-dos-votos/'),
+(14, 'cle', 'Clécio Luís', NULL, 'Prefeito de Macapá (em 2020); Governador eleito em 2022', NULL, 'https://www.folhavitoria.com.br/politica/antonio-furlan-e-eleito-prefeito-de-macapa-com-55-7-dos-votos/ https://diariodopara.com.br/noticias/brasil/governador-do-amapa-e-internado-na-uti-apos-sofrer-avc/'),
+(15, 'ran', 'Randolfe Rodrigues', NULL, 'Deputado estadual (1999–2006); Candidato a vice-prefeito de Macapá (2008); Senador pelo Amapá (eleito em 2010)', NULL, 'https://www12.senado.leg.br/radio/1/noticia/ap-gilvam-e-reeleito-e-randolfe-rodrigues-e-o-senador-mais-novo'),
+(16, 'sar', 'José Sarney', NULL, 'Senador pelo Amapá', NULL, 'https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq');
+
+CREATE TABLE rede_politica_ligacoes (ligacao_id INT PRIMARY KEY, origem VARCHAR(10) NOT NULL, destino VARCHAR(10) NOT NULL, tipo VARCHAR(10) NOT NULL, descricao VARCHAR(300), ano SMALLINT NULL, fonte VARCHAR(200), link VARCHAR(600), FOREIGN KEY (origem) REFERENCES rede_politica_pessoas(sigla), FOREIGN KEY (destino) REFERENCES rede_politica_pessoas(sigla)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT INTO rede_politica_ligacoes (ligacao_id, origem, destino, tipo, descricao, ano, fonte, link) VALUES
+(1, 'jcap', 'jan', 'familia', 'Casados', NULL, 'Congresso em Foco – parentes no Senado', 'https://www.congressoemfoco.com.br/noticia/40126/a-incrivel-bancada-dos-parentes-no-senado'),
+(2, 'jcap', 'cam', 'familia', 'Pai e filho', NULL, 'Congresso em Foco – perfil de Camilo Capiberibe', 'https://www.congressoemfoco.com.br/noticia/78973/camilo-capiberibe-psb'),
+(3, 'jan', 'cam', 'familia', 'Mãe e filho', NULL, 'Congresso em Foco – perfil de Camilo Capiberibe', 'https://www.congressoemfoco.com.br/noticia/78973/camilo-capiberibe-psb'),
+(4, 'wal', 'mar', 'familia', 'Casados', NULL, 'Gazeta do Povo (2014)', 'https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq'),
+(5, 'wal', 'rob', 'familia', 'Primos', NULL, 'Jornal Grande Bahia (2008)', 'https://jornalgrandebahia.com.br/?p=2528'),
+(6, 'mgo', 'rob', 'familia', 'Mãe e filho', NULL, 'Gazeta do Povo (2014)', 'https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq'),
+(7, 'dav', 'jos', 'familia', 'Irmãos', NULL, 'O Globo, 07/10/2020 (clipping do Senado)', 'https://www2.senado.leg.br/jspui/bitstream/id/582217/2/noticia.html'),
+(8, 'gil', 'geo', 'familia', 'Irmãos', NULL, 'Congresso em Foco – parentes na Câmara', 'https://congressoemfoco.com.br/noticias/a-incrivel-bancada-dos-parentes-na-camara'),
+(9, 'gil', 'cab', 'familia', 'Irmãos', NULL, 'Congresso em Foco – parentes na Câmara', 'https://congressoemfoco.com.br/noticias/a-incrivel-bancada-dos-parentes-na-camara'),
+(10, 'geo', 'cab', 'familia', 'Irmãos', NULL, 'Congresso em Foco – parentes na Câmara', 'https://congressoemfoco.com.br/noticias/a-incrivel-bancada-dos-parentes-na-camara'),
+(11, 'dav', 'jos', 'chapa', 'Josiel é suplente de Davi no Senado', NULL, 'O Globo, 07/10/2020 (clipping do Senado)', 'https://www2.senado.leg.br/jspui/bitstream/id/582217/2/noticia.html'),
+(12, 'gil', 'geo', 'chapa', 'Geovani foi primeiro suplente de Gilvam no Senado', NULL, 'Senado – perfil de Gilvam Borges', 'https://www25.senado.leg.br/web/senadores/senador/-/perfil/30'),
+(13, 'cam', 'ran', 'chapa', 'Randolfe foi candidato a vice na chapa de Camilo', 2008, 'Congresso em Foco – perfil de Camilo Capiberibe', 'https://www.congressoemfoco.com.br/noticia/78973/camilo-capiberibe-psb'),
+(14, 'wal', 'jos', 'apoio', 'Waldez apoiou Josiel para prefeito de Macapá', 2020, 'Folha Vitória (2020)', 'https://www.folhavitoria.com.br/politica/antonio-furlan-e-eleito-prefeito-de-macapa-com-55-7-dos-votos/'),
+(15, 'cle', 'jos', 'apoio', 'Clécio apoiou Josiel para prefeito de Macapá', 2020, 'Folha Vitória (2020)', 'https://www.folhavitoria.com.br/politica/antonio-furlan-e-eleito-prefeito-de-macapa-com-55-7-dos-votos/'),
+(16, 'sar', 'wal', 'apoio', 'Aliados na eleição para governador', 2014, 'Gazeta do Povo (2014)', 'https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq'),
+(17, 'wal', 'cle', 'apoio', 'Clécio foi o aliado de Waldez eleito governador', 2022, 'Diário do Pará (2022)', 'https://diariodopara.com.br/noticias/brasil/governador-do-amapa-e-internado-na-uti-apos-sofrer-avc/'),
+(18, 'jos', 'fur', 'disputa', 'Segundo turno para prefeito de Macapá; Furlan venceu', 2020, 'Folha Vitória (2020)', 'https://www.folhavitoria.com.br/politica/antonio-furlan-e-eleito-prefeito-de-macapa-com-55-7-dos-votos/'),
+(19, 'jos', 'jcap', 'disputa', 'Adversários na eleição para prefeito de Macapá', 2020, 'O Globo, 07/10/2020 (clipping do Senado)', 'https://www2.senado.leg.br/jspui/bitstream/id/582217/2/noticia.html'),
+(20, 'wal', 'cam', 'disputa', 'Segundo turno para governador; Waldez venceu', 2014, 'Gazeta do Povo (2014)', 'https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq'),
+(21, 'wal', 'jcap', 'disputa', 'Eleição para governador; Waldez foi reeleito', 2018, 'CartaCapital (2018)', 'https://www.cartacapital.com.br/?p=2717'),
+(22, 'cam', 'rob', 'disputa', 'Segundo turno para prefeito de Macapá', 2008, 'Jornal Grande Bahia (2008)', 'https://jornalgrandebahia.com.br/?p=2528');
+
+CREATE TABLE temas_pesquisados (tema_id VARCHAR(12) PRIMARY KEY, grupo VARCHAR(80), tema VARCHAR(120) NOT NULL, trabalhos INT, termo_busca VARCHAR(200)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT INTO temas_pesquisados (tema_id, grupo, tema, trabalhos, termo_busca) VALUES
+('T12014', 'Peixes, pesca e águas', 'Biologia e comportamento de peixes', 524, 'peixes Amapá'),
+('T12319', 'Peixes, pesca e águas', 'Ecologia de peixes', 344, 'ecologia de peixes Amapá'),
+('T10765', 'Peixes, pesca e águas', 'Biologia marinha e estuarina', 200, 'biologia marinha Amapá'),
+('T10302', 'Peixes, pesca e águas', 'Manejo pesqueiro', 155, 'manejo pesqueiro Amapá'),
+('T11387', 'Peixes, pesca e águas', 'Ictiologia', 154, 'ictiologia Amapá'),
+('T10669', 'Peixes, pesca e águas', 'Invertebrados de água doce', 144, 'macroinvertebrados aquáticos Amapá'),
+('T11004', 'Peixes, pesca e águas', 'Crustáceos', 132, 'crustáceos Amapá'),
+('T13485', 'Peixes, pesca e águas', 'Pesca costeira e impactos humanos', 112, 'pesca artesanal costa do Amapá'),
+('T10230', 'Peixes, pesca e águas', 'Pesquisa marinha e pesqueira', 111, 'pesca Amapá'),
+('T10319', 'Fauna, biodiversidade e conservação', 'Conservação e manejo de recursos', 281, 'conservação biodiversidade Amapá'),
+('T12606', 'Fauna, biodiversidade e conservação', 'Moscas e mosquitos (Diptera)', 200, 'Diptera Amapá'),
+('T10332', 'Fauna, biodiversidade e conservação', 'Anfíbios e répteis', 194, 'anfíbios répteis Amapá'),
+('T10089', 'Fauna, biodiversidade e conservação', 'Aves', 173, 'aves Amapá'),
+('T10895', 'Fauna, biodiversidade e conservação', 'Distribuição de espécies e clima', 169, 'distribuição de espécies mudanças climáticas Amapá'),
+('T10199', 'Fauna, biodiversidade e conservação', 'Fauna silvestre', 147, 'fauna silvestre Amapá'),
+('T13548', 'Fauna, biodiversidade e conservação', 'Estudos ambientais e biológicos', 142, 'estudos ambientais Amapá'),
+('T12043', 'Fauna, biodiversidade e conservação', 'Insetos e controle', 125, 'insetos Amapá'),
+('T11494', 'Fauna, biodiversidade e conservação', 'Besouros (Coleoptera)', 110, 'Coleoptera Amapá'),
+('T12618', 'Florestas, plantas e bioprodutos', 'Botânica e ecologia vegetal', 256, 'botânica Amapá'),
+('T12657', 'Florestas, plantas e bioprodutos', 'Fitoquímica e plantas medicinais', 165, 'plantas medicinais fitoquímica Amapá'),
+('T11880', 'Florestas, plantas e bioprodutos', 'Manejo florestal', 162, 'manejo florestal Amapá'),
+('T14050', 'Florestas, plantas e bioprodutos', 'Conservação florestal', 132, 'floresta conservação Amapá'),
+('T10431', 'Florestas, plantas e bioprodutos', 'Etnobotânica', 101, 'etnobotânica Amapá'),
+('T10005', 'Florestas, plantas e bioprodutos', 'Dinâmica da vegetação', 98, 'vegetação Amapá'),
+('T10166', 'Saúde e doenças tropicais', 'Doenças transmitidas por mosquitos', 176, 'dengue arbovírus Amapá'),
+('T10091', 'Saúde e doenças tropicais', 'Malária', 165, 'malária Amapá'),
+('T10312', 'Saúde e doenças tropicais', 'Saúde, enfermagem e idosos', 128, 'saúde enfermagem Amapá'),
+('T10815', 'Saúde e doenças tropicais', 'Parasitas e hospedeiros', 113, 'parasitologia Amapá'),
+('T10823', 'Saúde e doenças tropicais', 'Leishmaniose', 107, 'leishmaniose Amapá'),
+('T10457', 'Educação', 'Educação e práticas pedagógicas', 392, 'educação Amapá'),
+('T13425', 'Educação', 'Educação do campo e étnica', 190, 'educação do campo Amapá'),
+('T14376', 'Educação', 'Ensino de ciências', 151, 'ensino de ciências Amapá'),
+('T12165', 'Educação', 'Educação ambiental', 124, 'educação ambiental Amapá'),
+('T13564', 'Educação', 'Educação e políticas públicas', 118, 'políticas educacionais Amapá'),
+('T12382', 'Educação', 'História da educação', 111, 'história da educação Amapá'),
+('T12109', 'Povos, culturas e direitos', 'Raça, identidade e educação', 291, 'relações étnico-raciais Amapá'),
+('T13864', 'Povos, culturas e direitos', 'Culturas e história indígenas', 199, 'povos indígenas Amapá'),
+('T12148', 'Povos, culturas e direitos', 'Direito e questões jurídicas', 180, 'direito Amapá'),
+('T13302', 'Povos, culturas e direitos', 'Arqueologia e etno-história amazônica', 143, 'arqueologia Amapá'),
+('T13448', 'Povos, culturas e direitos', 'Culturas indígenas e socioeducação', 124, 'educação escolar indígena Amapá'),
+('T13266', 'Povos, culturas e direitos', 'Estudos indígenas latino-americanos', 117, 'estudos indígenas Oiapoque'),
+('T12861', 'Povos, culturas e direitos', 'Migração e dinâmicas indígenas', 114, 'migração indígena Amapá'),
+('T12348', 'Território, economia e cidades', 'Desenvolvimento rural e agricultura', 276, 'desenvolvimento rural Amapá'),
+('T12577', 'Território, economia e cidades', 'Geografia e meio ambiente', 196, 'geografia Amapá'),
+('T11858', 'Território, economia e cidades', 'Desenvolvimento urbano', 172, 'urbanização Macapá'),
+('T11862', 'Território, economia e cidades', 'Uso da terra e agricultura', 134, 'uso da terra Amapá'),
+('T14466', 'Território, economia e cidades', 'Fronteira, migração e geopolítica', 114, 'fronteira Oiapoque Guiana Francesa'),
+('T13010', 'Território, economia e cidades', 'Agroindústria', 109, 'agroindústria Amapá'),
+('T12273', 'Território, economia e cidades', 'Estudos urbanos latino-americanos', 102, 'cidades Amapá'),
+('T13687', 'Território, economia e cidades', 'Extrativismo e socioeconomia', 100, 'extrativismo Amapá');
 
 -- Exemplo: obras por área
 -- SELECT a.area_nome, COUNT(*) FROM obras o JOIN areas a USING(area_cod) GROUP BY a.area_nome;

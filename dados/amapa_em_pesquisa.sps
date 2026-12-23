@@ -97,6 +97,36 @@ DATASET NAME indicadores.
 VARIABLE LABELS indicador_id 'Identificador do indicador' /grupo 'Grupo' /valor 'Valor publicado' /indicador 'Indicador' /detalhe 'Detalhe' /fonte 'Fonte oficial' /link 'Link da fonte' /atualizado 'Data da atualização'.
 EXECUTE.
 
+GET DATA /TYPE=TXT /FILE='dados/municipios.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=municipio_id F8.0 municipio A25 ano_criacao F8.0 ato_criacao A103 desmembrado_de A18 ano_instalacao F8.0.
+DATASET NAME municipios.
+VARIABLE LABELS municipio_id 'Identificador' /municipio 'Município' /ano_criacao 'Ano de criação' /ato_criacao 'Ato legal de criação' /desmembrado_de 'Município de origem' /ano_instalacao 'Ano de instalação'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/municipios_decadas.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=decada F8.0 n_municipios F8.0 titulo A34 municipios A209 criados_na_decada A101 fatos A424 fontes A226.
+DATASET NAME municipios_decadas.
+VARIABLE LABELS decada 'Década (ano inicial)' /n_municipios 'Número de municípios' /titulo 'Resumo da década' /municipios 'Municípios existentes (vazio = igual à década anterior)' /criados_na_decada 'Municípios criados na década' /fatos 'Fatos da década' /fontes 'Links das fontes'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/rede_politica_pessoas.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=pessoa_id F8.0 sigla A8 nome A20 familia A12 cargos A158 atividade_empresarial_noticiada A77 fontes A205.
+DATASET NAME rede_politica_pessoas.
+VARIABLE LABELS pessoa_id 'Identificador' /sigla 'Sigla usada nas ligações' /nome 'Nome público' /familia 'Família política' /cargos 'Cargos e candidaturas' /atividade_empresarial_noticiada 'Atividade empresarial noticiada' /fontes 'Links das fontes'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/rede_politica_ligacoes.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=ligacao_id F8.0 origem A8 destino A8 tipo A9 descricao A55 ano F8.0 fonte A51 link A148.
+DATASET NAME rede_politica_ligacoes.
+VARIABLE LABELS ligacao_id 'Identificador' /origem 'Sigla da pessoa de origem' /destino 'Sigla da pessoa de destino' /tipo 'Tipo: familia, chapa, apoio ou disputa' /descricao 'Descrição da ligação' /ano 'Ano' /fonte 'Fonte' /link 'Link da fonte'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/temas_pesquisados.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=tema_id A8 grupo A39 tema A41 trabalhos F8.0 termo_busca A58.
+DATASET NAME temas_pesquisados.
+VARIABLE LABELS tema_id 'Identificador do tema no OpenAlex' /grupo 'Agrupamento' /tema 'Tema' /trabalhos 'Trabalhos com Amapá no título ou resumo (2000–2026)' /termo_busca 'Termo de busca sugerido'.
+EXECUTE.
+
 * Exemplo: frequência de obras por área.
 DATASET ACTIVATE obras.
 FREQUENCIES VARIABLES=area_cod tipo_cod.

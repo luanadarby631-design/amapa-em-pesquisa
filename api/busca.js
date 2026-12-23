@@ -103,12 +103,22 @@ async function crossref(q, email, pagina) {
   return { total, lista };
 }
 
+const PII = [
+  /\b\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b/,            // CPF
+  /[^\s@]+@[^\s@]+\.[^\s@]{2,}/,                   // e-mail
+  /\(?\b\d{2}\)?[\s.-]?9\d{4}[\s.-]?\d{4}\b/      // celular com DDD
+];
+function temDadoPessoal(s) { return PII.some(r => r.test(s)); }
+
 function responde(res, status, corpo, extra) {
   res.statusCode = status;
   res.setHeader('Content-Type', 'application/json; charset=utf-8');
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('Referrer-Policy', 'no-referrer');
-  res.setHeader('Cache-Control', status === 200 ? 'public, s-maxage=3600, stale-while-revalidate=86400' : 'no-store');
+  // O navegador não guarda a busca (privacidade em computadores compartilhados);
+  // só o cache interno da Vercel reaproveita respostas, sem saber quem buscou.
+  res.setHeader('Cache-Control', 'private, no-store');
+  if (status === 200) res.setHeader('Vercel-CDN-Cache-Control', 'max-age=3600, stale-while-revalidate=86400');
   for (const [k, v] of Object.entries(extra || {})) res.setHeader(k, v);
   res.end(JSON.stringify(corpo));
 }
@@ -123,6 +133,8 @@ async function handler(req, res) {
   if (bruto.length !== 1) return responde(res, 400, { erro: 'Informe um termo de busca.' });
   const q = limpa(bruto[0], 200);
   if (q.length < 2 || q.length > 160 || !/\p{L}/u.test(q)) return responde(res, 400, { erro: 'Termo de busca inválido.' });
+  // LGPD: dados pessoais nunca seguem para as bases externas.
+  if (temDadoPessoal(q)) return responde(res, 400, { erro: 'Por segurança, não envie CPF, e-mail ou telefone na busca.' });
 
   const pg = url.searchParams.getAll('pagina');
   if (pg.length > 1 || (pg.length === 1 && !/^(?:[1-9]|10)$/.test(pg[0]))) return responde(res, 400, { erro: 'Página inválida.' });

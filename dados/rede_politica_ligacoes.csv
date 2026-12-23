@@ -1,0 +1,23 @@
+ligacao_id,origem,destino,tipo,descricao,ano,fonte,link
+1,jcap,jan,familia,Casados,,Congresso em Foco – parentes no Senado,https://www.congressoemfoco.com.br/noticia/40126/a-incrivel-bancada-dos-parentes-no-senado
+2,jcap,cam,familia,Pai e filho,,Congresso em Foco – perfil de Camilo Capiberibe,https://www.congressoemfoco.com.br/noticia/78973/camilo-capiberibe-psb
+3,jan,cam,familia,Mãe e filho,,Congresso em Foco – perfil de Camilo Capiberibe,https://www.congressoemfoco.com.br/noticia/78973/camilo-capiberibe-psb
+4,wal,mar,familia,Casados,,Gazeta do Povo (2014),https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq
+5,wal,rob,familia,Primos,,Jornal Grande Bahia (2008),https://jornalgrandebahia.com.br/?p=2528
+6,mgo,rob,familia,Mãe e filho,,Gazeta do Povo (2014),https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq
+7,dav,jos,familia,Irmãos,,"O Globo, 07/10/2020 (clipping do Senado)",https://www2.senado.leg.br/jspui/bitstream/id/582217/2/noticia.html
+8,gil,geo,familia,Irmãos,,Congresso em Foco – parentes na Câmara,https://congressoemfoco.com.br/noticias/a-incrivel-bancada-dos-parentes-na-camara
+9,gil,cab,familia,Irmãos,,Congresso em Foco – parentes na Câmara,https://congressoemfoco.com.br/noticias/a-incrivel-bancada-dos-parentes-na-camara
+10,geo,cab,familia,Irmãos,,Congresso em Foco – parentes na Câmara,https://congressoemfoco.com.br/noticias/a-incrivel-bancada-dos-parentes-na-camara
+11,dav,jos,chapa,Josiel é suplente de Davi no Senado,,"O Globo, 07/10/2020 (clipping do Senado)",https://www2.senado.leg.br/jspui/bitstream/id/582217/2/noticia.html
+12,gil,geo,chapa,Geovani foi primeiro suplente de Gilvam no Senado,,Senado – perfil de Gilvam Borges,https://www25.senado.leg.br/web/senadores/senador/-/perfil/30
+13,cam,ran,chapa,Randolfe foi candidato a vice na chapa de Camilo,2008,Congresso em Foco – perfil de Camilo Capiberibe,https://www.congressoemfoco.com.br/noticia/78973/camilo-capiberibe-psb
+14,wal,jos,apoio,Waldez apoiou Josiel para prefeito de Macapá,2020,Folha Vitória (2020),https://www.folhavitoria.com.br/politica/antonio-furlan-e-eleito-prefeito-de-macapa-com-55-7-dos-votos/
+15,cle,jos,apoio,Clécio apoiou Josiel para prefeito de Macapá,2020,Folha Vitória (2020),https://www.folhavitoria.com.br/politica/antonio-furlan-e-eleito-prefeito-de-macapa-com-55-7-dos-votos/
+16,sar,wal,apoio,Aliados na eleição para governador,2014,Gazeta do Povo (2014),https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq
+17,wal,cle,apoio,Clécio foi o aliado de Waldez eleito governador,2022,Diário do Pará (2022),https://diariodopara.com.br/noticias/brasil/governador-do-amapa-e-internado-na-uti-apos-sofrer-avc/
+18,jos,fur,disputa,"Segundo turno para prefeito de Macapá; Furlan venceu",2020,Folha Vitória (2020),https://www.folhavitoria.com.br/politica/antonio-furlan-e-eleito-prefeito-de-macapa-com-55-7-dos-votos/
+19,jos,jcap,disputa,Adversários na eleição para prefeito de Macapá,2020,"O Globo, 07/10/2020 (clipping do Senado)",https://www2.senado.leg.br/jspui/bitstream/id/582217/2/noticia.html
+20,wal,cam,disputa,"Segundo turno para governador; Waldez venceu",2014,Gazeta do Povo (2014),https://www.gazetadopovo.com.br/vida-publica/eleicoes/2014/waldez-goes-pdt-derrota-capiberibe-psb-e-vai-governar-o-amapa-efeojoypxvmy79q6ysu2om1xq
+21,wal,jcap,disputa,"Eleição para governador; Waldez foi reeleito",2018,CartaCapital (2018),https://www.cartacapital.com.br/?p=2717
+22,cam,rob,disputa,Segundo turno para prefeito de Macapá,2008,Jornal Grande Bahia (2008),https://jornalgrandebahia.com.br/?p=2528
