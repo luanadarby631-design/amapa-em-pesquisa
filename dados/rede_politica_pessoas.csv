@@ -121,28 +121,27 @@ pessoa_id,sigla,nome,nome_completo,familia,parente_sem_cargo,cargos,atividade_em
 120,clg,Cláudio Góes,,Góes,0,Vereador de Macapá (eleito em 2020),,https://legal-amazonia.org/o-cenario-politico-no-legislativo-municipal-apos-as-eleicoes-de-2020-os-casos-de-macapa-e-santana/ https://www.diariodoamapa.com.br/cadernos/politica/roberto-goes-confirma-que-esta-trocando-o-pdt-de-waldez-goes-pelo-dem-de-davi-alcolumbre/
 121,lny,Luany Favacho,Luany Crysty Ferreira Favacho Santos,Favacho,0,"Vereadora de Macapá (eleita em 2020, a mulher mais votada; reeleita em 2024); Presidente estadual do MDB Mulher",,https://macapa.wdsolucoes.com.br/?id=11684&sec=nproponente https://www.diariodoamapa.com.br/cadernos/politica/acacio-favacho-celebra-resultados-expressivos-do-mdb-no-amapa/
 122,jhp,João Henrique Pimentel,João Henrique Rodrigues Pimentel,Pimentel,0,"Prefeito de Macapá (2001–2008); Secretário estadual de Infraestrutura",,https://pt.wikipedia.org/wiki/Jo%C3%A3o_Henrique_Pimentel https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-biografico/henrique-joao-ap
-123,gian,Gian do Nae,Giancarlo Darla Pinon Nery,Pimentel,0,"Vereador; Candidato a deputado estadual (2026)",,https://candidatos.nexojornal.com.br/2026/ap/gian-do-nae-30002538136/
-124,zec,Zeca Abdon,Jorge Alcindo Furtado Abdon,Abdon,0,"Vereador de Macapá (1991–2000 e outros mandatos); Presidente da Câmara Municipal (1995–1996)",,https://macapa.wdsolucoes.com.br/?id=11691&sec=nproponente
-125,jga,Jarbas Gato,Jarbas Ferreira Gato,Gato,0,"Vereador de Macapá; Deputado estadual constituinte; 20 anos na Assembleia Legislativa",,https://www.diariodoamapa.com.br/cadernos/politica/morre-jarbas-gato-aos-87-anos-de-idade/ https://old.tjap.jus.br/portal/publicacoes/noticias/9097-nota-de-pesar-2.html
-126,elo,Elói Monteiro Nunes,Elói Monteiro Nunes,Nunes,0,Superintendente dos Serviços Industriais do Território (governo Janary),,https://www.diariodoamapa.com.br/articulistas/nilson-montoril/janary-nunes-e-seus-primeiros-diretores/
-127,jcn,Janary Carvão Nunes,,Nunes,0,Secretário no governo Barcellos,,https://www.diariodoamapa.com.br/cadernos/politica/filhos-de-janary-nunes-relembram-historias-em-conversa-no-radio/
-128,mapc,Manoel de Azevedo Picanço,,Picanço,1,Sem cargo público documentado em fonte pública,,https://montorilaraujo.blogspot.com/2011/09/
-129,mjjp,Manoel Joaquim de Jesus Picanço,,Picanço,1,Sem cargo público documentado em fonte pública,,
-130,mcap,Maria Cavalcante de Azevedo Picanço,,Picanço,1,Professora (há escola estadual com o seu nome),,
-131,kin,Kinkas Picanço,,Picanço,1,Sem cargo público documentado em fonte pública,,
-132,gac,General Azevedo Costa,,Azevedo Costa,1,Sem cargo público documentado em fonte pública,,
-133,rco,Raimundo Costa,,Azevedo Costa,1,Sem cargo público documentado em fonte pública,,
-134,snc,Socorro de Nazaré Costa,,Azevedo Costa,1,Sem cargo público documentado em fonte pública,,
-135,hgm,Hermínio Gurgel,Hermínio Carlos Gurgel de Medeiros,Gurgel,1,"Radialista da Rádio Difusora de Macapá, o “Pai D’Égua” do programa Alvorada Sertaneja",,https://porta-retrato-ap.blogspot.com/2010/09/ https://www.blogderocha.com.br/category/cultura/page/133/ https://selesnafes.com/2017/03/exclusivo-so-os-verdadeiros-amigos-ficaram-e-ajudam-diz-esposa-de-deputado-preso/
-136,gdb,Geodalto Pinheiro Borges,,Pinheiro Borges,1,Sem cargo público documentado em fonte pública,,
-137,gdl,Giodilson Pinheiro Borges,,Pinheiro Borges,1,Sem cargo público documentado em fonte pública,,
-138,rpg,Raimundo Pereira Góes da Silva Netto,,Góes,1,Sem cargo público documentado em fonte pública,,
-139,ruz,Ruzivan Pontes,,Pontes,1,Sem cargo público documentado em fonte pública,,
-140,ira,Iracema Carvão Nunes,,Nunes,1,"Professora; primeira esposa de Janary Nunes (morta em 1945)",,https://pt.wikipedia.org/wiki/Janary_Gentil_Nunes https://www.diariodoamapa.com.br/cadernos/politica/filhos-de-janary-nunes-relembram-historias-em-conversa-no-radio/
-141,rud,Rudá Nunes,,Nunes,1,Sem cargo público documentado em fonte pública,,https://www.diariodoamapa.com.br/cadernos/nota-10/filho-de-janary-nunes-ruda-relembra-legado-do-pai-ex-governador/
-142,ota,Otaciano Bento Pereira,,Pinto Pereira,1,"Pioneiro e empresário; fundador da Associação Comercial",,https://porta-retrato-ap.blogspot.com/2011/12/
-143,har,Haroldo Pinto Pereira,,Pinto Pereira,1,"Empresário; dirigente da Federação Amapaense de Futebol",,https://selesnafes.com/2021/01/aos-77-anos-falece-o-empresario-haroldo-pinto-pereira/ https://porta-retrato-ap.blogspot.com/2011/12/
-144,lcp,Lucenira Pimentel,,Pimentel,1,Sem cargo público documentado em fonte pública,,https://pt.wikipedia.org/wiki/Jo%C3%A3o_Henrique_Pimentel
-145,bsa,Barbudo Sarraf,Idemar Sarraf Felipe,Sarraf,0,"Prefeito de Laranjal do Jari (maio a dezembro de 2009); Candidato a prefeito (2008 e 2012) e a deputado estadual",,https://www.diariodoamapa.com.br/cadernos/politica/barbudo-sarraf-empresario-e-ex-prefeito-de-laranjal-do-jari-morre-em-macapa-vitima-da-covid-19/ https://informandoeeducando.blogspot.com/2012/04/
-146,jks,Jackelyne Sarraf,,Sarraf,1,Sem cargo público documentado em fonte pública,,https://www.jornaldosmunicipiosap.com.br/noticia/amapa-perde-idemar-sarraf-felipe
-147,msa,Marcelo Sarraf,Marcelo Sarraf Santos,Sarraf,0,Candidato a vereador de Laranjal do Jari (2012),,https://www.econodata.com.br/consulta-empresa/16438746000111-eleicao-2012-marcelo-sarraf-santos-vereador
+123,zec,Zeca Abdon,Jorge Alcindo Furtado Abdon,Abdon,0,"Vereador de Macapá (1991–2000 e outros mandatos); Presidente da Câmara Municipal (1995–1996)",,https://macapa.wdsolucoes.com.br/?id=11691&sec=nproponente
+124,jga,Jarbas Gato,Jarbas Ferreira Gato,Gato,0,"Vereador de Macapá; Deputado estadual constituinte; 20 anos na Assembleia Legislativa",,https://www.diariodoamapa.com.br/cadernos/politica/morre-jarbas-gato-aos-87-anos-de-idade/ https://old.tjap.jus.br/portal/publicacoes/noticias/9097-nota-de-pesar-2.html
+125,elo,Elói Monteiro Nunes,Elói Monteiro Nunes,Nunes,0,Superintendente dos Serviços Industriais do Território (governo Janary),,https://www.diariodoamapa.com.br/articulistas/nilson-montoril/janary-nunes-e-seus-primeiros-diretores/
+126,jcn,Janary Carvão Nunes,,Nunes,0,Secretário no governo Barcellos,,https://www.diariodoamapa.com.br/cadernos/politica/filhos-de-janary-nunes-relembram-historias-em-conversa-no-radio/
+127,mapc,Manoel de Azevedo Picanço,,Picanço,1,Sem cargo público documentado em fonte pública,,https://montorilaraujo.blogspot.com/2011/09/
+128,mjjp,Manoel Joaquim de Jesus Picanço,,Picanço,1,Sem cargo público documentado em fonte pública,,
+129,mcap,Maria Cavalcante de Azevedo Picanço,,Picanço,1,Professora (há escola estadual com o seu nome),,
+130,kin,Kinkas Picanço,,Picanço,1,Sem cargo público documentado em fonte pública,,
+131,gac,General Azevedo Costa,,Azevedo Costa,1,Sem cargo público documentado em fonte pública,,
+132,rco,Raimundo Costa,,Azevedo Costa,1,Sem cargo público documentado em fonte pública,,
+133,snc,Socorro de Nazaré Costa,,Azevedo Costa,1,Sem cargo público documentado em fonte pública,,
+134,hgm,Hermínio Gurgel,Hermínio Carlos Gurgel de Medeiros,Gurgel,1,"Radialista da Rádio Difusora de Macapá, o “Pai D’Égua” do programa Alvorada Sertaneja",,https://porta-retrato-ap.blogspot.com/2010/09/ https://www.blogderocha.com.br/category/cultura/page/133/ https://selesnafes.com/2017/03/exclusivo-so-os-verdadeiros-amigos-ficaram-e-ajudam-diz-esposa-de-deputado-preso/
+135,gdb,Geodalto Pinheiro Borges,,Pinheiro Borges,1,Sem cargo público documentado em fonte pública,,
+136,gdl,Giodilson Pinheiro Borges,,Pinheiro Borges,1,Sem cargo público documentado em fonte pública,,
+137,rpg,Raimundo Pereira Góes da Silva Netto,,Góes,1,Sem cargo público documentado em fonte pública,,
+138,ruz,Ruzivan Pontes,,Pontes,1,Sem cargo público documentado em fonte pública,,
+139,ira,Iracema Carvão Nunes,,Nunes,1,"Professora; primeira esposa de Janary Nunes (morta em 1945)",,https://pt.wikipedia.org/wiki/Janary_Gentil_Nunes https://www.diariodoamapa.com.br/cadernos/politica/filhos-de-janary-nunes-relembram-historias-em-conversa-no-radio/
+140,rud,Rudá Nunes,,Nunes,1,Sem cargo público documentado em fonte pública,,https://www.diariodoamapa.com.br/cadernos/nota-10/filho-de-janary-nunes-ruda-relembra-legado-do-pai-ex-governador/
+141,ota,Otaciano Bento Pereira,,Pinto Pereira,1,"Pioneiro e empresário; fundador da Associação Comercial",,https://porta-retrato-ap.blogspot.com/2011/12/
+142,har,Haroldo Pinto Pereira,,Pinto Pereira,1,"Empresário; dirigente da Federação Amapaense de Futebol",,https://selesnafes.com/2021/01/aos-77-anos-falece-o-empresario-haroldo-pinto-pereira/ https://porta-retrato-ap.blogspot.com/2011/12/
+143,lcp,Lucenira Pimentel,,Pimentel,1,Sem cargo público documentado em fonte pública,,https://pt.wikipedia.org/wiki/Jo%C3%A3o_Henrique_Pimentel
+144,bsa,Barbudo Sarraf,Idemar Sarraf Felipe,Sarraf,0,"Prefeito de Laranjal do Jari (maio a dezembro de 2009); Candidato a prefeito (2008 e 2012) e a deputado estadual",,https://www.diariodoamapa.com.br/cadernos/politica/barbudo-sarraf-empresario-e-ex-prefeito-de-laranjal-do-jari-morre-em-macapa-vitima-da-covid-19/ https://informandoeeducando.blogspot.com/2012/04/
+145,jks,Jackelyne Sarraf,,Sarraf,1,Sem cargo público documentado em fonte pública,,https://www.jornaldosmunicipiosap.com.br/noticia/amapa-perde-idemar-sarraf-felipe
+146,msa,Marcelo Sarraf,Marcelo Sarraf Santos,Sarraf,0,Candidato a vereador de Laranjal do Jari (2012),,https://www.econodata.com.br/consulta-empresa/16438746000111-eleicao-2012-marcelo-sarraf-santos-vereador
