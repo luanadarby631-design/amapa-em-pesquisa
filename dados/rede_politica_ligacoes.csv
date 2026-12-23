@@ -111,3 +111,33 @@ ligacao_id,origem,destino,tipo,descricao,ano,fonte,link
 110,cam,rob,disputa,Segundo turno para prefeito de Macapá,2008,Jornal Grande Bahia (2008),https://jornalgrandebahia.com.br/?p=2528
 111,cle,fur,disputa,"Eleição para governador; Furlan venceu no 1º turno",2026,Jovem Pan (2026) – quem é Dr. Furlan,https://jovempan.com.br/?p=289374
 112,ant,joe,disputa,"Disputa interna pela presidência do PT no Amapá; Nogueira venceu a corrente de Joel Banha e Dora Nascimento",,Diário do Amapá – eleição no PT,https://www.diariodoamapa.com.br/cadernos/politica/nogueira-confirma-lideranca-e-eleito-presidente-e-promete-reconstruir-o-pt/
+113,ros,rbr,familia,Pai e filho,,Wikipédia – Rosemiro Rocha,https://pt.wikipedia.org/wiki/Rosemiro_Rocha
+114,ros,mir,familia,Pai e filha,,Wikipédia – Rosemiro Rocha,https://pt.wikipedia.org/wiki/Rosemiro_Rocha
+115,rbr,mir,familia,Irmãos,,Wikipédia – Rosemiro Rocha,https://pt.wikipedia.org/wiki/Rosemiro_Rocha
+116,bal,ros,familia,Primos,,Congresso em Foco – Bala Rocha sai da disputa em favor do primo,https://www.congressoemfoco.com.br/noticia/79202/deputado-sai-da-disputa-em-favor-do-primo
+117,bal,ros,apoio,Bala Rocha desistiu de concorrer à Prefeitura de Santana para apoiar o primo Rosemiro,,Congresso em Foco – Bala Rocha sai da disputa em favor do primo,https://www.congressoemfoco.com.br/noticia/79202/deputado-sai-da-disputa-em-favor-do-primo
+118,ros,joz,familia,Foram casados,,Wikipédia – Rosemiro Rocha,https://pt.wikipedia.org/wiki/Rosemiro_Rocha
+119,ben,ros,relato,"Mesma família, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
+120,jac,jam,apoio,Jaci Amanajás compareceu ao ato de filiação de Jorge ao PPS,,Wikipédia – Jorge Amanajás,https://pt.wikipedia.org/wiki/Jorge_Amanaj%C3%A1s
+121,jac,jam,relato,"Mesma família, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
+122,jam,eid,apoio,"Jorge Amanajás e Eider Pena atuaram juntos pelo escoamento de grãos pelo porto de Santana, segundo reportagem",,Combate Racismo Ambiental (2018) – disputa pelo Senado no Amapá,https://racismoambiental.net.br/2018/09/25/no-amapa-briga-pelo-senado-opoe-politicos-envolvidos-em-grilagem-internacional/
+123,eid,edn,relato,"Mesma família, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
+124,lbe,rfb,familia,Pai e filho,,Wikipédia – Rayfran Beirão,https://pt.wikipedia.org/wiki/Rayfran_Beir%C3%A3o
+125,rmb,rfb,familia,Mãe e filho,,Wikipédia – Rayfran Beirão,https://pt.wikipedia.org/wiki/Rayfran_Beir%C3%A3o
+126,lbe,rmb,familia,Pais de Rayfran Beirão,,Wikipédia – Rayfran Beirão,https://pt.wikipedia.org/wiki/Rayfran_Beir%C3%A3o
+127,rmb,fur,chapa,Raimunda Beirão foi primeira suplente da coligação que reelegeu Furlan deputado estadual,2018,Seles Nafes (2021) – Raimunda Beirão e a vaga de Furlan,https://selesnafes.com/2021/01/ex-deputada-quer-vaga-de-furlan-na-assembleia/
+128,apt,tjr,familia,Pai e filho,,Wikipédia – Teles Júnior,https://pt.wikipedia.org/wiki/Teles_Junior_(pol%C3%ADtico)
+129,cle,tjr,chapa,Teles Júnior foi eleito vice-governador na chapa de Clécio Luís,2022,Wikipédia – Teles Júnior,https://pt.wikipedia.org/wiki/Teles_Junior_(pol%C3%ADtico)
+130,wal,tjr,nomeacao,Teles Júnior foi secretário de Planejamento (2015–2018) e de Desenvolvimento Urbano (2019–2021) nos governos Waldez Góes,2015,Wikipedia (inglês) – Teles Junior,https://en.wikipedia.org/wiki/Teles_Junior
+131,jab,aab,familia,Pai e filho,,Congresso em Foco – a bancada dos parentes na Câmara,https://congressoemfoco.com.br/noticias/a-incrivel-bancada-dos-parentes-na-camara
+132,sal,dav,apoio,Salomão lançou o sobrinho Davi a deputado federal,2002,O Povo (2026) – o peso político do Amapá,https://www.opovo.com.br/noticias/politica/2026/08/21/por-que-amapa-tem-peso-politico-e-eleicao-pode-mudar-cenario.html
+133,nsa,aps,relato,"Mesma família, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
+134,lbr,lor,relato,"Mesma família, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
+135,acp,jpo,relato,"Mesma família, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
+136,jpo,agb,relato,"Mesma família, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
+137,alt,bmi,familia,Pai e filho,,Wikipédia – Bruno Mineiro,https://pt.wikipedia.org/wiki/Bruno_Mineiro_(pol%C3%ADtico)
+138,bmi,lil,relato,"Mesma família, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
+139,bre,kam,relato,"Mesma família, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
+140,mup,gil,relato,"Mesma família Pinheiro, segundo a pesquisadora autora do site. O grau de parentesco não foi informado e não encontramos fonte pública que o descreva.",,"Informação da pesquisadora Luana Darby (UNIFAP), ainda sem fonte pública citada",
+141,jcap,jra,chapa,José Ramalho foi o 1º suplente na chapa de Capiberibe ao Senado,2026,Agência Senado – candidatos ao Senado pelo Amapá (2026),https://www12.senado.leg.br/noticias/infomaterias/2026/06/candidatos-2026-amapa
+142,fur,oga,chapa,"Furlan, suplente, assumiu a vaga de Gatinho na Assembleia depois da morte dele",2013,"JOTA (2024) – pré-candidatos em Macapá, via Harvard TagTeam",https://tagteam.harvard.edu/hub_feeds/3885/feed_items/12058171
