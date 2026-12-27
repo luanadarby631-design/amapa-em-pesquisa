@@ -1,6 +1,6 @@
 # Amapá em Pesquisa: script R para importar os arquivos CSV
 # Criação do site: Luana Darby Nayrra da Silva Barbosa, professora e pesquisadora da Unifap.
-# Gerado em 2026-12-23. Salve os .csv numa pasta "dados" ao lado deste script.
+# Gerado em 2026-12-27. Salve os .csv numa pasta "dados" ao lado deste script.
 
 pasta <- "dados"
 ler <- function(n) read.csv(file.path(pasta, paste0(n, ".csv")), encoding = "UTF-8", fileEncoding = "UTF-8", stringsAsFactors = FALSE, na.strings = "")
@@ -79,6 +79,33 @@ attr(amapa$linha_do_tempo, "rotulos") <- c(evento_id = "Código do fato", ano = 
 
 amapa$populacao_censos <- ler("populacao_censos")
 attr(amapa$populacao_censos, "rotulos") <- c(ano = "Ano", populacao = "População residente", tipo = "Censo ou estimativa do IBGE")
+
+amapa$agrupamentos_pesquisa <- ler("agrupamentos_pesquisa")
+attr(amapa$agrupamentos_pesquisa, "rotulos") <- c(grupo_id = "Código do agrupamento", grupo = "Agrupamento", temas = "Número de temas", trabalhos = "Trabalhos (tema principal, 2000–2026)", percentual_do_total = "Percentual dos 8.700 trabalhos")
+
+amapa$solo_fatos <- ler("solo_fatos")
+attr(amapa$solo_fatos, "rotulos") <- c(fato_id = "Código", valor = "Valor", descricao = "O que o número mostra", detalhe = "Detalhe", fontes = "Fontes e links")
+
+amapa$solo_desafios <- ler("solo_desafios")
+attr(amapa$solo_desafios, "rotulos") <- c(desafio_id = "Código", setor = "Setor afetado", desafio = "Desafio", explicacao = "Por que é um desafio", fontes = "Fontes e links")
+
+amapa$porto_santana_cargas <- ler("porto_santana_cargas")
+attr(amapa$porto_santana_cargas, "rotulos") <- c(carga_id = "Código", carga = "Carga", percentual_2025 = "Percentual da movimentação do porto de Santana em 2025")
+
+amapa$rodovias_federais <- ler("rodovias_federais")
+attr(amapa$rodovias_federais, "rotulos") <- c(rodovia = "Rodovia", km_pavimentados = "Quilômetros asfaltados", km_sem_asfalto = "Quilômetros sem asfalto", km_total = "Quilômetros implantados no Amapá")
+
+amapa$soja_producao <- ler("soja_producao")
+attr(amapa$soja_producao, "rotulos") <- c(safra = "Safra", producao_mil_t = "Produção de soja no Amapá (mil toneladas)")
+
+amapa$fertilidade_municipios <- ler("fertilidade_municipios")
+attr(amapa$fertilidade_municipios, "rotulos") <- c(municipio_id = "Código", municipio = "Município", grupo_fertilidade = "Grupo de fertilidade do solo (Melém Júnior et al., 2008)")
+
+amapa$ensino_indicadores <- ler("ensino_indicadores")
+attr(amapa$ensino_indicadores, "rotulos") <- c(indicador_id = "Código", instituicao = "Instituição", indicador = "Indicador", valor = "Valor (número; vazio quando não é numérico)", valor_texto = "Valor como aparece na fonte", ano = "Ano do dado", fonte = "Fonte", link = "Link da fonte")
+
+amapa$ensino_censo2024 <- ler("ensino_censo2024")
+attr(amapa$ensino_censo2024, "rotulos") <- c(instituicao = "Instituição", matriculas_graduacao = "Matrículas na graduação", docentes = "Docentes", docentes_doutores = "Docentes doutores", percentual_doutores = "Percentual de doutores")
 
 # Exemplos
 table(amapa$obras$area)

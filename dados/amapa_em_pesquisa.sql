@@ -1,11 +1,20 @@
 -- Amapá em Pesquisa: banco de dados aberto
 -- Criação do site: Luana Darby Nayrra da Silva Barbosa, professora e pesquisadora da Unifap
--- Gerado em 2026-12-23. Coordenadas e chuva são aproximadas.
+-- Gerado em 2026-12-27. Coordenadas e chuva são aproximadas.
 
 CREATE DATABASE IF NOT EXISTS amapa_em_pesquisa CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE amapa_em_pesquisa;
 SET NAMES utf8mb4;
 SET FOREIGN_KEY_CHECKS=0;
+DROP TABLE IF EXISTS ensino_censo2024;
+DROP TABLE IF EXISTS ensino_indicadores;
+DROP TABLE IF EXISTS fertilidade_municipios;
+DROP TABLE IF EXISTS soja_producao;
+DROP TABLE IF EXISTS rodovias_federais;
+DROP TABLE IF EXISTS porto_santana_cargas;
+DROP TABLE IF EXISTS solo_desafios;
+DROP TABLE IF EXISTS solo_fatos;
+DROP TABLE IF EXISTS agrupamentos_pesquisa;
 DROP TABLE IF EXISTS populacao_censos;
 DROP TABLE IF EXISTS linha_do_tempo;
 DROP TABLE IF EXISTS eleitorado_cor_raca;
@@ -953,56 +962,126 @@ INSERT INTO rede_politica_ligacoes (ligacao_id, origem, destino, tipo, descricao
 
 CREATE TABLE temas_pesquisados (tema_id VARCHAR(12) PRIMARY KEY, grupo VARCHAR(80), tema VARCHAR(120) NOT NULL, trabalhos INT, termo_busca VARCHAR(200)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 INSERT INTO temas_pesquisados (tema_id, grupo, tema, trabalhos, termo_busca) VALUES
-('T12014', 'Peixes, pesca e águas', 'Biologia e comportamento de peixes', 524, 'peixes Amapá'),
-('T12319', 'Peixes, pesca e águas', 'Ecologia de peixes', 344, 'ecologia de peixes Amapá'),
-('T10765', 'Peixes, pesca e águas', 'Biologia marinha e estuarina', 200, 'biologia marinha Amapá'),
-('T10302', 'Peixes, pesca e águas', 'Manejo pesqueiro', 155, 'manejo pesqueiro Amapá'),
-('T11387', 'Peixes, pesca e águas', 'Ictiologia', 154, 'ictiologia Amapá'),
-('T10669', 'Peixes, pesca e águas', 'Invertebrados de água doce', 144, 'macroinvertebrados aquáticos Amapá'),
-('T11004', 'Peixes, pesca e águas', 'Crustáceos', 132, 'crustáceos Amapá'),
-('T13485', 'Peixes, pesca e águas', 'Pesca costeira e impactos humanos', 112, 'pesca artesanal costa do Amapá'),
-('T10230', 'Peixes, pesca e águas', 'Pesquisa marinha e pesqueira', 111, 'pesca Amapá'),
-('T10319', 'Fauna, biodiversidade e conservação', 'Conservação e manejo de recursos', 281, 'conservação biodiversidade Amapá'),
-('T12606', 'Fauna, biodiversidade e conservação', 'Moscas e mosquitos (Diptera)', 200, 'Diptera Amapá'),
-('T10332', 'Fauna, biodiversidade e conservação', 'Anfíbios e répteis', 194, 'anfíbios répteis Amapá'),
-('T10089', 'Fauna, biodiversidade e conservação', 'Aves', 173, 'aves Amapá'),
-('T10895', 'Fauna, biodiversidade e conservação', 'Distribuição de espécies e clima', 169, 'distribuição de espécies mudanças climáticas Amapá'),
-('T10199', 'Fauna, biodiversidade e conservação', 'Fauna silvestre', 147, 'fauna silvestre Amapá'),
-('T13548', 'Fauna, biodiversidade e conservação', 'Estudos ambientais e biológicos', 142, 'estudos ambientais Amapá'),
-('T12043', 'Fauna, biodiversidade e conservação', 'Insetos e controle', 125, 'insetos Amapá'),
-('T11494', 'Fauna, biodiversidade e conservação', 'Besouros (Coleoptera)', 110, 'Coleoptera Amapá'),
-('T12618', 'Florestas, plantas e bioprodutos', 'Botânica e ecologia vegetal', 256, 'botânica Amapá'),
-('T12657', 'Florestas, plantas e bioprodutos', 'Fitoquímica e plantas medicinais', 165, 'plantas medicinais fitoquímica Amapá'),
-('T11880', 'Florestas, plantas e bioprodutos', 'Manejo florestal', 162, 'manejo florestal Amapá'),
-('T14050', 'Florestas, plantas e bioprodutos', 'Conservação florestal', 132, 'floresta conservação Amapá'),
-('T10431', 'Florestas, plantas e bioprodutos', 'Etnobotânica', 101, 'etnobotânica Amapá'),
-('T10005', 'Florestas, plantas e bioprodutos', 'Dinâmica da vegetação', 98, 'vegetação Amapá'),
-('T10166', 'Saúde e doenças tropicais', 'Doenças transmitidas por mosquitos', 176, 'dengue arbovírus Amapá'),
-('T10091', 'Saúde e doenças tropicais', 'Malária', 165, 'malária Amapá'),
-('T10312', 'Saúde e doenças tropicais', 'Saúde, enfermagem e idosos', 128, 'saúde enfermagem Amapá'),
-('T10815', 'Saúde e doenças tropicais', 'Parasitas e hospedeiros', 113, 'parasitologia Amapá'),
-('T10823', 'Saúde e doenças tropicais', 'Leishmaniose', 107, 'leishmaniose Amapá'),
-('T10457', 'Educação', 'Educação e práticas pedagógicas', 392, 'educação Amapá'),
-('T13425', 'Educação', 'Educação do campo e étnica', 190, 'educação do campo Amapá'),
-('T14376', 'Educação', 'Ensino de ciências', 151, 'ensino de ciências Amapá'),
-('T12165', 'Educação', 'Educação ambiental', 124, 'educação ambiental Amapá'),
-('T13564', 'Educação', 'Educação e políticas públicas', 118, 'políticas educacionais Amapá'),
-('T12382', 'Educação', 'História da educação', 111, 'história da educação Amapá'),
-('T12109', 'Povos, culturas e direitos', 'Raça, identidade e educação', 291, 'relações étnico-raciais Amapá'),
-('T13864', 'Povos, culturas e direitos', 'Culturas e história indígenas', 199, 'povos indígenas Amapá'),
-('T12148', 'Povos, culturas e direitos', 'Direito e questões jurídicas', 180, 'direito Amapá'),
-('T13302', 'Povos, culturas e direitos', 'Arqueologia e etno-história amazônica', 143, 'arqueologia Amapá'),
-('T13448', 'Povos, culturas e direitos', 'Culturas indígenas e socioeducação', 124, 'educação escolar indígena Amapá'),
-('T13266', 'Povos, culturas e direitos', 'Estudos indígenas latino-americanos', 117, 'estudos indígenas Oiapoque'),
-('T12861', 'Povos, culturas e direitos', 'Migração e dinâmicas indígenas', 114, 'migração indígena Amapá'),
-('T12348', 'Território, economia e cidades', 'Desenvolvimento rural e agricultura', 276, 'desenvolvimento rural Amapá'),
-('T12577', 'Território, economia e cidades', 'Geografia e meio ambiente', 196, 'geografia Amapá'),
-('T11858', 'Território, economia e cidades', 'Desenvolvimento urbano', 172, 'urbanização Macapá'),
-('T11862', 'Território, economia e cidades', 'Uso da terra e agricultura', 134, 'uso da terra Amapá'),
-('T14466', 'Território, economia e cidades', 'Fronteira, migração e geopolítica', 114, 'fronteira Oiapoque Guiana Francesa'),
-('T13010', 'Território, economia e cidades', 'Agroindústria', 109, 'agroindústria Amapá'),
-('T12273', 'Território, economia e cidades', 'Estudos urbanos latino-americanos', 102, 'cidades Amapá'),
-('T13687', 'Território, economia e cidades', 'Extrativismo e socioeconomia', 100, 'extrativismo Amapá');
+('T12014', 'Peixes, pesca e águas', 'Biologia e comportamento de peixes', 202, 'peixes Amapá'),
+('T12109', 'Povos indígenas, raça e religião', 'Raça, identidade e educação', 183, 'relações étnico-raciais Amapá'),
+('T10319', 'Fauna, biodiversidade e conservação', 'Conservação e manejo de recursos', 167, 'conservação e manejo de recursos Amapá'),
+('T10332', 'Fauna, biodiversidade e conservação', 'Anfíbios e répteis', 130, 'anfíbios e répteis Amapá'),
+('T10457', 'Educação', 'Educação e práticas pedagógicas', 129, 'educação e práticas pedagógicas Amapá'),
+('T10089', 'Fauna, biodiversidade e conservação', 'Aves', 127, 'aves Amapá'),
+('T10091', 'Saúde e doenças', 'Malária', 123, 'malária Amapá'),
+('T12618', 'Florestas, plantas e bioprodutos', 'Botânica e ecologia vegetal', 119, 'botânica e ecologia vegetal Amapá'),
+('T12348', 'Solos, agricultura e agronegócio', 'Desenvolvimento rural e agricultura', 117, 'desenvolvimento rural Amapá'),
+('T11880', 'Florestas, plantas e bioprodutos', 'Ecologia e manejo florestal', 110, 'ecologia e manejo florestal Amapá'),
+('T12043', 'Fauna, biodiversidade e conservação', 'Insetos e controle', 94, 'insetos e controle Amapá'),
+('T10815', 'Saúde e doenças', 'Parasitas e hospedeiros', 89, 'parasitas e hospedeiros Amapá'),
+('T13302', 'Povos indígenas, raça e religião', 'Arqueologia e etno-história amazônica', 76, 'arqueologia e etno-história amazônica Amapá'),
+('T13425', 'Educação', 'Educação do campo e étnica', 75, 'educação do campo e étnica Amapá'),
+('T11387', 'Peixes, pesca e águas', 'Ictiologia e biologia marinha', 74, 'ictiologia e biologia marinha Amapá'),
+('T10765', 'Peixes, pesca e águas', 'Biologia marinha e estuarina', 73, 'biologia marinha e estuarina Amapá'),
+('T11004', 'Peixes, pesca e águas', 'Crustáceos', 72, 'crustáceos Amapá'),
+('T12148', 'Direito e gestão pública', 'Direito e questões jurídicas', 72, 'direito e questões jurídicas Amapá'),
+('T10166', 'Saúde e doenças', 'Doenças transmitidas por mosquitos', 67, 'dengue arbovírus Amapá'),
+('T11858', 'Território, cidades e fronteira', 'Desenvolvimento urbano', 65, 'urbanização Macapá'),
+('T12165', 'Educação', 'Educação ambiental', 63, 'educação ambiental Amapá'),
+('T12657', 'Florestas, plantas e bioprodutos', 'Fitoquímica e plantas medicinais', 60, 'fitoquímica e plantas medicinais Amapá'),
+('T12577', 'Território, cidades e fronteira', 'Geografia e meio ambiente', 58, 'geografia e meio ambiente Amapá'),
+('T13864', 'Povos indígenas, raça e religião', 'Culturas e história indígenas', 57, 'culturas e história indígenas Amapá'),
+('T10001', 'Água, costa, clima e mineração', 'Geologia e geoquímica', 55, 'geologia e geoquímica Amapá'),
+('T14376', 'Educação', 'Ensino de ciências', 55, 'ensino de ciências Amapá'),
+('T10012', 'Fauna, biodiversidade e conservação', 'Diversidade genética de populações', 53, 'diversidade genética de populações Amapá'),
+('T10669', 'Peixes, pesca e águas', 'Invertebrados de água doce', 52, 'invertebrados de água doce Amapá'),
+('T10312', 'Saúde e doenças', 'Saúde, enfermagem e idosos', 51, 'saúde, enfermagem e idosos Amapá'),
+('T12606', 'Fauna, biodiversidade e conservação', 'Moscas e mosquitos (Diptera)', 49, 'moscas e mosquitos (Diptera) Amapá'),
+('T13448', 'Povos indígenas, raça e religião', 'Culturas indígenas e socioeducação', 49, 'culturas indígenas e socioeducação Amapá'),
+('T10890', 'Saúde e doenças', 'Tripanossomos e doença de Chagas', 47, 'tripanossomos e doença de Chagas Amapá'),
+('T11640', 'Línguas, artes, mídia e história', 'Variação linguística', 46, 'variação linguística Amapá'),
+('T11933', 'Água, costa, clima e mineração', 'Mineração e recursos minerais', 46, 'mineração Amapá'),
+('T10823', 'Saúde e doenças', 'Leishmaniose', 45, 'leishmaniose Amapá'),
+('T11974', 'Fauna, biodiversidade e conservação', 'Borboletas e mariposas (Lepidoptera)', 45, 'borboletas e mariposas (Lepidoptera) Amapá'),
+('T14466', 'Território, cidades e fronteira', 'Fronteira, migração e geopolítica', 45, 'fronteira Oiapoque Guiana Francesa'),
+('T10410', 'Saúde e doenças', 'Covid-19', 44, 'covid-19 Amapá'),
+('T10431', 'Florestas, plantas e bioprodutos', 'Etnobotânica', 43, 'etnobotânica Amapá'),
+('T12184', 'Educação', 'Linguística e educação', 43, 'linguística e educação Amapá'),
+('T12690', 'Território, cidades e fronteira', 'Cooperação transfronteiriça', 42, 'cooperação transfronteiriça Amapá Guiana Francesa'),
+('T13010', 'Solos, agricultura e agronegócio', 'Agroindústria', 41, 'agroindústria Amapá'),
+('T11718', 'Educação', 'Educação física', 40, 'educação física Amapá'),
+('T12382', 'Educação', 'História da educação', 39, 'história da educação Amapá'),
+('T10199', 'Fauna, biodiversidade e conservação', 'Fauna silvestre', 38, 'fauna silvestre Amapá'),
+('T11934', 'Saúde e doenças', 'Sífilis', 38, 'sífilis Amapá'),
+('T14232', 'Água, costa, clima e mineração', 'Gestão e qualidade da água', 38, 'gestão e qualidade da água Amapá'),
+('T10230', 'Peixes, pesca e águas', 'Pesquisa marinha e pesqueira', 36, 'pesquisa marinha e pesqueira Amapá'),
+('T10774', 'Solos, agricultura e agronegócio', 'Plantas daninhas e herbicidas', 36, 'plantas daninhas e herbicidas Amapá'),
+('T12987', 'Povos indígenas, raça e religião', 'Religião e sociedade', 35, 'religião e sociedade Amapá'),
+('T13132', 'Água, costa, clima e mineração', 'Hidrelétricas e impactos socioambientais', 35, 'hidrelétricas Amapá'),
+('T13564', 'Educação', 'Educação e políticas públicas', 35, 'educação e políticas públicas Amapá'),
+('T11862', 'Solos, agricultura e agronegócio', 'Uso da terra e agricultura', 34, 'uso da terra e agricultura Amapá'),
+('T12273', 'Território, cidades e fronteira', 'Estudos urbanos', 32, 'estudos urbanos Amapá'),
+('T12736', 'Direito e gestão pública', 'Justiça criminal e sistema prisional', 32, 'justiça criminal e sistema prisional Amapá'),
+('T12741', 'Saúde e doenças', 'Saúde materna e neonatal', 32, 'saúde materna e neonatal Amapá'),
+('T13625', 'Línguas, artes, mídia e história', 'Jornalismo e mídia', 32, 'jornalismo e mídia Amapá'),
+('T14405', 'Peixes, pesca e águas', 'Pesca e aquicultura', 32, 'pesca e aquicultura Amapá'),
+('T12319', 'Peixes, pesca e águas', 'Ecologia de peixes', 31, 'ecologia de peixes Amapá'),
+('T12773', 'Água, costa, clima e mineração', 'Recursos hídricos e qualidade da água', 31, 'recursos hídricos e qualidade da água Amapá'),
+('T12861', 'Povos indígenas, raça e religião', 'Migração e dinâmicas indígenas', 31, 'migração e dinâmicas indígenas Amapá'),
+('T13084', 'Educação', 'Educação na pandemia de Covid-19', 30, 'educação na pandemia de Covid-19 Amapá'),
+('T10647', 'Água, costa, clima e mineração', 'Dinâmica costeira e marinha', 29, 'dinâmica costeira e marinha Amapá'),
+('T10779', 'Água, costa, clima e mineração', 'Áreas úmidas costeiras', 29, 'áreas úmidas costeiras Amapá'),
+('T10833', 'Saúde e doenças', 'Cobertura vacinal', 29, 'cobertura vacinal Amapá'),
+('T11229', 'Solos, agricultura e agronegócio', 'Genética e melhoramento de plantas', 29, 'genética e melhoramento de plantas Amapá'),
+('T13548', 'Água, costa, clima e mineração', 'Estudos ambientais e biológicos', 29, 'estudos ambientais e biológicos Amapá'),
+('T14241', 'Educação', 'Evasão e sucesso escolar', 29, 'evasão e sucesso escolar Amapá'),
+('T10556', 'Saúde e doenças', 'Câncer: incidência e rastreamento', 28, 'câncer: incidência e rastreamento Amapá'),
+('T13266', 'Povos indígenas, raça e religião', 'Estudos indígenas latino-americanos', 28, 'estudos indígenas latino-americanos Amapá'),
+('T10038', 'Saúde e doenças', 'Tuberculose', 27, 'tuberculose Amapá'),
+('T10965', 'Água, costa, clima e mineração', 'Formações geológicas', 27, 'formações geológicas Amapá'),
+('T11228', 'Fauna, biodiversidade e conservação', 'Morcegos', 27, 'morcegos Amapá'),
+('T13179', 'Línguas, artes, mídia e história', 'Literatura e crítica', 27, 'literatura e crítica Amapá'),
+('T11494', 'Fauna, biodiversidade e conservação', 'Besouros (Coleoptera)', 26, 'besouros (Coleoptera) Amapá'),
+('T13403', 'Educação', 'Ensino superior', 26, 'ensino superior Amapá'),
+('T14097', 'Educação', 'Ensino de química', 26, 'ensino de química Amapá'),
+('T11285', 'Saúde e doenças', 'Surdez e comunicação', 25, 'surdez e comunicação Amapá'),
+('T11391', 'Línguas, artes, mídia e história', 'Teatro e artes cênicas', 24, 'teatro e artes cênicas Amapá'),
+('T10082', 'Saúde e doenças', 'HIV e aids', 23, 'hIV e aids Amapá'),
+('T10659', 'Peixes, pesca e águas', 'Animais marinhos', 23, 'animais marinhos Amapá'),
+('T12512', 'Línguas, artes, mídia e história', 'História do Brasil colonial', 23, 'história do Brasil colonial Amapá'),
+('T14049', 'Florestas, plantas e bioprodutos', 'Descrição de espécies de plantas e fungos', 23, 'descrição de espécies de plantas e fungos Amapá'),
+('T10265', 'Educação', 'Educação multilíngue', 22, 'educação multilíngue Amapá'),
+('T10555', 'Florestas, plantas e bioprodutos', 'Fogo nos ecossistemas', 22, 'fogo nos ecossistemas Amapá'),
+('T11634', 'Água, costa, clima e mineração', 'Poluição da água', 22, 'poluição da água Amapá'),
+('T12616', 'Educação', 'Ensino religioso e escolas', 22, 'ensino religioso e escolas Amapá'),
+('T11846', 'Línguas, artes, mídia e história', 'Patrimônio cultural', 21, 'patrimônio cultural Amapá'),
+('T13687', 'Solos, agricultura e agronegócio', 'Extrativismo e socioeconomia', 21, 'extrativismo e socioeconomia Amapá'),
+('T14127', 'Florestas, plantas e bioprodutos', 'Composição de alimentos e novos produtos', 21, 'composição de alimentos e novos produtos Amapá'),
+('T11108', 'Água, costa, clima e mineração', 'Resíduos sólidos urbanos', 20, 'resíduos sólidos urbanos Amapá'),
+('T12113', 'Solos, agricultura e agronegócio', 'Nutrição e crescimento de plantas', 20, 'nutrição e crescimento de plantas Amapá'),
+('T12188', 'Línguas, artes, mídia e história', 'Arquitetura e urbanismo', 20, 'arquitetura e urbanismo Amapá'),
+('T12395', 'Educação', 'Tecnologias digitais na educação', 20, 'tecnologias digitais na educação Amapá'),
+('T13915', 'Saúde e doenças', 'Saúde pública no Brasil', 20, 'saúde pública no Brasil Amapá'),
+('T10453', 'Saúde e doenças', 'Saúde perinatal', 19, 'saúde perinatal Amapá'),
+('T13315', 'Saúde e doenças', 'Saúde e segurança no trabalho', 19, 'saúde e segurança no trabalho Amapá'),
+('T10236', 'Peixes, pesca e águas', 'Ecossistemas aquáticos e fitoplâncton', 18, 'ecossistemas aquáticos e fitoplâncton Amapá'),
+('T10357', 'Direito e gestão pública', 'Eficiência na gestão pública', 18, 'eficiência na gestão pública Amapá'),
+('T10731', 'Educação', 'Jogos educativos', 18, 'jogos educativos Amapá'),
+('T11859', 'Educação', 'Formação de professores', 18, 'formação de professores Amapá'),
+('T11957', 'Saúde e doenças', 'Segurança dos alimentos', 18, 'segurança dos alimentos Amapá'),
+('T12227', 'Água, costa, clima e mineração', 'Avaliação de impacto ambiental e social', 18, 'avaliação de impacto ambiental e social Amapá'),
+('T13822', 'Povos indígenas, raça e religião', 'Saúde e educação indígenas', 18, 'saúde e educação indígenas Amapá'),
+('T10130', 'Educação', 'Ensino de matemática', 17, 'ensino de matemática Amapá'),
+('T10376', 'Saúde e doenças', 'Suicídio e autolesão', 17, 'suicídio e autolesão Amapá'),
+('T12132', 'Fauna, biodiversidade e conservação', 'Abelhas, vespas e formigas (Hymenoptera)', 17, 'abelhas, vespas e formigas (Hymenoptera) Amapá'),
+('T12329', 'Fauna, biodiversidade e conservação', 'Percevejos e cigarras (Hemiptera)', 17, 'percevejos e cigarras (Hemiptera) Amapá'),
+('T12447', 'Fauna, biodiversidade e conservação', 'Aranhas', 17, 'aranhas Amapá'),
+('T12522', 'Educação', 'Matemática e pedagogia', 17, 'matemática e pedagogia Amapá'),
+('T12869', 'Saúde e doenças', 'Saúde do trabalhador e esgotamento', 17, 'saúde do trabalhador e esgotamento Amapá'),
+('T13102', 'Solos, agricultura e agronegócio', 'Solos', 17, 'solos Amapá'),
+('T13350', 'Peixes, pesca e águas', 'Parasitas de peixes (Myxozoa)', 17, 'parasitas de peixes (Myxozoa) Amapá'),
+('T13485', 'Peixes, pesca e águas', 'Pesca costeira e impactos humanos', 17, 'pesca costeira e impactos humanos Amapá'),
+('T13492', 'Educação', 'Ciência e tecnologia na educação', 17, 'ciência e tecnologia na educação Amapá'),
+('T10005', 'Florestas, plantas e bioprodutos', 'Dinâmica da vegetação', 16, 'dinâmica da vegetação Amapá'),
+('T10139', 'Água, costa, clima e mineração', 'Metais pesados no ambiente', 16, 'metais pesados no ambiente Amapá'),
+('T10327', 'Saúde e doenças', 'Saúde sexual de adolescentes', 16, 'saúde sexual de adolescentes Amapá'),
+('T10825', 'Solos, agricultura e agronegócio', 'Doenças de plantas e fungos', 16, 'doenças de plantas e fungos Amapá'),
+('T11789', 'Solos, agricultura e agronegócio', 'Direito à terra e reforma agrária', 16, 'direito à terra e reforma agrária Amapá');
 
 CREATE TABLE investimentos (investimento_id INT PRIMARY KEY, empresa VARCHAR(120) NOT NULL, setor VARCHAR(80), local VARCHAR(120), valor_anunciado VARCHAR(300), descricao VARCHAR(400), fontes VARCHAR(1000)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 INSERT INTO investimentos (investimento_id, empresa, setor, local, valor_anunciado, descricao, fontes) VALUES
@@ -1049,7 +1128,8 @@ INSERT INTO linha_do_tempo (evento_id, ano, periodo, titulo, descricao, fontes) 
 (20, 2017, 'Estado', 'Abertura da ponte binacional do Oiapoque', 'A ponte entre Oiapoque e Saint-Georges-de-l’Oyapock, pronta desde 2011, foi inaugurada em 18 de março de 2017.', 'Diário do Pará https://diariodopara.com.br/cotidiano/a-ponte-que-liga-brasil-e-franca-existe-conheca-a-fronteira-onde-a-amazonia-encontra-a-uniao-europeia/'),
 (21, 2020, 'Estado', 'Apagão de 22 dias', 'Um incêndio na principal subestação, em 3 de novembro de 2020, deixou 13 cidades sem energia elétrica, entre elas Macapá.', 'IHU Unisinos / Portal Amazônia https://ihu.unisinos.br/publicacoes/78-noticias/605043-apos-22-dias-sem-energia-por-conta-de-apagao-amapa-volta-a-ter-100-de-energia'),
 (22, 2022, 'Estado', 'Censo conta 733.759 habitantes', 'O Censo Demográfico de 2022 registrou 733.759 pessoas e densidade de 5,15 habitantes por km².', 'IBGE Cidades e Estados https://www.ibge.gov.br/cidades-e-estados/ap.html'),
-(23, 2026, 'Estado', 'Ouro e petróleo', 'A Mina Tucano voltou a operar em abril de 2026, e a Petrobras confirmou petróleo no poço Morpho, na Bacia da Foz do Amazonas. O IBGE estima 809.953 habitantes em 2026.', 'Notícias de Mineração https://www.noticiasdemineracao.com/metais-preciosos/news-articles/4530494/mina-ouro-tucano-volta-funcionar | Exame https://exame.com/esferabrasil/margem-equatorial-petrobras-aposta-em-investimentos-bilionarios-para-repor-reservas/ | IBGE Cidades e Estados https://www.ibge.gov.br/cidades-e-estados/ap.html');
+(23, 2026, 'Estado', 'Ouro e petróleo', 'A Mina Tucano voltou a operar em abril de 2026, e a Petrobras confirmou petróleo no poço Morpho, na Bacia da Foz do Amazonas. O IBGE estima 809.953 habitantes em 2026.', 'Notícias de Mineração https://www.noticiasdemineracao.com/metais-preciosos/news-articles/4530494/mina-ouro-tucano-volta-funcionar | Exame https://exame.com/esferabrasil/margem-equatorial-petrobras-aposta-em-investimentos-bilionarios-para-repor-reservas/ | IBGE Cidades e Estados https://www.ibge.gov.br/cidades-e-estados/ap.html'),
+(24, 2026, 'Estado', 'Criada a Universidade Federal da Fronteira Norte', 'A Lei 15.520, de 24 de setembro de 2026, cria a UFFN em Oiapoque, a partir do Campus Binacional da Unifap, com cerca de 1,2 mil estudantes e oito cursos de graduação.', 'Lei nº 15.520/2026 (Planalto) https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15520.htm | Agência Senado https://www12.senado.leg.br/noticias/materias/2026/09/25/lei-cria-a-universidade-federal-da-fronteira-do-norte');
 
 CREATE TABLE populacao_censos (ano SMALLINT PRIMARY KEY, populacao INT NOT NULL, tipo VARCHAR(12)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 INSERT INTO populacao_censos (ano, populacao, tipo) VALUES
@@ -1062,6 +1142,116 @@ INSERT INTO populacao_censos (ano, populacao, tipo) VALUES
 (2010, 669526, 'Censo'),
 (2022, 733759, 'Censo'),
 (2026, 809953, 'Estimativa');
+
+CREATE TABLE agrupamentos_pesquisa (grupo_id VARCHAR(8) PRIMARY KEY, grupo VARCHAR(80) NOT NULL, temas INT, trabalhos INT, percentual_do_total DECIMAL(5,1)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT INTO agrupamentos_pesquisa (grupo_id, grupo, temas, trabalhos, percentual_do_total) VALUES
+('pei', 'Peixes, pesca e águas', 12, 647, 7.4),
+('bio', 'Fauna, biodiversidade e conservação', 13, 807, 9.3),
+('flo', 'Florestas, plantas e bioprodutos', 8, 414, 4.8),
+('agr', 'Solos, agricultura e agronegócio', 10, 347, 4),
+('amb', 'Água, costa, clima e mineração', 13, 395, 4.5),
+('sau', 'Saúde e doenças', 21, 794, 9.1),
+('edu', 'Educação', 20, 741, 8.5),
+('soc', 'Povos indígenas, raça e religião', 8, 477, 5.5),
+('cul', 'Línguas, artes, mídia e história', 7, 193, 2.2),
+('dir', 'Direito e gestão pública', 3, 122, 1.4),
+('ter', 'Território, cidades e fronteira', 5, 242, 2.8);
+
+CREATE TABLE solo_fatos (fato_id INT PRIMARY KEY, valor VARCHAR(40), descricao VARCHAR(200), detalhe VARCHAR(300), fontes VARCHAR(1200)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT INTO solo_fatos (fato_id, valor, descricao, detalhe, fontes) VALUES
+(1, 'Ácidos', 'Solos ácidos e de baixa fertilidade natural', 'Predominam Latossolos, Argissolos e Gleissolos.', 'Embrapa Amapá (2018) – atributos químicos e óxidos de ferro dos solos https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1102592/1/CPAFAP2018Quantificacaodeoxidosdeferroatributosquimicos.pdf | Melém Júnior et al. (2006) – Caracterização da fertilidade dos solos do Amapá, Embrapa https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/350765/1/AP2006caracterizacaofertilidadesolosamapa.pdf'),
+(2, 'pH 4,6–5,2', 'Faixa de acidez mais comum nas amostras', '1.343 amostras de 16 municípios, analisadas pela Embrapa Amapá de 1993 a 2003.', 'Melém Júnior et al. (2008) – Fertilidade de solos do Amapá, Semina: Ciências Agrárias https://www.redalyc.org/pdf/4457/445744089003.pdf'),
+(3, '72%', 'Do território em áreas protegidas', 'Unidades de conservação e terras indígenas formam um corredor de biodiversidade.', 'Embrapa Amapá (2016) – Floresta Estadual do Amapá https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1050858/1/CPAFAP2016FlorestaEstadualAmapa.pdf'),
+(4, '≈ 1 milhão de ha', 'Área do Cerrado amapaense', 'É onde se concentra a produção de grãos, ao longo da BR-156 e da AP-070.', 'Embrapa Amapá (2016) – Produtividade da soja no Cerrado amapaense https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1048205/1/CPAFAP2016COT142ProdutividadeSojav31.pdf | Embrapa Amapá (2014) – Avaliação de cultivares de soja no Cerrado do Amapá https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/995935/1/CPAFAP2014CT99CultivaresSoja.pdf'),
+(5, '355 km', 'Da BR-156 sem asfalto', 'A rodovia tem 796 km no Amapá; 441 km são asfaltados (DNIT, janeiro de 2026).', 'Infra S.A./ONTL (2026) – Panorama Logístico do Estado do Amapá https://ontl.infrasa.gov.br/wp-content/uploads/2026/04/Panorama-Logistico-Estado-AP_Rev01-1.pdf'),
+(6, '199 km', 'Da BR-210 sem asfalto', 'De 226 km implantados, só 27 km são asfaltados.', 'Infra S.A./ONTL (2026) – Panorama Logístico do Estado do Amapá https://ontl.infrasa.gov.br/wp-content/uploads/2026/04/Panorama-Logistico-Estado-AP_Rev01-1.pdf'),
+(7, '3,8 milhões de t', 'Cargas no complexo portuário de Santana em 2025', 'Recorde. Dois terços das cargas são de embarque.', 'Infra S.A./ONTL (2026) – Panorama Logístico do Estado do Amapá https://ontl.infrasa.gov.br/wp-content/uploads/2026/04/Panorama-Logistico-Estado-AP_Rev01-1.pdf'),
+(8, '720 km', 'De hidrovia entre Belém e Santana', 'O abastecimento e boa parte das cargas chegam e saem pelos rios.', 'Infra S.A./ONTL (2026) – Panorama Logístico do Estado do Amapá https://ontl.infrasa.gov.br/wp-content/uploads/2026/04/Panorama-Logistico-Estado-AP_Rev01-1.pdf');
+
+CREATE TABLE solo_desafios (desafio_id INT PRIMARY KEY, setor VARCHAR(40), desafio VARCHAR(120) NOT NULL, explicacao VARCHAR(600), fontes VARCHAR(1200)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT INTO solo_desafios (desafio_id, setor, desafio, explicacao, fontes) VALUES
+(1, 'Agricultura', 'Acidez e alumínio tóxico', 'O pH baixo e o excesso de alumínio trocável prejudicam as raízes. Antes de plantar é preciso fazer calagem, o que encarece a abertura de cada área.', 'Melém Júnior et al. (2008) – Fertilidade de solos do Amapá, Semina: Ciências Agrárias https://www.redalyc.org/pdf/4457/445744089003.pdf | Embrapa Amapá (2015) – Cultivares de soja e correção do solo https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1021678/1/CPAFAP2015CIRTEC40CultivaresdeSojaV3.pdf'),
+(2, 'Agricultura', 'Pouco fósforo e poucos nutrientes', 'O fósforo disponível é baixo, e a soma e a saturação por bases também. Sem adubação de correção, a produtividade cai.', 'Melém Júnior et al. (2008) – Fertilidade de solos do Amapá, Semina: Ciências Agrárias https://www.redalyc.org/pdf/4457/445744089003.pdf | Melém Júnior et al. (2006) – Caracterização da fertilidade dos solos do Amapá, Embrapa https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/350765/1/AP2006caracterizacaofertilidadesolosamapa.pdf'),
+(3, 'Agricultura', 'Solos arenosos ou encharcados', 'A camada de cima costuma ser franco-arenosa, que tende a reter pouca água e poucos nutrientes. Nas várzeas, os Gleissolos são férteis, mas ficam sujeitos a alagamento.', 'Embrapa Amapá (2018) – atributos químicos e óxidos de ferro dos solos https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1102592/1/CPAFAP2018Quantificacaodeoxidosdeferroatributosquimicos.pdf | Falesi (1986) – Estado atual de conhecimento de solos da Amazônia, Embrapa https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/394709/1/CPATUDoc36v1P168.pdf'),
+(4, 'Agronegócio', 'Fronteira agrícola recente', 'A produção de grãos era quase inexistente até 2010. Em 2014 ainda não havia dados oficiais do IBGE ou da Conab sobre a soja no estado.', 'Embrapa Amapá (2016) – Produtividade da soja no Cerrado amapaense https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1048205/1/CPAFAP2016COT142ProdutividadeSojav31.pdf | Embrapa Amapá (2014) – Avaliação de cultivares de soja no Cerrado do Amapá https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/995935/1/CPAFAP2014CT99CultivaresSoja.pdf'),
+(5, 'Agronegócio e indústria', 'Terra com uso restrito e regularização lenta', '72% do território está em áreas protegidas. Parte das terras só passou da União para o Estado recentemente, e a regularização fundiária é apontada como obstáculo à produção de grãos.', 'Embrapa Amapá (2016) – Floresta Estadual do Amapá https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1050858/1/CPAFAP2016FlorestaEstadualAmapa.pdf | Chelala (2022) – Os obstáculos para a produção de grãos na Amazônia: o caso do Amapá, Revista de Economia e Sociologia Rural https://ageconsearch.umn.edu/record/340987/files/Claudia%20Chelala.pdf'),
+(6, 'Indústria', 'Economia concentrada em serviços', 'A estrutura produtiva depende fortemente do setor de serviços, concentrado no eixo Macapá–Santana. O Amapá também depende de outros estados para o combustível.', 'Infra S.A./ONTL (2026) – Panorama Logístico do Estado do Amapá https://ontl.infrasa.gov.br/wp-content/uploads/2026/04/Panorama-Logistico-Estado-AP_Rev01-1.pdf'),
+(7, 'Escoamento', 'Sem estrada pavimentada para o resto do país', 'O Amapá é o único estado sem ligação rodoviária totalmente pavimentada com a malha nacional. As cargas dependem dos rios, por barco e balsa.', 'Infra S.A./ONTL (2026) – Panorama Logístico do Estado do Amapá https://ontl.infrasa.gov.br/wp-content/uploads/2026/04/Panorama-Logistico-Estado-AP_Rev01-1.pdf'),
+(8, 'Escoamento', 'Estradas de terra', 'Os trechos sem asfalto da BR-156 e da BR-210 estão entre os principais entraves ao escoamento da produção.', 'Infra S.A./ONTL (2026) – Panorama Logístico do Estado do Amapá https://ontl.infrasa.gov.br/wp-content/uploads/2026/04/Panorama-Logistico-Estado-AP_Rev01-1.pdf | Repositório do IFAP – infraestrutura logística e comércio exterior do Amapá https://repositorio.ifap.edu.br/bitstreams/2b708d28-b9bb-4d7f-9b6d-fca4b0f23163/download'),
+(9, 'Escoamento', 'Porto e aeroporto com capacidade limitada', 'Estudos apontam a capacidade limitada do Porto de Santana e a estrutura de cargas restrita do Aeroporto de Macapá como entraves ao comércio exterior.', 'Repositório do IFAP – infraestrutura logística e comércio exterior do Amapá https://repositorio.ifap.edu.br/bitstreams/2b708d28-b9bb-4d7f-9b6d-fca4b0f23163/download'),
+(10, 'Escoamento', 'Grãos de outros estados passam pelo Amapá', 'Parte da soja e do milho exportados por Santana vem do Centro-Oeste pelos rios, no chamado Arco Norte.', 'Almeida, Lima e Silva (2025) – Sistema rodoviário e circuito produtivo de grãos no Amapá, Enanpege https://www.editorarealize.com.br/editora/anais/enanpege/2025/TRABALHO_COMPLETO_EV223_ID2172_TB691_20102025225827.pdf | Infra S.A./ONTL (2026) – Panorama Logístico do Estado do Amapá https://ontl.infrasa.gov.br/wp-content/uploads/2026/04/Panorama-Logistico-Estado-AP_Rev01-1.pdf');
+
+CREATE TABLE porto_santana_cargas (carga_id INT PRIMARY KEY, carga VARCHAR(80) NOT NULL, percentual_2025 INT) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT INTO porto_santana_cargas (carga_id, carga, percentual_2025) VALUES
+(1, 'Soja', 31),
+(2, 'Madeira', 28),
+(3, 'Milho', 26),
+(4, 'Resíduos da extração do óleo de soja', 8),
+(5, 'Manganês', 6);
+
+CREATE TABLE rodovias_federais (rodovia VARCHAR(10) PRIMARY KEY, km_pavimentados INT, km_sem_asfalto INT, km_total INT) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT INTO rodovias_federais (rodovia, km_pavimentados, km_sem_asfalto, km_total) VALUES
+('BR-156', 441, 355, 796),
+('BR-210', 27, 199, 226);
+
+CREATE TABLE soja_producao (safra VARCHAR(10) PRIMARY KEY, producao_mil_t DECIMAL(6,1)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT INTO soja_producao (safra, producao_mil_t) VALUES
+('2021/22', 17.2),
+('2022/23', 19.7),
+('2023/24', 20.2),
+('2024/25', 26.2),
+('2025/26', 31.8);
+
+CREATE TABLE fertilidade_municipios (municipio_id INT PRIMARY KEY, municipio VARCHAR(60) NOT NULL, grupo_fertilidade VARCHAR(80)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT INTO fertilidade_municipios (municipio_id, municipio, grupo_fertilidade) VALUES
+(1, 'Cutias', 'Menos favorável (grupo 1)'),
+(2, 'Mazagão', 'Menos favorável (grupo 1)'),
+(3, 'Calçoene', 'Intermediário'),
+(4, 'Pracuúba', 'Intermediário'),
+(5, 'Tartarugalzinho', 'Intermediário'),
+(6, 'Itaubal', 'Intermediário'),
+(7, 'Porto Grande', 'Intermediário'),
+(8, 'Macapá (capital)', 'Mais favorável, ainda precisa de correção (grupos 3 e 4)'),
+(9, 'Santana', 'Mais favorável, ainda precisa de correção (grupos 3 e 4)'),
+(10, 'Laranjal do Jari', 'Mais favorável, ainda precisa de correção (grupos 3 e 4)'),
+(11, 'Pedra Branca do Amapari', 'Mais favorável, ainda precisa de correção (grupos 3 e 4)'),
+(12, 'Serra do Navio', 'Mais favorável, ainda precisa de correção (grupos 3 e 4)'),
+(13, 'Amapá', 'Mais favorável, ainda precisa de correção (grupos 3 e 4)'),
+(14, 'Ferreira Gomes', 'Mais favorável, ainda precisa de correção (grupos 3 e 4)'),
+(15, 'Oiapoque', 'Mais favorável, ainda precisa de correção (grupos 3 e 4)'),
+(16, 'Vitória do Jari', 'Mais favorável, ainda precisa de correção (grupos 3 e 4)');
+
+CREATE TABLE ensino_indicadores (indicador_id INT PRIMARY KEY, instituicao VARCHAR(80) NOT NULL, indicador VARCHAR(300), valor INT, valor_texto VARCHAR(40), ano VARCHAR(10), fonte VARCHAR(200), link VARCHAR(400)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT INTO ensino_indicadores (indicador_id, instituicao, indicador, valor, valor_texto, ano, fonte, link) VALUES
+(1, 'Unifap – Universidade Federal do Amapá', 'Matrículas na graduação', 10894, '10.894', '2024', 'Censo da Educação Superior 2024 (Inep), em aluno.com.br – Unifap', 'https://aluno.com.br/universidades/universidade-federal-do-amapa'),
+(2, 'Unifap – Universidade Federal do Amapá', 'Professores efetivos', 666, '666', '2025', 'Unifap – Progep em números (dados de 2025)', 'https://www2.unifap.br/drh/progep-em-numeros/'),
+(3, 'Unifap – Universidade Federal do Amapá', 'Professores substitutos', 61, '61', '2025', 'Unifap – Progep em números (dados de 2025)', 'https://www2.unifap.br/drh/progep-em-numeros/'),
+(4, 'Unifap – Universidade Federal do Amapá', 'Docentes doutores (63% dos 640 docentes contados no Censo)', 401, '401', '2024', 'Censo da Educação Superior 2024 (Inep), em aluno.com.br – Unifap', 'https://aluno.com.br/universidades/universidade-federal-do-amapa'),
+(5, 'Unifap – Universidade Federal do Amapá', 'Docentes mestres (de 660 docentes; 360 eram doutores)', 224, '224', 'c. 2023', 'Unifap – Programa de Pós-Graduação em Direito, apresentação', 'https://www2.unifap.br/ppgd/o-programa/'),
+(6, 'Unifap – Universidade Federal do Amapá', 'Técnicos-administrativos', 497, '497', '2025', 'Unifap – Progep em números (dados de 2025)', 'https://www2.unifap.br/drh/progep-em-numeros/'),
+(7, 'Unifap – Universidade Federal do Amapá', 'Programas de pós-graduação stricto sensu: 25 mestrados e 9 doutorados', 29, '29', '2026', 'Unifap (29/05/2026) – Política de pós-graduação stricto sensu', 'https://www.unifap.br/pos-graduacao-contribua-com-a-construcao-da-politica-de-pos-graduacao-da-unifap/'),
+(8, 'UFFN – Universidade Federal da Fronteira Norte', 'Estudantes herdados do Campus Oiapoque', 1200, '≈ 1.200', '2026', 'PIM Amazônia (09/2026) – Campus Oiapoque tem cerca de 1,2 mil estudantes', 'https://pimamazonia.balponte.com.br/lei-universidade-fronteira-norte-amapa/'),
+(9, 'UFFN – Universidade Federal da Fronteira Norte', 'Cursos de graduação: Direito, Enfermagem, Ciências Biológicas, História, Pedagogia, Letras, Geografia e Licenciatura Intercultural Indígena', 8, '8', '2026', 'PIM Amazônia (09/2026) – Campus Oiapoque tem cerca de 1,2 mil estudantes', 'https://pimamazonia.balponte.com.br/lei-universidade-fronteira-norte-amapa/'),
+(10, 'UFFN – Universidade Federal da Fronteira Norte', 'Investimento previsto por ano em 2027 e 2028', NULL, 'R$ 20 milhões', '2026', 'Agência Senado (25/09/2026) – Lei cria a UFFN', 'https://www12.senado.leg.br/noticias/materias/2026/09/25/lei-cria-a-universidade-federal-da-fronteira-do-norte'),
+(11, 'UFFN – Universidade Federal da Fronteira Norte', 'Professores e técnicos: a lei transfere os cargos do campus; o número ainda não foi publicado', NULL, 'Herdados', '2026', 'Lei nº 15.520, de 24 de setembro de 2026 (Planalto)', 'https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15520.htm'),
+(12, 'Ueap – Universidade do Estado do Amapá', 'Matrículas na graduação', 2793, '2.793', '2024', 'Censo da Educação Superior 2024 (Inep), em aluno.com.br – Ueap', 'https://aluno.com.br/universidades/universidade-do-estado-do-amapa'),
+(13, 'Ueap – Universidade do Estado do Amapá', 'Estudantes de graduação e pós-graduação', 3500, '≈ 3.500', '2025', 'SDB News (06/2025) – Ueap celebra 19 anos', 'https://sdbnews.com.br/ueap-celebra-19-anos-de-historia-com-reestruturacao-na-carreira-de-servidores/'),
+(14, 'Ueap – Universidade do Estado do Amapá', 'Professores, com os nomeados em 2026', 214, '214', '2026', 'Difusora Macapá (06/2026) – Nomeação de 23 concursados amplia quadro da Ueap', 'https://www.difusoramacapa.com.br/post/nomea%C3%A7%C3%A3o-de-23-concursados-amplia-quadro-da-ueap-e-refor%C3%A7a-pol%C3%ADtica-de-convoca%C3%A7%C3%A3o-no-amap%C3%A1'),
+(15, 'Ueap – Universidade do Estado do Amapá', 'Docentes doutores (51% dos 261 docentes contados no Censo)', 134, '134', '2024', 'Censo da Educação Superior 2024 (Inep), em aluno.com.br – Ueap', 'https://aluno.com.br/universidades/universidade-do-estado-do-amapa'),
+(16, 'Ueap – Universidade do Estado do Amapá', 'Técnicos-administrativos', 240, 'Mais de 240', '2025', 'SDB News (06/2025) – Ueap celebra 19 anos', 'https://sdbnews.com.br/ueap-celebra-19-anos-de-historia-com-reestruturacao-na-carreira-de-servidores/'),
+(17, 'Ueap – Universidade do Estado do Amapá', 'Cursos de graduação; o primeiro mestrado próprio (Recursos Naturais Amazônicos) começou em 2025', 15, '15', '2025', 'Diário do Amapá (06/2025) – Ueap: novo mestrado e 15 cursos de graduação', 'https://www.diariodoamapa.com.br/cadernos/cidades/com-19-anos-de-historia-ueap-comemora-avanco-no-ensino-superior-com-novo-curso-de-mestrado-e-intercambio-inedito/'),
+(18, 'Ifap – Instituto Federal do Amapá', 'Estudantes de todos os níveis (técnico, graduação e pós)', 7500, '≈ 7.500', '2026', 'Jornal de Brasília (01/2026), com dados do MEC – Campus Fluvial do Ifap', 'https://jornaldebrasilia.com.br/noticias/economia/governo-autoriza-r-22-milhoes-para-primeiro-campus-fluvial-do-ifap-no-amapa/'),
+(19, 'Ifap – Instituto Federal do Amapá', 'Matrículas na graduação', 1816, '1.816', '2024', 'Censo da Educação Superior 2024 (Inep), em aluno.com.br – Ifap', 'https://aluno.com.br/universidades/instituto-federal-de-educacao-ciencia-e-tecnologia-do-amapa'),
+(20, 'Ifap – Instituto Federal do Amapá', 'Professores', 354, '354', '2026', 'Jornal de Brasília (01/2026), com dados do MEC – Campus Fluvial do Ifap', 'https://jornaldebrasilia.com.br/noticias/economia/governo-autoriza-r-22-milhoes-para-primeiro-campus-fluvial-do-ifap-no-amapa/'),
+(21, 'Ifap – Instituto Federal do Amapá', 'Docentes doutores no ensino superior (27% dos 222 docentes contados no Censo)', 60, '60', '2024', 'Censo da Educação Superior 2024 (Inep), em aluno.com.br – Ifap', 'https://aluno.com.br/universidades/instituto-federal-de-educacao-ciencia-e-tecnologia-do-amapa'),
+(22, 'Ifap – Instituto Federal do Amapá', 'Técnicos-administrativos', 338, '338', '2026', 'Jornal de Brasília (01/2026), com dados do MEC – Campus Fluvial do Ifap', 'https://jornaldebrasilia.com.br/noticias/economia/governo-autoriza-r-22-milhoes-para-primeiro-campus-fluvial-do-ifap-no-amapa/'),
+(23, 'Ifap – Instituto Federal do Amapá', 'Cursos oferecidos, com 2,9 mil vagas por ano', 107, '107', '2026', 'Jornal de Brasília (01/2026), com dados do MEC – Campus Fluvial do Ifap', 'https://jornaldebrasilia.com.br/noticias/economia/governo-autoriza-r-22-milhoes-para-primeiro-campus-fluvial-do-ifap-no-amapa/');
+
+CREATE TABLE ensino_censo2024 (instituicao VARCHAR(40) PRIMARY KEY, matriculas_graduacao INT, docentes INT, docentes_doutores INT, percentual_doutores DECIMAL(5,1)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT INTO ensino_censo2024 (instituicao, matriculas_graduacao, docentes, docentes_doutores, percentual_doutores) VALUES
+('Unifap', 10894, 640, 401, 62.7),
+('Ueap', 2793, 261, 134, 51.3),
+('Ifap (só ensino superior)', 1816, 222, 60, 27);
 
 -- Exemplo: obras por área
 -- SELECT a.area_nome, COUNT(*) FROM obras o JOIN areas a USING(area_cod) GROUP BY a.area_nome;

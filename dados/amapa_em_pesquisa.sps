@@ -1,6 +1,6 @@
 * Amapá em Pesquisa: sintaxe SPSS para importar os arquivos CSV.
 * Criação do site: Luana Darby Nayrra da Silva Barbosa, professora e pesquisadora da Unifap.
-* Gerado em 2026-12-23. Troque o caminho abaixo pela pasta onde salvou os .csv.
+* Gerado em 2026-12-27. Troque o caminho abaixo pela pasta onde salvou os .csv.
 SET UNICODE=ON.
 FILE HANDLE dados /NAME='C:\amapa_em_pesquisa'.
 
@@ -122,7 +122,7 @@ VARIABLE LABELS ligacao_id 'Identificador' /origem 'Sigla da pessoa de origem' /
 EXECUTE.
 
 GET DATA /TYPE=TXT /FILE='dados/temas_pesquisados.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
-  /VARIABLES=tema_id A8 grupo A39 tema A41 trabalhos F8.0 termo_busca A58.
+  /VARIABLES=tema_id A8 grupo A39 tema A46 trabalhos F8.0 termo_busca A55.
 DATASET NAME temas_pesquisados.
 VARIABLE LABELS tema_id 'Identificador do tema no OpenAlex' /grupo 'Agrupamento' /tema 'Tema' /trabalhos 'Trabalhos com Amapá no título ou resumo (2000–2026)' /termo_busca 'Termo de busca sugerido'.
 EXECUTE.
@@ -149,6 +149,60 @@ GET DATA /TYPE=TXT /FILE='dados/populacao_censos.csv' /ENCODING='UTF8' /DELCASE=
   /VARIABLES=ano F8.0 populacao F8.0 tipo A12.
 DATASET NAME populacao_censos.
 VARIABLE LABELS ano 'Ano' /populacao 'População residente' /tipo 'Censo ou estimativa do IBGE'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/agrupamentos_pesquisa.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=grupo_id A8 grupo A39 temas F8.0 trabalhos F8.0 percentual_do_total F10.5.
+DATASET NAME agrupamentos_pesquisa.
+VARIABLE LABELS grupo_id 'Código do agrupamento' /grupo 'Agrupamento' /temas 'Número de temas' /trabalhos 'Trabalhos (tema principal, 2000–2026)' /percentual_do_total 'Percentual dos 8.700 trabalhos'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/solo_fatos.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=fato_id F8.0 valor A21 descricao A50 detalhe A85 fontes A415.
+DATASET NAME solo_fatos.
+VARIABLE LABELS fato_id 'Código' /valor 'Valor' /descricao 'O que o número mostra' /detalhe 'Detalhe' /fontes 'Fontes e links'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/solo_desafios.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=desafio_id F8.0 setor A27 desafio A48 explicacao A198 fontes A388.
+DATASET NAME solo_desafios.
+VARIABLE LABELS desafio_id 'Código' /setor 'Setor afetado' /desafio 'Desafio' /explicacao 'Por que é um desafio' /fontes 'Fontes e links'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/porto_santana_cargas.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=carga_id F8.0 carga A42 percentual_2025 F8.0.
+DATASET NAME porto_santana_cargas.
+VARIABLE LABELS carga_id 'Código' /carga 'Carga' /percentual_2025 'Percentual da movimentação do porto de Santana em 2025'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/rodovias_federais.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=rodovia A8 km_pavimentados F8.0 km_sem_asfalto F8.0 km_total F8.0.
+DATASET NAME rodovias_federais.
+VARIABLE LABELS rodovia 'Rodovia' /km_pavimentados 'Quilômetros asfaltados' /km_sem_asfalto 'Quilômetros sem asfalto' /km_total 'Quilômetros implantados no Amapá'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/soja_producao.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=safra A9 producao_mil_t F10.5.
+DATASET NAME soja_producao.
+VARIABLE LABELS safra 'Safra' /producao_mil_t 'Produção de soja no Amapá (mil toneladas)'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/fertilidade_municipios.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=municipio_id F8.0 municipio A25 grupo_fertilidade A61.
+DATASET NAME fertilidade_municipios.
+VARIABLE LABELS municipio_id 'Código' /municipio 'Município' /grupo_fertilidade 'Grupo de fertilidade do solo (Melém Júnior et al., 2008)'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/ensino_indicadores.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=indicador_id F8.0 instituicao A50 indicador A147 valor F8.0 valor_texto A16 ano A9 fonte A83 link A166.
+DATASET NAME ensino_indicadores.
+VARIABLE LABELS indicador_id 'Código' /instituicao 'Instituição' /indicador 'Indicador' /valor 'Valor (número; vazio quando não é numérico)' /valor_texto 'Valor como aparece na fonte' /ano 'Ano do dado' /fonte 'Fonte' /link 'Link da fonte'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/ensino_censo2024.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=instituicao A28 matriculas_graduacao F8.0 docentes F8.0 docentes_doutores F8.0 percentual_doutores F10.5.
+DATASET NAME ensino_censo2024.
+VARIABLE LABELS instituicao 'Instituição' /matriculas_graduacao 'Matrículas na graduação' /docentes 'Docentes' /docentes_doutores 'Docentes doutores' /percentual_doutores 'Percentual de doutores'.
 EXECUTE.
 
 * Exemplo: frequência de obras por área.
