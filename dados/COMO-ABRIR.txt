@@ -1,0 +1,21 @@
+COMO ABRIR OS DADOS DO AMAPÁ EM PESQUISA
+Gerado em 2026-12-27. Criação do site: Luana Darby Nayrra da Silva Barbosa, professora e pesquisadora da Universidade Federal do Amapá (Unifap).
+
+Todos os arquivos .csv usam vírgula como separador, aspas duplas nos textos e codificação UTF-8. A primeira linha tem os nomes das variáveis.
+
+IBM SPSS Statistics: ponha os .csv e o arquivo .sps na mesma pasta. Abra o .sps, troque o caminho na linha CD pela sua pasta e escolha Executar > Tudo.
+GNU PSPP (gratuito): use o arquivo _pspp.sps do mesmo jeito. Também dá para abrir um .csv em Arquivo > Importar dados.
+Jamovi (gratuito): Menu (três linhas) > Abrir > Procurar e escolha o .csv. O Jamovi reconhece os nomes das variáveis; confira em Dados > Configurar se cada coluna está como nominal ou contínua.
+JASP (gratuito): Abrir > Computador > Procurar e escolha o .csv. Os rótulos longos de cada variável estão no LEIA-ME e no script R.
+R e RStudio: rode o arquivo .R. Ele lê todos os .csv e guarda os rótulos.
+Stata: rode o arquivo .do. Ele importa os .csv, põe rótulos e salva arquivos .dta.
+Python: rode o arquivo .py (precisa do pandas: pip install pandas).
+MySQL e MariaDB: mysql -u usuario -p < amapa_em_pesquisa.sql (ou importe no MySQL Workbench, HeidiSQL ou phpMyAdmin).
+PostgreSQL: crie o banco (CREATE DATABASE amapa_em_pesquisa;) e rode psql -d amapa_em_pesquisa -f amapa_em_pesquisa_postgresql.sql (ou use o pgAdmin).
+SQLite: sqlite3 amapa.db < amapa_em_pesquisa_sqlite.sql, ou no DB Browser for SQLite: Arquivo > Importar > Banco de dados de arquivo SQL.
+Excel: Dados > De texto/CSV, escolha o arquivo e a origem 65001: Unicode (UTF-8), com delimitador vírgula.
+LibreOffice Calc: abra o .csv e marque Conjunto de caracteres Unicode (UTF-8) e Separado por vírgula.
+Google Planilhas: Arquivo > Importar > Fazer upload e escolha o .csv.
+Gephi e VOSviewer: use conexoes.csv (rede de obras) ou rede_politica_ligacoes.csv com rede_politica_pessoas.csv (rede política).
+
+Cada linha traz a fonte original. Confira na fonte antes de citar.

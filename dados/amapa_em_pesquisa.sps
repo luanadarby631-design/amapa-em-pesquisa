@@ -104,9 +104,9 @@ VARIABLE LABELS municipio_id 'Identificador' /municipio 'Município' /ano_criaca
 EXECUTE.
 
 GET DATA /TYPE=TXT /FILE='dados/municipios_decadas.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
-  /VARIABLES=decada F8.0 n_municipios F8.0 titulo A34 municipios A209 criados_na_decada A101 fatos A424 fontes A226.
+  /VARIABLES=decada F8.0 periodo A28 n_municipios F8.0 titulo A34 municipios A209 criados_na_decada A101 fatos A424 fontes A226.
 DATASET NAME municipios_decadas.
-VARIABLE LABELS decada 'Década (ano inicial)' /n_municipios 'Número de municípios' /titulo 'Resumo da década' /municipios 'Municípios existentes (vazio = igual à década anterior)' /criados_na_decada 'Municípios criados na década' /fatos 'Fatos da década' /fontes 'Links das fontes'.
+VARIABLE LABELS decada 'Ano inicial do período' /periodo 'Período' /n_municipios 'Número de municípios (vilas e cidades com câmara)' /titulo 'Resumo da década' /municipios 'Municípios existentes (vazio = igual à década anterior)' /criados_na_decada 'Municípios criados na década' /fatos 'Fatos da década' /fontes 'Links das fontes'.
 EXECUTE.
 
 GET DATA /TYPE=TXT /FILE='dados/rede_politica_pessoas.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
@@ -203,6 +203,18 @@ GET DATA /TYPE=TXT /FILE='dados/ensino_censo2024.csv' /ENCODING='UTF8' /DELCASE=
   /VARIABLES=instituicao A28 matriculas_graduacao F8.0 docentes F8.0 docentes_doutores F8.0 percentual_doutores F10.5.
 DATASET NAME ensino_censo2024.
 VARIABLE LABELS instituicao 'Instituição' /matriculas_graduacao 'Matrículas na graduação' /docentes 'Docentes' /docentes_doutores 'Docentes doutores' /percentual_doutores 'Percentual de doutores'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/servidores_resumo.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=ano F8.0 efetivos F8.0 contratados F8.0 somente_comissionados F8.0 estagiarios F8.0 total F8.0 total_direta F8.0 total_indireta F8.0.
+DATASET NAME servidores_resumo.
+VARIABLE LABELS ano 'Ano' /efetivos 'Efetivos (estatutários)' /contratados 'Contratados (sem vínculo permanente e CLT)' /somente_comissionados 'Somente comissionados' /estagiarios 'Estagiários' /total 'Total do Executivo estadual' /total_direta 'Total na administração direta' /total_indireta 'Total na administração indireta'.
+EXECUTE.
+
+GET DATA /TYPE=TXT /FILE='dados/servidores_vinculos.csv' /ENCODING='UTF8' /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"' /ARRANGEMENT=DELIMITED /FIRSTCASE=2
+  /VARIABLES=registro_id F8.0 ano F8.0 administracao A10 vinculo A25 pessoas F8.0.
+DATASET NAME servidores_vinculos.
+VARIABLE LABELS registro_id 'Código' /ano 'Ano' /administracao 'Administração (direta ou indireta)' /vinculo 'Tipo de vínculo (IBGE)' /pessoas 'Pessoas'.
 EXECUTE.
 
 * Exemplo: frequência de obras por área.

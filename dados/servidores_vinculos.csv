@@ -1,0 +1,101 @@
+registro_id,ano,administracao,vinculo,pessoas
+1,2012,Direta,Estatutários,21585
+2,2012,Direta,Celetistas (CLT),0
+3,2012,Direta,Somente comissionados,1432
+4,2012,Direta,Estagiários,0
+5,2012,Direta,Sem vínculo permanente,3350
+6,2012,Indireta,Estatutários,178
+7,2012,Indireta,Celetistas (CLT),560
+8,2012,Indireta,Somente comissionados,320
+9,2012,Indireta,Estagiários,0
+10,2012,Indireta,Sem vínculo permanente,1032
+11,2013,Direta,Estatutários,21553
+12,2013,Direta,Celetistas (CLT),0
+13,2013,Direta,Somente comissionados,4379
+14,2013,Direta,Estagiários,0
+15,2013,Direta,Sem vínculo permanente,2740
+16,2013,Indireta,Estatutários,763
+17,2013,Indireta,Celetistas (CLT),0
+18,2013,Indireta,Somente comissionados,875
+19,2013,Indireta,Estagiários,0
+20,2013,Indireta,Sem vínculo permanente,484
+21,2014,Direta,Estatutários,22474
+22,2014,Direta,Celetistas (CLT),0
+23,2014,Direta,Somente comissionados,3560
+24,2014,Direta,Estagiários,153
+25,2014,Direta,Sem vínculo permanente,0
+26,2014,Indireta,Estatutários,0
+27,2014,Indireta,Celetistas (CLT),0
+28,2014,Indireta,Somente comissionados,950
+29,2014,Indireta,Estagiários,33
+30,2014,Indireta,Sem vínculo permanente,1852
+31,2017,Direta,Estatutários,19046
+32,2017,Direta,Celetistas (CLT),1833
+33,2017,Direta,Somente comissionados,1214
+34,2017,Direta,Estagiários,0
+35,2017,Direta,Sem vínculo permanente,263
+36,2017,Indireta,Estatutários,6386
+37,2017,Indireta,Celetistas (CLT),616
+38,2017,Indireta,Somente comissionados,765
+39,2017,Indireta,Estagiários,0
+40,2017,Indireta,Sem vínculo permanente,24
+41,2018,Direta,Estatutários,19108
+42,2018,Direta,Celetistas (CLT),168
+43,2018,Direta,Somente comissionados,1206
+44,2018,Direta,Estagiários,0
+45,2018,Direta,Sem vínculo permanente,2424
+46,2018,Indireta,Estatutários,6424
+47,2018,Indireta,Celetistas (CLT),568
+48,2018,Indireta,Somente comissionados,801
+49,2018,Indireta,Estagiários,0
+50,2018,Indireta,Sem vínculo permanente,22
+51,2019,Direta,Estatutários,17576
+52,2019,Direta,Celetistas (CLT),0
+53,2019,Direta,Somente comissionados,1689
+54,2019,Direta,Estagiários,0
+55,2019,Direta,Sem vínculo permanente,3463
+56,2019,Indireta,Estatutários,1961
+57,2019,Indireta,Celetistas (CLT),0
+58,2019,Indireta,Somente comissionados,516
+59,2019,Indireta,Estagiários,0
+60,2019,Indireta,Sem vínculo permanente,495
+61,2020,Direta,Estatutários,22371
+62,2020,Direta,Celetistas (CLT),0
+63,2020,Direta,Somente comissionados,1854
+64,2020,Direta,Estagiários,0
+65,2020,Direta,Sem vínculo permanente,3815
+66,2020,Indireta,Estatutários,2164
+67,2020,Indireta,Celetistas (CLT),0
+68,2020,Indireta,Somente comissionados,568
+69,2020,Indireta,Estagiários,0
+70,2020,Indireta,Sem vínculo permanente,541
+71,2021,Direta,Estatutários,22386
+72,2021,Direta,Celetistas (CLT),0
+73,2021,Direta,Somente comissionados,1846
+74,2021,Direta,Estagiários,0
+75,2021,Direta,Sem vínculo permanente,3766
+76,2021,Indireta,Estatutários,2168
+77,2021,Indireta,Celetistas (CLT),0
+78,2021,Indireta,Somente comissionados,555
+79,2021,Indireta,Estagiários,0
+80,2021,Indireta,Sem vínculo permanente,482
+81,2023,Direta,Estatutários,22039
+82,2023,Direta,Celetistas (CLT),0
+83,2023,Direta,Somente comissionados,2790
+84,2023,Direta,Estagiários,0
+85,2023,Direta,Sem vínculo permanente,7473
+86,2023,Indireta,Estatutários,1098
+87,2023,Indireta,Celetistas (CLT),0
+88,2023,Indireta,Somente comissionados,278
+89,2023,Indireta,Estagiários,0
+90,2023,Indireta,Sem vínculo permanente,294
+91,2024,Direta,Estatutários,23307
+92,2024,Direta,Celetistas (CLT),0
+93,2024,Direta,Somente comissionados,2932
+94,2024,Direta,Estagiários,0
+95,2024,Direta,Sem vínculo permanente,8021
+96,2024,Indireta,Estatutários,1003
+97,2024,Indireta,Celetistas (CLT),0
+98,2024,Indireta,Somente comissionados,204
+99,2024,Indireta,Estagiários,0
+100,2024,Indireta,Sem vínculo permanente,216

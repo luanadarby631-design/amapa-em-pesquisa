@@ -57,7 +57,7 @@ amapa$municipios <- ler("municipios")
 attr(amapa$municipios, "rotulos") <- c(municipio_id = "Identificador", municipio = "Município", ano_criacao = "Ano de criação", ato_criacao = "Ato legal de criação", desmembrado_de = "Município de origem", ano_instalacao = "Ano de instalação")
 
 amapa$municipios_decadas <- ler("municipios_decadas")
-attr(amapa$municipios_decadas, "rotulos") <- c(decada = "Década (ano inicial)", n_municipios = "Número de municípios", titulo = "Resumo da década", municipios = "Municípios existentes (vazio = igual à década anterior)", criados_na_decada = "Municípios criados na década", fatos = "Fatos da década", fontes = "Links das fontes")
+attr(amapa$municipios_decadas, "rotulos") <- c(decada = "Ano inicial do período", periodo = "Período", n_municipios = "Número de municípios (vilas e cidades com câmara)", titulo = "Resumo da década", municipios = "Municípios existentes (vazio = igual à década anterior)", criados_na_decada = "Municípios criados na década", fatos = "Fatos da década", fontes = "Links das fontes")
 
 amapa$rede_politica_pessoas <- ler("rede_politica_pessoas")
 attr(amapa$rede_politica_pessoas, "rotulos") <- c(pessoa_id = "Identificador", sigla = "Sigla usada nas ligações", nome = "Nome público", nome_completo = "Nome completo", familia = "Família política", parente_sem_cargo = "Parente sem cargo que liga famílias (1 = sim)", cargos = "Cargos e candidaturas", atividade_empresarial_noticiada = "Atividade empresarial noticiada", fontes = "Links das fontes")
@@ -106,6 +106,12 @@ attr(amapa$ensino_indicadores, "rotulos") <- c(indicador_id = "Código", institu
 
 amapa$ensino_censo2024 <- ler("ensino_censo2024")
 attr(amapa$ensino_censo2024, "rotulos") <- c(instituicao = "Instituição", matriculas_graduacao = "Matrículas na graduação", docentes = "Docentes", docentes_doutores = "Docentes doutores", percentual_doutores = "Percentual de doutores")
+
+amapa$servidores_resumo <- ler("servidores_resumo")
+attr(amapa$servidores_resumo, "rotulos") <- c(ano = "Ano", efetivos = "Efetivos (estatutários)", contratados = "Contratados (sem vínculo permanente e CLT)", somente_comissionados = "Somente comissionados", estagiarios = "Estagiários", total = "Total do Executivo estadual", total_direta = "Total na administração direta", total_indireta = "Total na administração indireta")
+
+amapa$servidores_vinculos <- ler("servidores_vinculos")
+attr(amapa$servidores_vinculos, "rotulos") <- c(registro_id = "Código", ano = "Ano", administracao = "Administração (direta ou indireta)", vinculo = "Tipo de vínculo (IBGE)", pessoas = "Pessoas")
 
 # Exemplos
 table(amapa$obras$area)
