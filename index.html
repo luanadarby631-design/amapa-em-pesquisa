@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-title" content="Amapá Pesquisa">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="application-name" content="Amapá em Pesquisa">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-EkRFxUArGITmbzOiJ7B0VXYtT8rB5whZHDiN5KBsgUA=' https://unpkg.com https://vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/ https://*.vlibras.gov.br 'wasm-unsafe-eval' 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com https://vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/ https://*.vlibras.gov.br; font-src https://fonts.gstatic.com https://vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/ https://*.vlibras.gov.br; img-src 'self' data: blob: https://*.tile.openstreetmap.org https://server.arcgisonline.com https://upload.wikimedia.org https://commons.wikimedia.org https://gallica.bnf.fr https://vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/ https://*.vlibras.gov.br https://*.goatcounter.com; connect-src 'self' https://commons.wikimedia.org https://pt.wikipedia.org https://vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/ https://*.vlibras.gov.br https://*.goatcounter.com; worker-src 'self' blob:; frame-src https://vlibras.gov.br https://*.vlibras.gov.br; media-src https://vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/ https://*.vlibras.gov.br blob:; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-HDKSBEhg4qZcsVtP8r5N1j6msxBtDOO2zez2dEIrLPQ=' https://unpkg.com https://vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/ https://*.vlibras.gov.br 'wasm-unsafe-eval' 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com https://vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/ https://*.vlibras.gov.br; font-src https://fonts.gstatic.com https://vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/ https://*.vlibras.gov.br; img-src 'self' data: blob: https://*.tile.openstreetmap.org https://server.arcgisonline.com https://upload.wikimedia.org https://commons.wikimedia.org https://gallica.bnf.fr https://vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/ https://*.vlibras.gov.br https://*.goatcounter.com; connect-src 'self' https://commons.wikimedia.org https://pt.wikipedia.org https://vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/ https://*.vlibras.gov.br https://*.goatcounter.com; worker-src 'self' blob:; frame-src https://vlibras.gov.br https://*.vlibras.gov.br; media-src https://vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/ https://*.vlibras.gov.br blob:; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Amapá em Pesquisa</title>
 <meta name="claude:search" content="Portal público de pesquisa sobre o Amapá com visual institucional nas cores da bandeira do Amapá, fotos reais, títulos com serifa: busca em bases do Brasil e do exterior em quatro idiomas, indicadores oficiais, mapas, galeria de imagens e acessibilidade com Libras.">
@@ -555,7 +555,7 @@ form.q button{background:#c42d1b;color:#fff;border:0;min-height:48px}
 </style>
 <div id="aqui" role="region" aria-labelledby="h-aqui">
 <h3 id="h-aqui">Resultados aqui no site</h3>
-<p class="small">Mostra, sem sair do site, trabalhos dos índices abertos OpenAlex e Crossref, que reúnem milhões de artigos, teses e livros de repositórios do mundo todo, além das obras desta página.</p>
+<p class="small">Mostra, sem sair do site, trabalhos de cinco bases ao mesmo tempo: OpenAlex e Crossref (artigos e livros do mundo todo), BDTD do Ibict (teses e dissertações brasileiras), DOAJ (revistas de acesso aberto) e Europe PMC (saúde), além das obras desta página.</p>
 <button type="button" id="btnAqui">Buscar aqui no site</button>
 <p id="raMsg" role="status" class="small"></p>
 <div id="raAtalhos" class="atls" aria-label="Buscar direto nas bases"></div>
@@ -819,6 +819,16 @@ header.hero:not(.comfoto) svg.art{transform:scale(1.04);transform-origin:center}
 <div id="cldec"></div>
 <p class="small" id="clfonte"></p>
 </div></section>
+<style id="v25">
+@media(max-width:1024px){
+ nav.top{position:static!important}
+ #bbar{position:sticky!important;top:0!important;bottom:auto!important;border-top:0!important;border-bottom:3px solid var(--am)!important;padding-bottom:0!important;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+ #bbar a,#bbar button{min-height:56px!important}
+ body{padding-bottom:0!important}
+ #toTop{bottom:16px!important}
+ section[id],header[id],nav[id]{scroll-margin-top:64px}
+}
+</style>
 <style id="v24">
 .acvctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0}.acvctl select{min-height:44px;font-size:1rem;max-width:100%}
 .acvl{margin:8px 0 0;padding-left:24px;display:grid;gap:10px}.acvl li{background:var(--card,#fff);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
@@ -2424,10 +2434,10 @@ async function resultados(t,ol,m,mais){
     items.forEach(x=>{const lk=String(x.link||'');if(!okUrl(lk)||RQ.vistos.has(lk))return;RQ.vistos.add(lk);
       ol.append(itemRes(lk,String(x.titulo||'').slice(0,300)||lk,[x.fonte?el('span',{class:'bd',text:String(x.fonte).slice(0,20)}):'',x.acesso_aberto===true?el('span',{class:'bd',text:'acesso aberto'}):''],[String(x.autores||'').slice(0,200),Number.isInteger(x.ano)?String(x.ano):'',String(x.revista||'').slice(0,150)].filter(Boolean).join(' · ')))});
     RQ.p=pg;
-    const tot=j.total&&typeof j.total==='object'?Math.max(Number.isInteger(j.total.openalex)?j.total.openalex:0,Number.isInteger(j.total.crossref)?j.total.crossref:0):0;
+    const tot=j.total&&typeof j.total==='object'?Object.values(j.total).filter(Number.isInteger).reduce((a,b)=>a+b,0):0;
     if(principal)$('#raMais').hidden=!(j.mais===true);
     m.replaceChildren(String(ol.children.length),' ',el('span',{text:'resultados na tela.'}),tot?' ':'',tot?el('span',{},['(',el('span',{text:'cerca de'}),' '+tot.toLocaleString('pt-BR')+' ',el('span',{text:'no total'}),')']):'',' ',el('span',{text:'O título leva direto à fonte; “Ler resumo aqui” abre sem sair do site.'}));
-  }catch(e){m.replaceChildren(el('span',{text:'A busca integrada não respondeu agora. Tente de novo em instantes.'}))}
+  }catch(e){const fora=!/\.vercel\.app$|^localhost$|^127\./.test(location.hostname);m.replaceChildren(el('span',{text:fora?'Esta cópia do site não consegue buscar nas bases. A busca completa, com resultados aqui dentro, funciona no site publicado:':'A busca integrada não respondeu agora. Tente de novo em instantes.'}),fora?' ':'',fora?el('a',{href:'https://amapa-em-pesquisa.vercel.app/#acervo',target:'_blank',rel:'noopener noreferrer'},'amapa-em-pesquisa.vercel.app'):'')}
   finally{RQ.busy=false}
 }
 function buscaAqui(){return resultados(term(),$('#ra'),$('#raMsg'))}
